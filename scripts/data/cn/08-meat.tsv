@@ -1,0 +1,204 @@
+# 畜肉类及制品 (meat and meat products)
+猪肉（里脊）	里脊肉 猪里脊 小里脊 pork tenderloin	ingredient	155	20.2	7.9	0.7	0	43
+猪肉（大里脊）	外脊 通脊 大排肉 pork loin	ingredient	140	21.0	6.0	0.5	0	50
+猪肉（前腿）	前腿肉 前夹肉 猪前腿 pork shoulder	ingredient	209	17.1	15.3	0.7	0	57
+猪肉（后腿）	后腿肉 后臀尖 猪后腿 pork leg ham	ingredient	190	17.9	12.8	0.8	0	60
+猪肉（臀尖）	臀尖肉 坐臀 pork rump	ingredient	336	14.6	30.8	0.0	0	57
+猪肉（五花）	五花肉 三层肉 腩肉 猪腩 pork belly	ingredient	349	7.7	35.3	0.0	0	36
+猪肉（梅花肉）	梅头肉 梅肉 猪颈背肉 上脑 pork collar butt	ingredient	225	17.5	17.0	0.5	0	60
+猪肉（肥）	肥肉 肥膘 猪肥膘 pork fat back	ingredient	807	2.4	88.6	0.0	0	19
+猪肉（颈肉）	槽头肉 血脖 猪颈肉 pork neck	ingredient	577	8.0	60.5	0.0	0	45
+猪肉（松板肉）	猪颈肉 松阪猪 猪颊肉 黄金六两 pork jowl	ingredient	264	16.5	22.0	0.0	0	55
+猪肉（肉末）	猪肉馅 肉碎 猪绞肉 minced pork	ingredient	260	15.0	22.0	0.5	0	60
+猪肘	肘子 蹄髈 猪肘子 pork knuckle hock	ingredient	274	17.0	22.9	0.0	0	83
+猪蹄	猪手 猪脚 猪蹄子 元蹄 pig trotter	ingredient	260	22.6	18.8	0.0	0	101	1只:300
+猪蹄筋	蹄筋 猪筋 pork tendon	ingredient	156	35.3	1.4	0.5	0	150
+猪耳	猪耳朵 顺风 pig ear	ingredient	176	19.1	11.1	0.0	0	68
+猪尾	猪尾巴 pig tail	ingredient	296	17.7	25.0	0.0	0	60
+猪头肉	猪头 猪脸肉 pig head meat	ingredient	410	11.4	40.5	0.0	0	60
+猪舌	口条 猪口条 pork tongue	ingredient	233	15.7	18.1	1.7	0	79
+猪排骨（大排）	大排 猪大排 猪扒 pork chop	ingredient	264	18.3	20.4	1.7	0	62	1块:120
+猪排骨（小排）	小排 肋排 猪肋排 腩排 pork spare ribs	ingredient	278	16.7	23.1	0.7	0	60
+猪排骨（软骨）	软排 猪脆骨 猪软骨 pork rib cartilage	ingredient	228	15.0	18.0	1.5	0	70
+猪排骨（腔骨）	龙骨 脊骨 猪脊骨 筒骨 pork backbone	ingredient	191	14.0	15.0	0.0	0	65
+猪肝	猪肝脏 pork liver	ingredient	129	19.3	3.5	5.0	0	69
+猪心	猪心脏 pork heart	ingredient	119	16.6	5.3	1.1	0	71
+猪肚	猪胃 猪肚子 pork tripe	ingredient	109	15.2	5.1	0.7	0	76
+猪腰	猪肾 腰子 猪腰子 pork kidney	ingredient	96	15.4	3.2	1.4	0	134
+猪大肠	大肠 肥肠 猪肥肠 pork intestine chitterlings	ingredient	196	6.9	18.7	0.0	0	116
+猪小肠	小肠 粉肠 猪粉肠 pork small intestine	ingredient	65	10.0	2.0	1.7	0	200
+猪血	血豆腐 猪红 猪血豆腐 pork blood curd	ingredient	55	12.2	0.3	0.9	0	56
+猪脑	猪脑花 脑花 pork brain	ingredient	131	10.8	9.8	0.0	0	130
+猪肺	猪肺头 pork lung	ingredient	84	12.2	3.9	0.1	0	81
+猪脾	猪横脷 横利 pork spleen	ingredient	91	15.0	3.0	1.0	0	90
+猪皮	肉皮 猪肉皮 pork skin rind	ingredient	326	26.4	22.7	4.0	0	105
+猪骨髓	骨髓 猪骨髓 pork bone marrow	ingredient	695	5.0	75.0	0.0	0	40
+猪肉（瘦，炒）	炒瘦肉 炒肉丝 stir fried lean pork	dish	218	26.0	12.0	1.5	0	300
+猪肉（瘦，煮）	白煮瘦肉 boiled lean pork	dish	178	27.0	7.5	0.5	0	60
+猪肉（五花，红烧）	红烧肉 东坡肉 braised pork belly	dish	414	10.0	38.0	8.0	0	600	1块:30
+猪肘（酱）	酱肘子 酱猪肘 braised pork knuckle	dish	329	23.0	25.0	3.0	0	800
+猪蹄（卤）	卤猪蹄 卤猪脚 braised pig trotter	dish	253	23.0	17.0	2.0	0	700
+猪蹄（白云）	白云猪手 pickled pig trotter	dish	218	20.0	14.0	3.0	0	500
+猪耳（卤）	卤猪耳 卤顺风 braised pig ear	dish	195	22.0	11.0	2.0	0	800
+猪舌（卤）	卤口条 卤猪舌 braised pork tongue	dish	238	17.0	18.0	2.0	0	750
+猪头肉（卤）	卤猪头肉 熏猪头肉 braised pig head meat	dish	414	12.0	40.0	1.5	0	900
+猪大肠（卤）	卤大肠 卤肥肠 braised pork intestine	dish	228	10.0	20.0	2.0	0	700
+猪肝（卤）	卤猪肝 酱猪肝 braised pork liver	dish	195	26.4	8.3	3.6	0	600
+猪肚（卤）	卤猪肚 卤肚 braised pork tripe	dish	151	20.0	7.0	2.0	0	600
+猪排骨（糖醋）	糖醋排骨 sweet and sour spare ribs	dish	320	15.0	20.0	20.0	0	400
+猪排骨（蒸）	豉汁排骨 蒸排骨 steamed spare ribs	dish	274	16.0	22.0	3.0	0	500
+猪排（炸）	炸猪排 吉列猪排 pork cutlet tonkatsu	dish	312	18.0	20.0	15.0	0	450	1块:150
+咕噜肉	古老肉 菠萝咕噜肉 sweet sour pork	dish	271	12.0	15.0	22.0	0	300
+回锅肉	twice cooked pork	dish	365	12.0	33.0	5.0	0	700
+鱼香肉丝	yuxiang shredded pork	dish	180	10.0	12.0	8.0	0	650
+京酱肉丝	beijing shredded pork	dish	222	15.0	14.0	9.0	0	600
+梅菜扣肉	梅菜蒸肉 扣肉 braised pork with preserved mustard	dish	379	8.0	35.0	8.0	0	700
+狮子头	红烧狮子头 大肉丸 lion head meatball	dish	264	13.0	20.0	8.0	0	500	1个:120
+粉蒸肉	米粉肉 steamed pork with rice flour	dish	329	11.0	25.0	15.0	0	500
+猪油渣	油渣 猪油渣子 pork crackling	packaged	656	28.0	60.0	1.0	0	50
+叉烧	叉烧肉 蜜汁叉烧 char siew char siu bbq pork	dish	279	23.8	16.9	7.9	0	818
+烧肉	脆皮烧肉 烧腩 烧猪 sio bak roast pork	dish	393	18.0	35.0	1.5	0	700
+卤肉	卤猪肉 卤肉饭肉 braised pork	dish	332	15.0	28.0	5.0	0	800
+白切肉	白肉 蒜泥白肉 boiled pork slices	dish	318	16.0	28.0	0.5	0	80
+扣肉	芋头扣肉 hakka braised pork	dish	406	10.0	38.0	6.0	0	650
+火腿	金华火腿 宣威火腿 cured ham chinese	packaged	330	16.0	27.4	4.9	0	233	1片:20
+火腿（西式）	西式火腿 方腿 熟火腿 sliced ham	packaged	129	18.0	5.0	3.0	0	1100	1片:15
+火腿（帕尔玛）	帕尔玛火腿 生火腿 风干火腿 prosciutto parma ham	packaged	267	26.0	18.0	0.3	0	2200	1片:10
+腊肉	腊肉（生） 咸肉 腊五花 chinese bacon lap yuk	packaged	498	11.8	48.8	2.9	0	764
+腊肉（熟）	蒸腊肉 腊肉（蒸） steamed chinese bacon	dish	473	14.0	45.0	3.0	0	900
+腊肠	广式腊肠 腊肠（广东） lap cheong chinese sausage	packaged	584	22.0	48.3	15.3	0	1420	1根:40
+腊肠（膶肠）	膶肠 润肠 鸭肝肠 liver sausage	packaged	510	19.0	42.0	14.0	0	1300	1根:40
+香肠	川味香肠 香肠（中式） chinese style sausage	packaged	508	24.1	40.7	11.2	0	2309	1根:50
+香肠（熏）	德国香肠 熏肠 frankfurter smoked sausage	packaged	312	13.0	28.0	2.0	0	900	1根:50
+香肠（热狗）	热狗肠 热狗 hot dog sausage	packaged	294	11.0	26.0	4.0	0	900	1根:45
+香肠（台湾）	台湾香肠 烤香肠 taiwanese sausage	packaged	345	15.0	25.0	15.0	0	900	1根:50
+香肠（早餐）	早餐肠 小香肠 breakfast sausage	packaged	289	13.0	25.0	3.0	0	800	1根:30
+培根	烟肉 bacon	packaged	425	13.0	41.0	1.0	0	1300	1片:15
+培根（熟）	煎培根 烤培根 cooked bacon	dish	532	37.0	42.0	1.4	0	1700	1片:8
+午餐肉	罐头午餐肉 spam luncheon meat	packaged	229	9.4	15.9	12.0	0	982	1片:30
+火腿肠	火腿肠（猪肉） 双汇 王中王 sausage stick	packaged	212	14.0	10.4	15.6	0	771	1根:60
+红肠	哈尔滨红肠 力道斯 red sausage	packaged	272	15.0	20.0	8.0	0	1000	1根:100
+蒜肠	大蒜肠 garlic sausage	packaged	242	14.0	18.0	6.0	0	1000
+淀粉肠	粉肠（零食） 烤淀粉肠 starch sausage	packaged	238	8.0	14.0	20.0	0	800	1根:50
+烤肠	台式烤肠 脆皮肠 grilled sausage	packaged	268	12.0	20.0	10.0	0	850	1根:50
+香肚	南京香肚 小肚	packaged	411	19.0	35.0	5.0	0	1400
+肉松	猪肉松 肉绒 pork floss rousong	packaged	396	23.4	11.5	49.7	0	469	1勺:10
+肉松（太仓）	太仓肉松 肉松（油酥） crispy pork floss	packaged	469	21.0	25.0	40.0	0	1100	1勺:10
+肉脯	猪肉脯 猪肉干 靖江肉脯 dried pork slice	packaged	390	40.0	10.0	35.0	0	1000	1片:15
+肉干（猪肉）	猪肉干 pork jerky	packaged	332	35.0	8.0	30.0	0	1200
+肉干（新加坡）	bakkwa 美珍香 林志源 肉干 bak kwa barbecued pork jerky	packaged	407	28.0	15.0	40.0	0	1000	1片:50
+肉丸（猪肉）	猪肉丸 肉圆 猪肉圆 pork ball	packaged	219	13.0	15.0	8.0	0	700	1个:15
+贡丸	猪肉贡丸 新竹贡丸 pork meatball kung wan	packaged	222	14.0	14.0	10.0	0	900	1个:15
+肉丸（四喜）	四喜丸子 红烧丸子 braised meatball	dish	268	13.0	20.0	9.0	0	600	1个:80
+肉饼（蒸）	蒸肉饼 咸鱼蒸肉饼 steamed pork patty	dish	252	15.0	20.0	3.0	0	500
+肉皮冻	皮冻 猪皮冻 pork skin jelly aspic	dish	102	20.0	2.0	1.0	0	300
+猪蹄（罐头）	罐装猪蹄	packaged	260	18.0	20.0	2.0	0	700
+肉罐头（红烧）	红烧猪肉罐头 canned braised pork	packaged	342	12.0	30.0	6.0	0	800
+肉肠（鸡猪混合）	混合肉肠 meat sausage	packaged	242	12.0	18.0	8.0	0	900
+牛肉（肥瘦）	牛肉 黄牛肉 beef	ingredient	125	19.9	4.2	2.0	0	84
+牛肉（牛腩）	牛腩 牛肋条 牛腹肉 beef brisket plate	ingredient	332	17.1	29.3	0.0	0	65
+牛肉（牛腱）	牛腱子 牛腱 腱子肉 金钱腱 beef shank	ingredient	110	20.3	2.7	1.0	0	70
+牛肉（里脊）	牛柳 牛里脊 菲力 beef tenderloin fillet	ingredient	106	22.2	0.9	2.4	0	75
+牛肉（西冷）	西冷 外脊 沙朗 sirloin steak striploin	ingredient	188	20.0	12.0	0.0	0	55	1块:200
+牛肉（眼肉）	肉眼 眼肉 ribeye steak	ingredient	256	19.0	20.0	0.0	0	55	1块:250
+牛肉（上脑）	上脑 牛上脑 chuck roll	ingredient	211	19.0	15.0	0.0	0	60
+牛肉（牛小排）	牛小排 带骨牛小排 short rib	ingredient	334	16.0	30.0	0.0	0	55
+牛肉（嫩肩）	板腱 牡蛎肉 嫩肩 top blade flat iron	ingredient	154	20.5	8.0	0.0	0	65
+牛肉（后腿）	牛后腿 米龙 黄瓜条 和尚头 beef round	ingredient	118	21.0	3.5	0.5	0	60
+牛肉（前腿）	牛前腿 牛肩肉 beef chuck	ingredient	127	20.0	5.0	0.5	0	70
+牛肉（牛霖）	牛霖 和尚头 knuckle	ingredient	115	21.5	3.0	0.5	0	65
+牛肉（肥牛片）	肥牛 肥牛卷 肥牛片 涮肥牛 beef slices hotpot	ingredient	289	16.0	25.0	0.0	0	80
+牛肉（牛肉末）	牛肉馅 牛绞肉 minced beef ground beef	ingredient	207	18.0	15.0	0.0	0	70
+牛肉（和牛）	和牛 雪花牛肉 wagyu	ingredient	416	14.0	40.0	0.0	0	50
+牛肉（牛尾）	牛尾 牛尾巴 oxtail	ingredient	293	17.0	25.0	0.0	0	80
+牛肉（牛颈）	牛脖子 牛颈肉 beef neck	ingredient	166	19.0	10.0	0.0	0	70
+牛肚	毛肚 牛胃 草肚 beef tripe	ingredient	72	14.5	1.6	0.0	0	60
+牛百叶	百叶 牛百叶 千层肚 beef omasum	ingredient	72	14.5	1.6	0.0	0	60
+牛蜂窝肚	金钱肚 蜂窝肚 honeycomb tripe	ingredient	78	15.0	2.0	0.0	0	60
+牛筋	牛蹄筋 牛筋腱 beef tendon	ingredient	151	34.1	0.5	2.6	0	153
+牛舌	牛口条 ox tongue	ingredient	196	17.0	13.3	2.0	0	90
+牛肝	beef liver	ingredient	139	19.8	3.9	6.2	0	45
+牛心	beef heart	ingredient	106	15.4	3.5	3.1	0	56
+牛肾	牛腰 beef kidney	ingredient	94	15.6	2.6	2.0	0	180
+牛大肠	牛肠 牛大肠头 beef intestine	ingredient	183	12.0	15.0	0.0	0	80
+牛鞭	牛冲 ox penis	ingredient	97	21.0	1.0	1.0	0	100
+牛骨髓	牛骨髓油 牛髓 beef bone marrow	ingredient	650	5.0	70.0	0.0	0	40
+牛肉（瘦，炖）	炖牛肉 清炖牛肉 stewed beef	dish	188	28.0	8.0	1.0	0	200
+牛腩（炖）	清汤牛腩 炖牛腩 柱侯牛腩 stewed beef brisket	dish	282	18.0	22.0	3.0	0	500
+牛腩（咖喱）	咖喱牛腩 curry beef brisket	dish	207	12.0	15.0	6.0	0	500
+牛肉（红烧）	红烧牛肉 braised beef	dish	198	22.0	10.0	5.0	0	650
+牛肉（黑椒牛柳）	黑椒牛柳 black pepper beef	dish	182	18.0	10.0	5.0	0	600
+牛排（煎）	煎牛排 牛扒 fried steak	dish	239	26.0	15.0	0.0	0	80	1块:200
+牛肉（干炒）	干煸牛肉丝 干炒牛肉 stir fried beef	dish	246	25.0	14.0	5.0	0	700
+牛肉（滑蛋）	滑蛋牛肉 beef with scrambled egg	dish	176	14.0	12.0	3.0	0	400
+牛肉丸	牛肉丸子 潮汕牛肉丸 牛丸 beef ball	packaged	164	13.0	8.0	10.0	0	800	1个:15
+牛筋丸	牛筋丸子 beef tendon ball	packaged	182	13.0	10.0	10.0	0	800	1个:15
+酱牛肉	卤牛肉 五香牛肉 酱牛腱 braised beef shank	dish	246	31.4	11.9	3.2	0	870
+牛肉干	五香牛肉干 牛肉条 beef jerky	packaged	550	45.6	40.0	1.9	0	412
+牛肉干（风干）	风干牛肉 牛肉干（内蒙古） air dried beef jerky	packaged	330	50.0	10.0	10.0	0	1200
+牛肉松	beef floss	packaged	415	25.0	15.0	45.0	0	1000	1勺:10
+牛肉罐头	罐装牛肉 咸牛肉罐头 corned beef	packaged	239	25.0	15.0	1.0	0	900
+牛肉脯	beef jerky slice	packaged	372	40.0	8.0	35.0	0	1000	1片:15
+牛肚（卤）	卤牛肚 卤毛肚 braised beef tripe	dish	115	20.0	3.0	2.0	0	500
+牛杂（卤）	卤牛杂 牛杂 咖喱牛杂 braised beef offal	dish	170	16.0	10.0	4.0	0	600
+羊肉（肥瘦）	羊肉 绵羊肉 mutton lamb	ingredient	203	19.0	14.1	0.0	0	81
+羊肉（瘦）	瘦羊肉 lean mutton	ingredient	118	20.5	3.9	0.2	0	69
+羊肉（羊腿）	羊腿 羊后腿 leg of lamb	ingredient	150	19.5	8.0	0.0	0	70
+羊肉（羊排）	羊排 羊肋排 羊扒 lamb chop rack	ingredient	289	16.0	25.0	0.0	0	70	1块:80
+羊肉（羊肩）	羊肩 羊前腿 lamb shoulder	ingredient	207	18.0	15.0	0.0	0	70
+羊肉（羊里脊）	羊里脊 羊外脊 lamb loin	ingredient	127	20.5	5.0	0.0	0	70
+羊肉（羊腩）	羊腩 羊胸 lamb breast	ingredient	330	15.0	30.0	0.0	0	70
+羊肉（羊蝎子）	羊蝎子 羊脊骨 lamb spine	ingredient	168	15.0	12.0	0.0	0	80
+羊肉（羊肉卷）	羊肉片 涮羊肉 羊肉卷 lamb slices hotpot	ingredient	248	17.0	20.0	0.0	0	80
+羊肉（山羊）	山羊肉 goat meat	ingredient	115	20.0	3.9	0.0	0	80
+羊肉（羔羊）	羊羔肉 lamb	ingredient	166	19.0	10.0	0.0	0	70
+羊肚	羊肚子 lamb tripe	ingredient	87	12.2	3.4	1.8	0	61
+羊肝	lamb liver	ingredient	134	17.9	3.6	7.4	0	123
+羊心	lamb heart	ingredient	107	13.8	5.5	0.6	0	95
+羊肾	羊腰 羊腰子 lamb kidney	ingredient	96	16.6	3.2	0.2	0	175
+羊血	羊血豆腐 lamb blood	ingredient	31	6.8	0.2	0.5	0	80
+羊蹄	羊脚 羊蹄筋 lamb trotter	ingredient	174	21.0	10.0	0.0	0	90
+羊杂	羊杂碎 lamb offal	ingredient	132	14.0	8.0	1.0	0	100
+羊肉（烤）	烤羊肉 羊肉串 lamb skewer kebab	dish	278	26.0	18.0	3.0	0	700	1串:20
+羊腿（烤）	烤羊腿 roast leg of lamb	dish	243	26.0	15.0	1.0	0	400
+羊肉（手抓）	手抓羊肉 boiled mutton	dish	223	22.0	15.0	0.0	0	300
+羊肉（红焖）	红焖羊肉 黄焖羊肉 braised mutton	dish	227	18.0	15.0	5.0	0	600
+羊杂汤	羊杂碎汤 lamb offal soup	dish	53	5.0	3.0	1.5	0	300
+羊肉汤	羊肉泡馍汤 清炖羊肉汤 mutton soup	dish	47	4.0	3.0	1.0	0	300
+羊肉串（新疆）	新疆羊肉串 烤串	dish	292	25.0	20.0	3.0	0	800	1串:25
+兔肉	兔子肉 rabbit meat	ingredient	102	19.7	2.2	0.9	0	45
+兔肉（麻辣）	麻辣兔肉 冷吃兔 spicy rabbit	dish	228	25.0	12.0	5.0	0	1000
+兔头（卤）	麻辣兔头 卤兔头 spicy rabbit head	dish	182	20.0	10.0	3.0	0	900	1个:100
+驴肉	donkey meat	ingredient	116	21.5	3.2	0.4	0	47
+驴肉（酱）	酱驴肉 卤驴肉 五香驴肉 braised donkey meat	dish	172	33.7	2.8	3.0	0	800
+马肉	horse meat	ingredient	122	20.1	4.6	0.1	0	115
+骆驼肉	camel meat	ingredient	107	20.0	3.0	0.0	0	80
+鹿肉	venison deer meat	ingredient	110	22.0	2.4	0.0	0	60
+狗肉	dog meat	ingredient	116	16.8	4.6	1.8	0	47
+猪肉（野猪）	野猪肉 wild boar	ingredient	116	20.0	4.0	0.0	0	60
+牦牛肉	yak meat	ingredient	106	22.0	2.0	0.0	0	60
+水牛肉	buffalo meat	ingredient	96	20.0	1.5	0.5	0	60
+小牛肉	牛仔骨 veal	ingredient	125	20.0	5.0	0.0	0	80
+袋鼠肉	kangaroo meat	ingredient	102	22.0	1.5	0.0	0	60
+猪肉（腌）	咸猪肉 腌肉 salted pork	packaged	465	14.0	45.0	1.0	0	2000
+猪肉（腊，风干）	风干肉 风肉 dried cured pork	packaged	460	22.0	40.0	3.0	0	1500
+腊猪蹄	腊猪脚 cured pig trotter	packaged	329	25.0	25.0	1.0	0	1500
+腊猪舌	cured pork tongue	packaged	358	20.0	30.0	2.0	0	1300
+猪头肉（熏）	熏肉 熏猪肉 smoked pork	packaged	391	17.0	35.0	2.0	0	1200
+肴肉	镇江肴肉 水晶肴肉 jellied pork	packaged	258	18.0	20.0	1.5	0	1000
+叉烧包馅	叉烧馅 char siew filling	dish	236	14.0	12.0	18.0	0	700
+肉燥	卤肉燥 台式肉燥 braised minced pork sauce	dish	350	12.0	30.0	8.0	0	1000
+培根（火鸡）	火鸡培根 turkey bacon	packaged	179	17.0	11.0	3.0	0	1300	1片:15
+意大利香肠	萨拉米 salami	packaged	402	22.0	34.0	2.0	0	1800	1片:8
+意大利辣香肠	pepperoni 辣肠	packaged	462	20.0	42.0	1.0	0	1700	1片:3
+博洛尼亚香肠	bologna 大红肠 mortadella	packaged	312	12.0	28.0	3.0	0	1100	1片:20
+肉排（汉堡）	汉堡肉饼 牛肉饼 beef patty	packaged	260	17.0	20.0	3.0	0	300	1块:100
+炸猪皮	猪皮脆 猪皮零食 pork rinds	packaged	510	60.0	30.0	0.0	0	1800
+叉烧酥	叉烧千层酥 char siew pastry	dish	380	10.0	20.0	40.0	0	400
+排骨（椒盐）	椒盐排骨 salt pepper spare ribs	dish	329	18.0	25.0	8.0	0	700
+排骨汤	肉骨茶 bak kut teh 猪骨汤 pork rib soup	dish	71	6.0	5.0	0.5	0	350
+猪杂汤	猪杂粥料 pig organ soup	dish	47	5.0	2.5	1.0	0	350
+猪脚醋	猪脚姜 姜醋猪脚 pig trotter vinegar	dish	178	12.0	10.0	10.0	0	400
+猪肝（炒）	爆炒猪肝 熘肝尖 stir fried pork liver	dish	190	19.0	10.0	6.0	0	500
+猪腰（炒）	爆腰花 炒腰花 stir fried pork kidney	dish	161	15.0	9.0	5.0	0	500
+猪肉（瘦，蒸）	蒸肉 steamed lean pork	dish	189	26.0	9.0	1.0	0	200

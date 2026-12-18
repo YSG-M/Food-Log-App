@@ -1,0 +1,100 @@
+# 饮料类、含酒精饮料 (beverages and alcoholic drinks; per 100 g ≈ per 100 ml)
+橙汁（100%）	纯橙汁 orange juice	packaged	45	0.7	0.2	10.4	0.2	1	1杯:250
+苹果汁（100%）	纯苹果汁 apple juice	packaged	46	0.1	0.1	11.4	0.2	4	1杯:250
+葡萄汁（100%）	纯葡萄汁 grape juice	packaged	60	0.4	0.1	14.8	0.2	5	1杯:250
+菠萝汁	黄梨汁 pineapple juice	packaged	53	0.4	0.1	12.9	0.2	2	1杯:250
+西柚汁	葡萄柚汁 grapefruit juice	packaged	39	0.5	0.1	9.2	0.1	2	1杯:250
+石榴汁	pomegranate juice	packaged	54	0.2	0.3	13.1	0.1	9	1杯:250
+芒果汁（饮料）	芒果饮料 mango juice drink	packaged	55	0.2	0.1	13.5	0.3	10	1盒:250
+蔓越莓汁（饮料）	蔓越莓饮料 cranberry juice cocktail	packaged	54	0	0.1	13.5	0.1	2	1杯:250
+果汁饮料（橙味）	橙味饮料 orange drink	packaged	45	0	0	11.2	0	10	1瓶:500
+甘蔗汁	甘蔗水 sugarcane juice	dish	64	0.2	0	16.0	0.1	5	1杯:300
+西瓜汁	watermelon juice	dish	30	0.5	0.1	7.0	0.3	5	1杯:300
+柠檬汁（鲜榨）	lemon juice	ingredient	25	0.4	0.2	6.9	0.3	1	1勺:15
+豆奶饮料	盒装豆奶 sweetened soy milk drink	packaged	50	2.5	1.5	6.5	0.3	35	1盒:250
+可乐（无糖）	零度可乐 健怡 无糖可乐 diet cola zero	packaged	0	0	0	0	0	10	1罐:330
+柠檬味汽水	柠檬汽水 lemon-lime soda	packaged	42	0	0	10.5	0	10	1罐:330
+橙味汽水	橙汽水 orange soda	packaged	48	0	0	12.0	0	10	1罐:330
+沙士	root beer sarsi	packaged	41	0	0	10.6	0	13	1罐:330
+姜汁汽水	ginger ale	packaged	34	0	0	8.8	0	7	1罐:330
+汤力水	tonic water	packaged	34	0	0	8.8	0	12	1罐:330
+苏打水	气泡水 sparkling water soda water	packaged	0	0	0	0	0	20	1瓶:330
+运动饮料	电解质饮料 isotonic sports drink	packaged	26	0	0	6.4	0	45	1瓶:500
+能量饮料	功能饮料 energy drink	packaged	45	0	0	11.0	0	80	1罐:250
+电解质水（无糖）	无糖电解质饮料 electrolyte water zero	packaged	0	0	0	0	0	40	1瓶:500
+维生素水	vitamin water	packaged	20	0	0	5.0	0	10	1瓶:500
+冰红茶	ice lemon tea bottled	packaged	40	0	0	10.0	0	10	1瓶:500
+柠檬茶（盒装）	盒装柠檬茶 lemon tea	packaged	42	0	0	10.5	0	15	1盒:250
+绿茶饮料（含糖）	瓶装绿茶 sweetened green tea drink	packaged	30	0	0	7.5	0	10	1瓶:500
+绿茶饮料（无糖）	无糖绿茶 unsweetened green tea bottled	packaged	0	0	0	0	0	10	1瓶:500
+乌龙茶饮料（无糖）	无糖乌龙茶 oolong tea bottled	packaged	0	0	0	0	0	10	1瓶:500
+菊花茶（饮料）	盒装菊花茶 chrysanthemum tea drink	packaged	35	0	0	8.8	0	10	1盒:250
+凉茶	广东凉茶 herbal tea drink	packaged	38	0	0	9.5	0	10	1罐:310
+冬瓜茶	winter melon tea	packaged	40	0	0	10.0	0	10	1盒:250
+酸梅汤	sour plum drink	packaged	35	0.1	0	8.8	0.1	20	1杯:250
+薏米水	大麦水 barley water	dish	35	0.3	0	8.5	0.2	5	1杯:250
+姜茶	ginger tea	dish	30	0.1	0	7.5	0.1	2	1杯:250
+蜂蜜水	honey water	dish	30	0	0	7.5	0	1	1杯:250
+柠檬水（加糖）	柠檬蜜 lemonade	dish	35	0.1	0	8.8	0.1	1	1杯:300
+绿茶（冲泡）	绿茶水 brewed green tea	dish	1	0.1	0	0.1	0	1	1杯:250
+红茶（冲泡）	红茶水 brewed black tea	dish	1	0.1	0	0.2	0	3	1杯:250
+奶茶（珍珠）	珍珠奶茶 波霸奶茶 bubble tea	dish	80	0.8	2.5	13.5	0.1	25	1杯:500
+奶茶（无珍珠）	奶茶 milk tea	dish	60	0.8	2.5	8.5	0	25	1杯:500
+奶茶（瓶装）	瓶装奶茶 bottled milk tea	packaged	55	1.0	1.5	9.3	0	40	1瓶:500
+港式奶茶	丝袜奶茶 hong kong milk tea	dish	65	1.8	2.7	8.5	0	40	1杯:250
+拉茶	teh tarik pulled tea	dish	75	1.8	2.5	11.5	0	35	1杯:250
+南洋茶（炼奶）	teh 南洋奶茶	dish	70	1.5	2.0	11.5	0	30	1杯:250
+南洋茶（淡奶加糖）	teh c	dish	45	1.0	1.3	7.5	0	20	1杯:250
+南洋茶（淡奶无糖）	teh c kosong	dish	17	1.0	1.3	1.0	0	20	1杯:250
+南洋茶（加糖无奶）	teh o	dish	25	0	0	6.3	0	3	1杯:250
+南洋茶（无糖无奶）	teh o kosong	dish	1	0.1	0	0.2	0	3	1杯:250
+南洋咖啡（炼奶）	kopi 南洋咖啡乌	dish	70	1.5	2.0	11.5	0	30	1杯:250
+南洋咖啡（淡奶加糖）	kopi c	dish	47	1.0	1.3	7.8	0	20	1杯:250
+南洋咖啡（淡奶无糖）	kopi c kosong	dish	18	1.0	1.3	1.5	0	20	1杯:250
+南洋咖啡（加糖无奶）	kopi o 咖啡乌	dish	26	0.1	0	6.3	0	3	1杯:250
+南洋咖啡（无糖无奶）	kopi o kosong 咖啡乌kosong	dish	2	0.1	0	0.3	0	3	1杯:250
+南洋咖啡（炼奶少糖）	kopi siew dai	dish	50	1.2	1.5	7.8	0	25	1杯:250
+美式咖啡	黑咖啡 americano black coffee	dish	1	0.1	0	0	0	2	1杯:350
+意式浓缩咖啡	浓缩咖啡 espresso	dish	9	0.1	0.2	1.7	0	14	1份:30
+拿铁	拿铁咖啡 latte	dish	56	3.0	3.0	4.5	0	40	1杯:350
+卡布奇诺	cappuccino	dish	50	2.8	2.7	4.0	0	40	1杯:250
+摩卡	摩卡咖啡 mocha	dish	80	2.8	3.5	9.5	0.5	45	1杯:350
+焦糖玛奇朵	caramel macchiato	dish	70	2.5	2.5	9.5	0	45	1杯:350
+罐装咖啡（含奶）	瓶装咖啡 canned milk coffee	packaged	55	1.2	1.8	8.6	0	50	1罐:240
+麦芽饮料（冲调）	美禄 milo 冲好的麦芽饮料 malted drink	dish	65	2.5	2.0	9.5	0.5	45	1杯:250
+麦芽饮料（盒装）	盒装美禄 milo packet	packaged	65	2.3	1.8	10.0	0.5	45	1盒:200
+热巧克力	热可可 hot chocolate cocoa	dish	77	3.5	2.5	10.5	0.8	50	1杯:250
+啤酒（黑啤）	黑啤 stout dark beer	packaged	50	0.5	0	4.5	0	5	1罐:330
+啤酒（小麦）	白啤 小麦啤 wheat beer	packaged	47	0.5	0	4.0	0	4	1瓶:500
+啤酒（淡爽）	淡啤 light beer	packaged	30	0.3	0	2.5	0	4	1罐:330
+啤酒（无醇）	无醇啤酒 non-alcoholic beer	packaged	22	0.3	0	5.0	0	4	1罐:330
+啤酒（精酿）	精酿啤酒 IPA craft beer	packaged	60	0.6	0	5.0	0	5	1瓶:330
+葡萄酒（红）	红酒 干红 red wine	packaged	85	0.1	0	2.6	0	5	1杯:150
+葡萄酒（白）	白葡萄酒 干白 white wine	packaged	82	0.1	0	2.6	0	5	1杯:150
+葡萄酒（甜）	甜酒 甜白 dessert wine	packaged	160	0.2	0	14.0	0	9	1杯:75
+起泡酒	香槟 sparkling wine champagne	packaged	80	0.2	0	1.5	0	5	1杯:150
+黄酒	绍兴酒 花雕 女儿红 shaoxing rice wine	packaged	100	1.6	0	3.0	0	5	1杯:100
+米酒（韩国）	马格利 makgeolli	packaged	55	0.8	0.1	3.0	0	5	1杯:200
+清酒	日本清酒 sake	packaged	134	0.5	0	5.0	0	2	1杯:180
+烧酒（韩国）	soju	packaged	115	0	0	1.0	0	1	1杯:50
+梅酒	青梅酒 umeshu plum wine	packaged	156	0.1	0	20.0	0	4	1杯:60
+白酒（38度）	低度白酒 baijiu 38%	packaged	225	0	0	0	0	1	1两:50
+白酒（42度）	baijiu 42%	packaged	245	0	0	0	0	1	1两:50
+白酒（52度）	高度白酒 baijiu 52%	packaged	305	0	0	0	0	1	1两:50
+白酒（56度）	二锅头 baijiu 56%	packaged	330	0	0	0	0	1	1两:50
+烈酒（威士忌）	威士忌 whisky whiskey	packaged	250	0	0	0	0	1	1杯:30
+烈酒（白兰地）	白兰地 干邑 brandy cognac	packaged	240	0	0	0	0	1	1杯:30
+烈酒（伏特加）	伏特加 vodka	packaged	231	0	0	0	0	1	1杯:30
+烈酒（朗姆）	朗姆酒 rum	packaged	231	0	0	0	0	1	1杯:30
+烈酒（金酒）	金酒 杜松子酒 gin	packaged	263	0	0	0	0	1	1杯:30
+烈酒（龙舌兰）	龙舌兰酒 tequila	packaged	231	0	0	0	0	1	1杯:30
+鸡尾酒（预调）	预调酒 alcopop ready to drink cocktail	packaged	70	0	0	9.0	0	10	1瓶:275
+抹茶拿铁	matcha latte	dish	75	3.0	3.0	9.0	0.3	40	1杯:350
+燕麦拿铁	oat latte	dish	50	1.0	2.0	7.0	0.5	50	1杯:350
+燕麦奶	燕麦饮 oat milk	packaged	50	0.6	1.5	8.5	0.8	40	1杯:250
+奶盖茶	芝士奶盖 cheese foam tea	dish	90	1.5	5.0	10.0	0	60	1杯:500
+水果茶	鲜果茶 fruit tea	dish	40	0.2	0	9.8	0.3	5	1杯:500
+蜂蜜柚子茶	citron honey tea	dish	50	0.1	0	12.5	0.3	5	1杯:250
+杨枝甘露	mango pomelo sago	dish	110	1.5	4.0	17.0	0.8	20	1碗:300
+苹果酒	西打酒 cider	packaged	50	0	0	5.0	0	5	1瓶:330
+啤酒（果味）	果啤 fruit beer	packaged	45	0.3	0	6.0	0	5	1罐:330

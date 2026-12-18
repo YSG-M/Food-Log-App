@@ -1,0 +1,23 @@
+.search { padding: 11px 13px; }
+.search::placeholder { color: var(--muted); opacity: 1; }
+
+.result { padding: 7px 1px; min-height: 59px; }
+.result .description { flex: 1; }
+.result small { display: block; }
+
+.batch { margin-top: 12px; }
+.batch select { width: auto; }
+#sheet-meal { margin: 14px 0 10px; }
+#amount-controls > .amount label { flex: 1; }
+
+.empty-result .tools { padding-top: 12px; margin-top: 10px; border-top: 1px solid var(--line); }
+.serving-info { margin: 8px 0; padding: 9px 11px; background: var(--mint); color: var(--green); }
+.serving-info:empty { display: none; }
+.manual-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 8px; }
+#manual-form fieldset { min-width: 0; margin: 0; padding: 8px 10px 0; border: 1px solid var(--line); border-radius: 12px; }
+#manual-form legend { padding-inline: 4px; }
+#label-fields .fine { margin-bottom: 6px; }
+#sheet[data-food-kind="dish"] #preview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 13px; }
+#sheet[data-food-kind="dish"] #preview > :first-child { grid-column: 1 / -1; font-size: 15px; }
+#search-status:not(:empty) + #result-items:not(:empty) { margin-top: 8px; }
+.manual-reason { margin-top: 4px; }

@@ -1,0 +1,411 @@
+# 04 蔬菜类及制品 (vegetables and products): 根菜, 鲜豆, 茄果瓜菜, 葱蒜, 嫩茎叶花菜, 水生, 野生, 蔬菜制品; per 100 g edible part
+白萝卜	萝卜 菜头 白菜头 radish daikon	ingredient	18	0.7	0.1	4.0	1.0	54	1根:800
+萝卜（红皮）	红皮萝卜 红水萝卜 red radish	ingredient	20	0.8	0.1	4.6	1.2	62
+萝卜（青）	青萝卜 卫青萝卜 绿萝卜 green radish	ingredient	27	0.8	0.2	6.0	0.8	70
+萝卜（心里美）	心里美 水萝卜 心里美萝卜	ingredient	27	0.8	0.2	6.0	0.8	85
+萝卜（红心）	红心萝卜 胭脂萝卜	ingredient	23	1.0	0.1	5.0	1.0	50
+樱桃萝卜	小萝卜 樱桃小萝卜 radish	ingredient	18	1.1	0.2	3.4	1.0	42	1个:15
+胡萝卜（红）	红萝卜 红胡萝卜 carrot	ingredient	39	1.0	0.2	8.8	1.1	71	1根:150
+胡萝卜（黄）	黄胡萝卜	ingredient	46	1.4	0.2	10.2	1.3	25	1根:150
+胡萝卜（紫）	紫胡萝卜 purple carrot	ingredient	36	1.0	0.2	9.0	2.8	60
+迷你胡萝卜	手指胡萝卜 baby carrot	ingredient	30	0.6	0.1	8.2	2.9	78	1根:10
+甜菜根	红菜头 甜菜头 甜菜 beetroot beet	ingredient	41	1.6	0.2	9.6	2.8	78	1个:150
+芜菁	蔓菁 圆根 盘菜 turnip	ingredient	30	1.4	0.1	6.3	0.9	70
+苤蓝	球茎甘蓝 擘蓝 芥兰头 kohlrabi	ingredient	27	1.3	0.2	5.7	1.3	30
+根芹	芹菜根 块根芹 celeriac	ingredient	42	1.5	0.3	9.2	1.8	100
+牛蒡	东洋萝卜 牛蒡根 burdock gobo	ingredient	76	3.0	0.1	17.3	3.0	8
+辣根	马萝卜 horseradish	ingredient	50	1.2	0.7	11.3	3.3	314
+欧防风	防风萝卜 美国防风 parsnip	ingredient	70	1.2	0.3	18.0	4.9	10
+芥菜头	大头菜 疙瘩头 根用芥菜 芥菜疙瘩	ingredient	31	1.9	0.2	6.0	1.4	66
+豆薯	凉薯 沙葛 地瓜（南方） 葛薯 jicama yam bean	ingredient	57	0.9	0.1	13.4	0.8	6
+菊芋	洋姜 鬼子姜 Jerusalem artichoke	ingredient	68	2.4	0.1	16.6	4.3	12
+甘露子	宝塔菜 螺丝菜 地蚕 草石蚕 Chinese artichoke	ingredient	73	2.2	0.1	16.7	1.6	5
+桔梗	道拉基 bellflower root	ingredient	79	2.1	0.1	19.0	3.2	5
+山葵（鲜）	山葵根 山嵛菜 wasabi root	ingredient	103	4.8	0.6	23.5	7.8	17
+四季豆	菜豆 芸豆 豆角 敏豆 刀豆角 green bean french bean	ingredient	31	2.0	0.4	5.7	1.5	9
+豇豆（长）	长豆角 长豆 豆角 带豆 long bean yardlong bean kacang panjang	ingredient	32	2.7	0.2	5.8	1.8	5
+豇豆（短）	白豆角 短豇豆	ingredient	33	2.9	0.3	5.9	2.3	2
+荷兰豆	雪豆 软荚豌豆 小荷兰豆 snow pea	ingredient	30	2.5	0.3	4.9	1.4	9
+甜豆	蜜豆 甜蜜豆 sugar snap pea	ingredient	38	2.8	0.2	7.6	2.6	4
+毛豆	菜用大豆 青毛豆 枝豆 edamame	ingredient	131	13.1	5.0	10.5	4.0	4
+毛豆仁（冷冻）	冷冻毛豆 毛豆米 shelled edamame	packaged	120	11.9	5.2	8.9	5.2	6
+蚕豆（鲜）	胡豆 罗汉豆 鲜蚕豆 broad bean fava bean	ingredient	111	8.8	0.4	19.5	3.1	4
+豌豆（鲜）	青豆 青豌豆 鲜豌豆 green pea	ingredient	111	7.4	0.3	21.2	3.0	1
+豌豆（冷冻）	冷冻青豆 冷冻豌豆 frozen peas	packaged	70	5.2	0.4	13.6	4.5	108
+扁豆	眉豆 峨眉豆 鹊豆 白扁豆角 hyacinth bean	ingredient	41	2.7	0.2	8.2	2.1	4
+刀豆	大刀豆 sword bean	ingredient	40	3.1	0.3	7.0	1.8	9
+四棱豆	四角豆 杨桃豆 龙豆 翼豆 winged bean kacang botol	ingredient	34	2.9	0.4	6.0	2.6	4
+油豆角	东北油豆角 黄金钩	ingredient	30	2.4	0.3	5.0	1.4	5
+架豆	无筋豆 芸豆角	ingredient	34	2.2	0.3	6.6	2.0	6
+皇帝豆	利马豆 棉豆 lima bean	ingredient	107	7.0	0.9	20.2	4.9	8
+臭豆	班尼豆 petai stink bean	ingredient	64	6.0	1.6	8.0	3.0	5
+秋葵	羊角豆 黄秋葵 毛茄 okra lady's finger bendi	ingredient	26	2.0	0.1	6.2	3.9	4	1根:15
+黄豆芽	大豆芽 黄豆芽菜 soybean sprouts	ingredient	47	4.5	1.6	4.5	1.5	7
+黑豆芽	黑豆苗芽	ingredient	38	4.1	0.9	4.0	1.5	5
+豌豆苗	豆苗 豌豆尖 豆苗菜 大豆苗 pea shoots pea sprouts dou miao	ingredient	38	4.0	0.8	4.6	1.9	19
+花生芽	花生芽菜 peanut sprouts	ingredient	51	4.0	2.0	5.0	1.6	5
+苜蓿芽	alfalfa sprouts	ingredient	27	4.0	0.7	2.1	1.9	6
+萝卜苗	娃娃萝卜苗 萝卜芽 daikon sprouts	ingredient	23	2.0	0.5	3.0	1.0	10
+荞麦苗	荞麦芽苗	ingredient	36	3.7	0.6	5.0	2.0	5
+番茄（樱桃）	圣女果 小番茄 樱桃番茄 小西红柿 cherry tomato	ingredient	25	1.0	0.2	5.8	1.8	17	1个:15
+番茄（牛）	牛番茄 大番茄 beef tomato	ingredient	19	0.9	0.2	3.9	1.2	5	1个:250
+番茄（罐头）	番茄罐头 去皮番茄罐头 整番茄 canned tomato	packaged	19	0.9	0.2	4.0	1.0	180
+番茄干	晒干番茄 sun-dried tomato	packaged	282	14.1	3.0	55.8	12.3	2095
+茄子（圆）	圆茄 圆茄子 eggplant	ingredient	25	1.0	0.2	5.4	1.3	5
+茄子（长）	长茄子 紫长茄 茄瓜 矮瓜 Chinese eggplant brinjal	ingredient	21	1.1	0.1	4.9	1.9	6	1根:200
+茄子（绿皮）	青茄 绿茄子 青茄子	ingredient	22	1.0	0.1	5.1	1.7	7
+茄子（泰国）	泰国茄 小圆茄 Thai eggplant	ingredient	22	1.0	0.2	5.8	3.5	4
+甜椒（红）	红椒 红甜椒 红灯笼椒 红彩椒 red bell pepper capsicum	ingredient	26	1.0	0.3	6.0	2.1	4	1个:180
+甜椒（黄）	黄椒 黄甜椒 黄灯笼椒 黄彩椒 yellow bell pepper	ingredient	29	1.0	0.2	6.3	0.9	2	1个:180
+甜椒（橙）	橙椒 橙色彩椒 orange bell pepper	ingredient	27	1.0	0.2	6.0	1.5	4	1个:180
+尖椒	青尖椒 线椒 牛角椒 杭椒 青辣椒 green chili	ingredient	27	1.4	0.3	5.8	2.1	2	1个:40
+螺丝椒	螺丝辣椒	ingredient	25	1.0	0.3	5.5	2.0	3
+辣椒（红小）	小米辣 朝天椒 指天椒 红辣椒 bird's eye chili chili padi	ingredient	38	1.3	0.4	8.9	3.2	3
+辣椒（红尖）	红尖椒 大红椒 红辣椒 red chili	ingredient	32	1.5	0.3	7.0	2.5	4
+辣椒（干）	干辣椒 干红辣椒 辣椒干 dried chili	packaged	315	15.0	12.0	57.7	41.7	4
+墨西哥辣椒	哈拉佩纽 jalapeno	ingredient	28	0.9	0.4	6.5	2.8	3
+黄瓜（水果）	水果黄瓜 迷你黄瓜 小黄瓜 mini cucumber	ingredient	14	0.7	0.1	2.8	0.6	4	1根:100
+黄瓜（日本）	日本黄瓜 Japanese cucumber	ingredient	16	0.8	0.2	3.0	0.7	2	1根:200
+黄瓜（老）	老黄瓜 黄皮黄瓜	ingredient	14	0.6	0.2	2.8	0.6	3
+冬瓜	枕瓜 东瓜 winter melon wax gourd	ingredient	11	0.3	0.2	2.4	0.7	2
+节瓜	毛瓜 毛节瓜 hairy gourd fuzzy melon	ingredient	11	0.6	0.1	2.6	1.2	1	1个:300
+南瓜	倭瓜 番瓜 饭瓜 金瓜 pumpkin	ingredient	23	0.7	0.1	5.3	0.8	1
+南瓜（日本）	日本南瓜 栗子南瓜 板栗南瓜 kabocha	ingredient	56	1.6	0.2	13.0	2.0	1
+南瓜（贝贝）	贝贝南瓜 小南瓜	ingredient	64	1.5	0.2	15.2	2.4	3	1个:300
+南瓜（老）	老南瓜 黄南瓜 蜜本南瓜	ingredient	34	0.9	0.1	7.9	1.1	1
+南瓜（嫩）	嫩南瓜 青南瓜	ingredient	18	0.8	0.1	3.9	0.8	1
+南瓜（奶油）	奶油南瓜 胡桃南瓜 butternut squash	ingredient	48	1.0	0.1	11.7	2.0	4
+笋瓜	印度南瓜	ingredient	24	0.5	0.1	5.7	0.7	1
+丝瓜	水瓜 线瓜 天罗 luffa sponge gourd	ingredient	21	1.0	0.2	4.2	0.6	3	1根:300
+丝瓜（有棱）	胜瓜 棱角丝瓜 八角丝瓜 angled luffa ridged gourd	ingredient	20	1.0	0.2	4.0	0.8	3	1根:300
+苦瓜	凉瓜 癞葡萄 bitter gourd bitter melon	ingredient	22	1.0	0.1	4.9	1.4	3	1根:250
+苦瓜（白玉）	白苦瓜 白玉苦瓜	ingredient	19	0.9	0.1	4.3	1.5	3
+佛手瓜	合掌瓜 隼人瓜 洋丝瓜 chayote	ingredient	18	1.2	0.1	3.8	1.2	1	1个:250
+西葫芦	角瓜 美洲南瓜 茭瓜 zucchini courgette	ingredient	19	0.8	0.2	3.8	0.6	5	1根:300
+西葫芦（黄）	黄西葫芦 黄金西葫芦 yellow squash	ingredient	19	1.2	0.3	3.4	1.1	2
+葫芦	瓠瓜 瓠子 蒲瓜 扁蒲 夜开花 葫芦瓜 bottle gourd calabash	ingredient	16	0.7	0.1	3.5	0.8	1
+金丝瓜	搅瓜 鱼翅瓜 spaghetti squash	ingredient	32	0.6	0.6	6.9	1.5	17
+蛇瓜	蛇豆 snake gourd	ingredient	19	0.6	0.3	3.9	0.6	3
+越瓜	菜瓜 梢瓜 白瓜	ingredient	13	0.6	0.2	2.5	0.4	2
+飞碟瓜	碟瓜 pattypan squash	ingredient	19	1.2	0.2	3.8	1.2	1
+青木瓜	生木瓜 番木瓜（青） green papaya	ingredient	28	0.6	0.1	6.9	1.7	8
+大葱	京葱 山东大葱 葱白 Welsh onion leek	ingredient	33	1.7	0.3	6.5	1.3	5	1根:200
+小葱	香葱 青葱 葱花 葱 spring onion scallion	ingredient	27	1.6	0.4	4.9	1.4	10	1根:10
+细香葱	虾夷葱 chives	ingredient	32	3.3	0.7	4.4	2.5	3
+韭葱	洋大蒜 扁叶葱 leek	ingredient	62	1.5	0.3	14.2	1.8	20
+洋葱（紫）	红洋葱 紫皮洋葱 red onion	ingredient	40	1.1	0.2	9.0	0.9	4	1个:200
+洋葱（白）	白洋葱 white onion	ingredient	36	0.9	0.1	8.5	1.5	4	1个:200
+洋葱（黄）	黄洋葱 黄皮洋葱 yellow onion	ingredient	37	1.1	0.2	8.1	0.9	4	1个:200
+红葱头	干葱 小洋葱 火葱 冬葱 shallot bawang merah	ingredient	72	2.5	0.1	16.8	3.2	12	1个:15
+韭菜	韭 起阳草 garlic chives Chinese chives	ingredient	28	2.4	0.4	4.5	1.4	8
+韭黄	韭芽 黄韭 yellow chives	ingredient	24	2.3	0.2	3.9	1.2	7
+韭菜花	韭花 韭薹 韭菜苔 flowering chives	ingredient	31	2.2	0.3	5.7	1.9	2
+野韭菜	山韭菜 wild chives	ingredient	33	3.0	0.5	5.0	2.0	5
+沙葱	蒙古韭	ingredient	31	2.7	0.5	5.0	2.0	5
+蒜苗	青蒜 蒜叶 大蒜苗 garlic leaves	ingredient	40	2.1	0.4	8.0	1.8	5
+蒜薹	蒜苔 蒜心 蒜毫 garlic scape	ingredient	66	2.0	0.1	15.4	2.5	4
+蒜黄	黄蒜苗	ingredient	24	2.5	0.2	3.8	1.4	5
+蒜（紫皮）	紫皮蒜 紫皮大蒜	ingredient	134	5.2	0.2	28.4	1.2	20	1瓣:5
+蒜（白皮）	白皮蒜 白皮大蒜	ingredient	128	4.5	0.2	27.6	1.1	20	1瓣:5
+独蒜	独头蒜 独子蒜	ingredient	127	4.8	0.2	27.0	1.2	8	1个:15
+小根蒜	薤白 野蒜 山蒜 小蒜	ingredient	119	3.4	0.4	26.0	0.9	5
+藠头	荞头 薤 Chinese onion rakkyo	ingredient	61	1.6	0.2	14.0	1.4	12
+姜	生姜 老姜 ginger	ingredient	46	1.3	0.6	10.3	2.7	15	1片:5
+姜（嫩）	子姜 仔姜 嫩姜 young ginger	ingredient	21	0.7	0.6	3.7	0.9	2
+姜（干）	干姜 干姜片 dried ginger	packaged	356	9.1	5.7	76.0	17.7	10
+南姜	高良姜 良姜 蓝姜 galangal lengkuas	ingredient	51	1.2	0.5	11.5	2.0	8
+沙姜	山奈 三奈 sand ginger kencur	ingredient	55	1.4	0.6	12.0	2.0	8
+姜黄（鲜）	黄姜 鲜姜黄 turmeric kunyit	ingredient	63	1.8	1.0	13.0	2.5	10
+香茅	柠檬草 香茅草 lemongrass serai	ingredient	103	1.8	0.5	25.3	5.0	6	1根:30
+芥兰	芥蓝 格蓝 kailan Chinese kale gai lan	ingredient	22	2.8	0.4	2.6	1.6	51
+芥兰（小）	芥兰苗 小芥兰 baby kailan	ingredient	21	2.4	0.3	3.0	1.7	40
+菜心（紫）	红菜薹 紫菜薹 红菜苔 洪山菜薹	ingredient	28	2.9	0.1	4.3	0.9	2
+油菜	上海青 青江菜 小棠菜 汤匙白 Shanghai green	ingredient	25	1.8	0.5	3.8	1.1	56
+油菜（小）	油菜心 小油菜 小上海青 baby Shanghai green	ingredient	17	1.3	0.3	2.7	1.1	74
+油菜薹	油菜苔 菜苔 rapeseed shoots	ingredient	28	3.2	0.4	4.0	2.0	5
+奶白菜	奶油白菜 白菜仔 奶白 nai bai	ingredient	17	1.5	0.3	2.5	0.9	60
+鸡毛菜	小白菜苗 白菜秧 鸡毛白	ingredient	18	2.0	0.3	2.2	1.0	73
+娃娃菜	小黄芽白 迷你白菜 baby napa cabbage wawa cai	ingredient	17	1.9	0.2	2.4	0.8	36	1棵:200
+大白菜（青口）	青口白菜 天津绿 青麻叶白菜	ingredient	17	1.4	0.1	3.0	0.9	70
+大白菜（黄心）	黄芽白 黄心白菜 绍菜 黄芽菜 napa cabbage	ingredient	16	1.2	0.1	3.0	0.8	52
+塔菇菜	塔菜 乌塌菜 塌棵菜 黑菜 太古菜 tatsoi	ingredient	28	2.6	0.4	4.2	1.4	115
+苋菜（绿）	绿苋菜 青苋菜 汉菜 白苋菜 amaranth bayam	ingredient	30	2.8	0.3	5.0	2.2	32
+苋菜（红）	红苋菜 红汉菜 杂色苋菜 red amaranth bayam merah	ingredient	35	2.8	0.4	5.9	1.8	42
+空心菜	蕹菜 通菜 藤菜 通心菜 kang kong water spinach	ingredient	23	2.2	0.3	3.6	1.4	94
+空心菜（旱）	旱蕹菜 小叶空心菜 竹叶菜	ingredient	22	2.1	0.3	3.4	1.4	60
+油麦菜	莜麦菜 A菜 麦菜 长叶莴苣 Indian lettuce	ingredient	16	1.4	0.4	2.1	0.6	80
+苦麦菜	苦脉菜 苦荬菜 苦麦 bitter lettuce	ingredient	19	1.6	0.3	3.0	1.3	20
+生菜（球）	西生菜 球生菜 结球莴苣 玻璃生菜 iceberg lettuce	ingredient	15	1.3	0.3	2.0	0.7	33
+生菜（罗马）	罗马生菜 长叶生菜 cos romaine lettuce	ingredient	17	1.2	0.3	3.3	2.1	8
+生菜（奶油）	奶油生菜 软叶生菜 butterhead lettuce	ingredient	17	1.4	0.2	2.9	1.1	5
+生菜（紫叶）	紫叶生菜 红叶生菜 罗莎红 red leaf lettuce	ingredient	14	1.3	0.2	2.3	0.9	25
+苦苣	苦菊 皱叶苦苣 endive frisee	ingredient	14	1.3	0.2	3.4	3.1	22
+菊苣	比利时菊苣 苦白菜 chicory witloof	ingredient	14	0.9	0.1	4.0	3.1	2
+紫菊苣	红菊苣 radicchio	ingredient	25	1.4	0.3	4.5	0.9	22
+芝麻菜	火箭菜 臭菜 rocket arugula	ingredient	28	2.6	0.7	3.7	1.6	27
+羽衣甘蓝	kale 绿叶甘蓝 叶牡丹	ingredient	53	4.3	0.9	8.8	3.6	38
+抱子甘蓝	球芽甘蓝 小椰菜 孢子甘蓝 Brussels sprouts	ingredient	45	3.4	0.3	9.0	3.8	25
+卷心菜	圆白菜 包菜 洋白菜 甘蓝 椰菜 包心菜 结球甘蓝 cabbage kubis	ingredient	24	1.5	0.2	4.6	1.0	27
+卷心菜（尖头）	牛心菜 尖头包菜 牛心甘蓝 尖包菜	ingredient	23	1.4	0.2	4.5	1.0	28
+卷心菜（平头）	平包菜 扁包菜 手撕包菜	ingredient	24	1.3	0.2	4.8	1.1	25
+紫甘蓝	紫包菜 红包菜 紫椰菜 紫圆白菜 red cabbage	ingredient	25	1.2	0.2	6.2	3.2	27
+皱叶甘蓝	皱叶包菜 savoy cabbage	ingredient	27	2.0	0.1	6.1	3.1	28
+菜花	花椰菜 花菜 白花菜 椰菜花 cauliflower	ingredient	26	2.1	0.2	4.6	1.2	32
+菜花（松花）	松花菜 有机花菜 散花菜 青梗松花	ingredient	22	2.1	0.2	3.9	1.8	10
+宝塔花菜	罗马花椰菜 青宝塔 romanesco	ingredient	29	2.8	0.3	5.0	2.5	23
+紫花菜	紫色花椰菜 紫菜花 purple cauliflower	ingredient	24	2.0	0.3	4.5	2.5	25
+西兰苔	西兰花苗 芥兰花 小西兰花 broccolini	ingredient	34	3.0	0.4	5.6	2.0	25
+芹菜（茎）	旱芹 药芹 芹菜 本芹 celery	ingredient	22	1.2	0.2	4.5	1.2	159
+芹菜（叶）	芹菜叶	ingredient	35	2.6	0.6	5.9	2.2	83
+西芹	美芹 西洋芹 洋芹菜 celery stalk	ingredient	12	0.6	0.1	3.0	1.6	74	1根:60
+水芹	水芹菜 野芹菜 Chinese water celery	ingredient	20	1.4	0.2	3.9	1.5	50
+山芹菜	山芹 鸭脚板	ingredient	34	3.2	0.5	5.5	2.5	10
+香芹	欧芹 法香 洋香菜 parsley	ingredient	38	3.0	0.8	6.3	3.3	56
+芫荽	香菜 胡荽 盐荽 元荽 coriander cilantro daun ketumbar	ingredient	33	1.8	0.4	6.2	1.2	49
+茼蒿	蓬蒿 春菊 皇帝菜 打某菜 crown daisy chrysanthemum greens	ingredient	24	1.9	0.3	3.9	1.2	161
+茼蒿（大叶）	大叶茼蒿 板叶茼蒿 圆叶茼蒿	ingredient	22	1.8	0.3	3.7	1.2	150
+蒿子秆	蒿子杆 茼蒿秆	ingredient	22	1.8	0.3	3.5	1.2	160
+莴笋	莴苣 青笋 莴苣笋 香莴笋 stem lettuce celtuce	ingredient	15	1.0	0.1	2.8	0.6	37	1根:400
+莴笋叶	莴苣叶 莴笋尖	ingredient	20	1.4	0.2	3.6	1.0	39
+芦笋	石刁柏 露笋 青芦笋 asparagus	ingredient	22	1.4	0.1	4.9	1.9	3	1根:20
+芦笋（白）	白芦笋 white asparagus	ingredient	20	1.6	0.1	3.8	1.5	2
+茭白	茭笋 菰 高笋 菰笋 water bamboo	ingredient	26	1.2	0.2	5.9	1.9	6	1根:120
+竹笋	笋 鲜笋 bamboo shoot rebung	ingredient	23	2.6	0.2	3.6	1.8	0
+冬笋	冬竹笋 winter bamboo shoot	ingredient	42	4.1	0.1	6.5	0.8	5
+春笋	春竹笋 spring bamboo shoot	ingredient	25	2.4	0.1	5.1	2.8	6
+毛竹笋	毛笋 楠竹笋	ingredient	21	2.2	0.2	3.5	1.6	6
+鞭笋	竹鞭笋 边笋	ingredient	21	2.6	0.1	3.5	2.0	4
+麻竹笋	麻笋 甜笋	ingredient	19	1.5	0.2	4.0	2.5	5
+莲藕	藕 莲菜 lotus root	ingredient	73	1.9	0.2	16.4	1.2	44	1节:300
+藕带	藕尖 藕簪 藕苗 young lotus root shoots	ingredient	19	1.0	0.1	4.0	1.0	10
+豆瓣菜	西洋菜 水田芥 水蔊菜 watercress	ingredient	20	2.9	0.5	1.5	1.2	61
+莼菜	水葵 马蹄草 brasenia water shield	ingredient	19	1.4	0.1	3.3	0.5	8
+蒲菜	香蒲 蒲笋 蒲儿菜	ingredient	14	1.2	0.1	2.4	0.9	30
+芋头梗	芋荷 芋苗 芋梗 芋头苗 taro stem	ingredient	14	0.5	0.2	3.1	1.0	5
+番薯叶	地瓜叶 红薯叶 薯叶 甘薯叶 番薯苗 sweet potato leaves	ingredient	28	2.8	0.3	4.0	1.0	40
+枸杞叶	枸杞菜 枸杞头 枸杞苗 goji leaves wolfberry leaves	ingredient	47	5.6	1.1	4.5	1.6	30
+红凤菜	紫背菜 观音菜 血皮菜 紫背天葵 Okinawa spinach	ingredient	22	2.0	0.5	3.0	1.5	20
+木耳菜	落葵 潺菜 软浆叶 胭脂菜 Malabar spinach	ingredient	17	1.6	0.3	2.8	1.5	47
+树仔菜	守宫木 天绿香 马来菜 sayur manis star gooseberry leaves	ingredient	60	6.0	0.5	9.0	2.5	10
+佛手瓜苗	龙须菜 佛手瓜尖 合掌瓜苗 chayote shoots	ingredient	27	3.3	0.5	3.0	1.5	5
+南瓜苗	南瓜藤 南瓜尖 南瓜叶 pumpkin shoots	ingredient	26	2.7	0.4	3.6	1.6	5
+叶甜菜	牛皮菜 莙荙菜 厚皮菜 君达菜 Swiss chard	ingredient	21	1.8	0.2	3.7	1.6	213
+芥菜（大叶）	大芥菜 盖菜 包心芥菜 芥菜 大芥 mustard greens	ingredient	27	1.8	0.4	4.7	1.2	29
+芥菜（小叶）	小芥菜 叶用芥菜 细叶芥菜	ingredient	25	2.5	0.4	3.6	1.6	30
+雪里蕻（鲜）	鲜雪里蕻 雪里红 春不老 鲜雪菜 potherb mustard	ingredient	27	2.0	0.4	4.7	1.6	31
+芥菜（茎用）	青菜头 茎瘤芥 榨菜头 菜头	ingredient	13	1.3	0.2	2.9	2.8	41
+儿菜	抱子芥 超生菜 娃娃菜（四川）	ingredient	20	1.5	0.2	3.5	1.0	25
+冬寒菜	冬苋菜 葵菜 冬葵 滑菜	ingredient	45	3.9	0.4	7.6	2.2	78
+冰菜	冰草 水晶冰菜 ice plant	ingredient	16	1.0	0.2	3.0	1.0	100
+穿心莲（菜）	穿心莲 心叶日中花 露草	ingredient	31	2.5	0.5	5.0	2.0	10
+茴香	小茴香菜 茴香苗 茴香菜 香丝菜 fennel greens	ingredient	27	2.5	0.4	4.2	1.6	186
+球茎茴香	佛罗伦萨茴香 甜茴香 fennel bulb	ingredient	30	1.2	0.2	7.3	3.1	52
+莳萝	土茴香 刁草 dill	ingredient	48	3.5	1.1	7.0	2.1	61
+紫苏叶	紫苏 苏叶 白苏 perilla shiso	ingredient	43	3.8	0.5	7.6	3.6	5
+薄荷叶	薄荷 留兰香 mint	ingredient	40	3.3	0.7	8.4	6.8	30
+罗勒	九层塔 金不换 兰香 basil	ingredient	26	3.2	0.6	2.7	1.6	4
+叻沙叶	越南香菜 越南芫荽 laksa leaf daun kesum	ingredient	38	2.5	0.5	7.0	2.5	5
+斑兰叶	香兰叶 七叶兰 pandan leaf	ingredient	21	1.0	0.3	5.0	3.0	5
+咖喱叶	可因氏月橘叶 curry leaves	ingredient	95	6.1	1.0	18.7	6.4	10
+青柠叶	箭叶橙叶 泰国柠檬叶 kaffir lime leaf daun limau purut	ingredient	35	1.0	0.5	9.0	5.0	5
+鸭儿芹	三叶芹 野蜀葵 mitsuba	ingredient	12	1.0	0.1	2.9	2.3	3
+蘘荷	阳荷 茗荷 myoga	ingredient	11	0.9	0.1	2.6	2.1	1
+洋蓟	朝鲜蓟 菜蓟 artichoke	ingredient	46	3.3	0.2	10.5	5.4	94
+食用仙人掌	仙人掌 米邦塔 nopal	ingredient	15	1.3	0.1	3.3	2.2	21
+芦荟	芦荟肉 aloe vera	ingredient	9	0.2	0.2	2.0	1.0	10
+辣木叶	moringa leaves 鼓槌树叶	ingredient	79	9.4	1.4	8.3	2.0	9
+鼓槌豆	辣木果 辣木荚 drumstick moringa pod	ingredient	38	2.1	0.2	8.5	3.2	42
+百合（鲜）	百合 鲜百合 兰州百合 lily bulb	ingredient	165	3.2	0.1	38.8	1.7	7
+百合（干）	干百合 百合干 dried lily bulb	packaged	344	6.7	0.5	79.1	1.7	37
+黄花菜（鲜）	鲜黄花菜 鲜金针 萱草 daylily fresh	ingredient	53	2.0	0.4	11.0	1.5	10
+黄花菜	金针菜 金针 干黄花菜 dried daylily	packaged	214	19.4	1.4	34.9	7.7	59
+南瓜花	金瓜花 pumpkin flower	ingredient	16	1.0	0.1	3.3	0.9	5
+槐花	洋槐花 刺槐花 locust flower	ingredient	82	3.1	0.7	17.0	2.2	3
+菊花脑	菊花叶 菊花涝 路边黄	ingredient	32	3.2	0.5	5.3	3.4	30
+玉米笋	珍珠笋 小玉米 baby corn	ingredient	26	1.9	0.2	5.2	2.0	20
+姜花	姜荷花 ginger flower	ingredient	18	1.0	0.2	4.0	2.0	5
+菱角	菱 菱角肉 water caltrop	ingredient	101	4.5	0.1	21.4	1.7	6
+荸荠	马蹄 地栗 乌芋 water chestnut	ingredient	61	1.2	0.2	14.2	1.1	16	1个:20
+慈姑	茨菰 慈菇 剪刀草 arrowhead	ingredient	97	4.6	0.2	19.9	1.4	39
+水蕨	过猫 过沟菜蕨 蕨菜苗 paku pakis fiddlehead fern	ingredient	39	4.6	0.4	5.5	2.5	1
+蕨菜	蕨 拳菜 龙头菜 蕨菜（鲜） bracken fern	ingredient	42	1.6	0.4	9.0	1.8	8
+蕨菜（米汀）	midin 沙巴蕨菜 砂拉越蕨菜 jungle fern	ingredient	33	2.5	0.5	6.0	3.0	5
+蕨菜（干）	干蕨菜 蕨菜干	packaged	200	6.6	0.9	54.2	25.5	20
+荠菜	地菜 护生草 荠荠菜 shepherd's purse	ingredient	31	2.9	0.4	4.7	1.7	32
+马兰头	马兰 鸡儿肠 红梗菜 Indian aster	ingredient	28	2.4	0.4	4.6	1.6	15
+香椿	香椿芽 香椿头 椿芽 Chinese toon	ingredient	50	1.7	0.4	10.9	1.8	5
+蒲公英叶	婆婆丁 蒲公英 dandelion greens	ingredient	47	2.7	0.7	9.2	3.5	76
+苦菜	苣荬菜 败酱草 苦苣菜 曲麻菜	ingredient	42	2.8	0.6	9.0	5.4	8
+灰灰菜	灰菜 藜 lamb's quarters	ingredient	41	3.5	0.8	6.0	2.2	42
+野苋菜	野苋 刺苋	ingredient	56	5.5	0.6	8.0	1.6	19
+马齿苋	长寿菜 瓜子菜 马齿菜 purslane	ingredient	28	2.3	0.5	3.9	0.7	45
+鱼腥草	折耳根 蕺菜 侧耳根 fish mint	ingredient	33	2.2	0.4	8.0	5.5	3
+蒌蒿	芦蒿 藜蒿 水蒿	ingredient	34	3.6	0.6	4.6	2.0	8
+刺嫩芽	刺老芽 楤木芽 龙牙楤木	ingredient	37	4.0	0.4	5.5	2.5	5
+苜蓿	草头 金花菜 光叶苜蓿 alfalfa greens	ingredient	64	3.9	1.0	10.9	2.1	6
+萝卜缨	萝卜叶 萝卜菜 radish greens	ingredient	27	2.6	0.3	4.1	1.4	47
+榆钱	榆树钱 榆钱儿 elm samara	ingredient	63	4.8	0.4	12.2	4.3	1
+紫萁	薇菜 牛毛广 royal fern	ingredient	28	2.2	0.3	5.5	2.8	5
+车前草	车轮菜 车前 plantain greens	ingredient	58	4.0	1.0	10.0	3.3	30
+扫帚苗	地肤苗 地肤 broom cypress shoots	ingredient	56	5.2	0.8	8.0	2.2	5
+柳芽	柳树芽 柳蒿芽	ingredient	43	3.7	0.6	7.0	2.5	5
+野芹菜	野芹	ingredient	32	2.6	0.4	5.5	2.0	40
+珍珠菜	白花蒿 鸭脚艾	ingredient	24	2.5	0.4	3.5	1.6	20
+榨菜	涪陵榨菜 榨菜头（腌） zha cai Sichuan pickled mustard tuber	packaged	33	2.2	0.3	6.5	2.1	4253
+榨菜丝	榨菜丝（袋装） 低盐榨菜 shredded zha cai	packaged	42	1.9	0.3	9.0	2.0	2500
+榨菜（红油）	红油榨菜 麻辣榨菜	packaged	72	2.0	4.0	8.0	2.0	3500
+酸菜	东北酸菜 酸白菜 渍菜 pickled Chinese cabbage suan cai	packaged	15	1.1	0.2	2.4	0.5	43
+酸菜（四川）	四川酸菜 酸菜鱼酸菜 青菜酸菜 泡青菜 pickled mustard greens	packaged	18	1.5	0.3	3.0	1.5	1300
+咸酸菜	潮汕咸菜 酸芥菜 咸菜 kiam chye salted mustard greens	packaged	19	1.2	0.3	3.6	1.4	1800
+梅干菜	霉干菜 干菜 梅菜 梅菜干 mui choy preserved mustard	packaged	114	5.7	0.8	27.0	12.0	2800
+梅菜（甜）	甜梅菜 甜冬菜 sweet preserved mustard	packaged	144	2.5	0.4	35.0	5.0	3000
+雪菜（腌）	腌雪里蕻 雪菜 咸雪菜 雪里红（腌） pickled potherb mustard	packaged	20	2.4	0.2	3.3	2.1	3304
+冬菜	天津冬菜 川冬菜 潮州冬菜 tung choi preserved cabbage	packaged	61	4.8	0.6	11.0	4.0	7228
+大头菜（腌）	腌大头菜 酱大头菜 咸大头菜 头菜 云南大头菜	packaged	54	2.4	0.3	11.7	2.4	4624
+芥菜头（腌）	咸菜疙瘩 腌芥菜头 咸芥菜头	packaged	35	2.2	0.2	7.0	2.0	4300
+芽菜（宜宾）	宜宾芽菜 碎米芽菜 芽菜	packaged	139	5.0	1.0	30.0	5.0	5000
+萝卜干	菜脯 菜甫 咸萝卜干 chai poh dried preserved radish	packaged	67	3.3	0.2	14.6	3.4	4203
+萝卜干（甜）	甜菜脯 甜萝卜干 sweet chai poh	packaged	127	2.0	0.5	30.0	3.0	2500
+萝卜干（香辣）	香辣萝卜干 麻辣萝卜干 萝卜丁	packaged	77	2.0	3.0	12.0	3.0	2800
+腌萝卜	酱萝卜 腌白萝卜 酱萝卜条	packaged	32	1.3	0.2	7.0	1.3	2400
+酸萝卜	泡萝卜 酸萝卜条 pickled radish	packaged	14	0.8	0.1	3.0	1.0	1200
+萝卜（日式腌黄）	黄萝卜 腌黄萝卜 寿司萝卜 takuan	packaged	37	1.0	0.1	9.0	2.0	1500
+萝卜丝干	切干萝卜 萝卜条干 白萝卜干 dried radish strips	packaged	282	9.7	0.8	69.7	21.3	210
+泡菜（四川）	四川泡菜 泡菜 Sichuan pickles	packaged	17	1.0	0.2	3.4	1.2	1600
+泡菜（韩式）	韩国泡菜 辣白菜 kimchi	packaged	15	1.1	0.5	2.4	1.6	498
+泡菜（萝卜块）	韩式萝卜泡菜 萝卜块泡菜 kkakdugi	packaged	24	1.2	0.3	5.0	1.6	700
+泡菜（黄瓜）	韩式黄瓜泡菜 oi kimchi	packaged	19	1.0	0.3	3.5	1.0	600
+泡椒	野山椒 泡辣椒 泡椒（瓶装） pickled chili	packaged	22	1.2	0.5	4.5	2.5	2200
+剁辣椒	剁椒 湖南剁椒 chopped salted chili	packaged	33	1.5	1.0	6.0	3.0	2800
+泡姜	酸姜 泡子姜 pickled ginger	packaged	22	0.6	0.3	5.0	1.5	1300
+寿司姜	甜姜片 糖醋姜 gari sushi ginger	packaged	61	0.3	0.2	15.0	1.0	700
+糖蒜	甜蒜 糖醋蒜 sweet pickled garlic	packaged	120	2.1	0.2	28.0	1.0	1200
+腊八蒜	醋泡蒜 laba garlic	packaged	113	2.5	0.2	26.0	1.2	900
+藠头（腌）	酸藠头 甜荞头 腌荞头 pickled rakkyo	packaged	83	0.8	0.2	20.0	1.0	800
+黑蒜	发酵黑蒜 black garlic	packaged	209	6.0	0.4	47.0	3.5	19
+酱黄瓜	乳黄瓜 腌黄瓜 酱小黄瓜	packaged	44	2.0	0.3	9.0	1.2	3769
+酸黄瓜	腌渍黄瓜 莳萝酸黄瓜 pickle dill pickle gherkin	packaged	11	0.5	0.2	2.4	1.0	875
+甜酱瓜	花瓜 脆瓜 台湾脆瓜 甜脆瓜 pickled cucumber in soy	packaged	76	1.0	0.2	18.0	1.0	2000
+酱瓜	越瓜（酱） 酱菜瓜 腌瓜	packaged	39	2.0	0.2	8.0	1.5	3000
+橄榄菜	潮汕橄榄菜 olive vegetable	packaged	242	3.0	20.0	15.0	5.0	2300
+什锦酱菜	酱菜 八宝酱菜 什锦菜	packaged	76	3.0	1.0	15.0	2.5	4000
+酸豆角	泡豇豆 酸豇豆 pickled long beans	packaged	23	1.8	0.2	4.5	1.8	2000
+腌韭菜花	韭花酱 韭菜花酱	packaged	25	1.3	0.3	5.0	1.5	5000
+洋姜（腌）	酱洋姜 腌洋姜 腌菊芋	packaged	54	2.0	0.2	12.0	2.0	3000
+宝塔菜（酱）	酱螺丝菜 酱甘露子 酱宝塔菜	packaged	63	2.0	0.2	14.0	1.5	3500
+桔梗（腌）	拌桔梗 辣拌桔梗 腌道拉基	packaged	53	1.5	0.5	12.0	3.0	900
+酸笋	酸竹笋 螺蛳粉酸笋 sour bamboo shoots	packaged	17	1.6	0.2	3.0	1.8	300
+笋干	玉兰片 竹笋干 干笋 dried bamboo shoots	packaged	215	26.1	0.4	43.2	33.0	42
+竹笋（罐头）	罐头笋 笋罐头 canned bamboo shoots	packaged	20	1.7	0.4	3.2	1.4	7
+清水笋	水煮笋 袋装笋 真空笋	packaged	20	2.0	0.2	3.5	1.8	20
+雪菜笋丝	雪菜冬笋	packaged	44	2.5	2.0	5.0	2.0	1800
+腌萝卜（韩式黄）	韩式腌萝卜 紫菜包饭萝卜	packaged	41	0.8	0.1	10.0	1.5	1100
+酸辣白菜	辣白菜（中式） 酸辣大白菜	packaged	30	1.2	1.0	4.5	1.0	900
+腌芥菜心	潮州咸菜心 咸菜心	packaged	21	1.5	0.2	4.0	1.5	2500
+菜干	白菜干 青菜干 dried bok choy	packaged	241	14.0	1.2	56.0	25.0	300
+豆角干	干豇豆 干豆角	packaged	246	9.8	1.2	60.0	22.0	30
+茄子干	干茄子 茄干	packaged	235	7.0	0.8	60.0	20.0	20
+南瓜干	南瓜条 南瓜片（干）	packaged	313	6.0	1.0	75.0	10.0	20
+胡萝卜（脱水）	脱水胡萝卜 胡萝卜干	packaged	333	4.2	1.8	78.3	6.4	300
+苦瓜干	苦瓜片 苦瓜茶	packaged	253	10.0	1.0	65.0	28.0	60
+葫芦干	瓠瓜干 葫芦条 瓠子干 kanpyo	packaged	239	6.3	0.2	68.1	30.1	14
+香椿（腌）	腌香椿 咸香椿	packaged	53	3.0	0.5	10.0	2.0	4000
+马齿苋（干）	干马齿苋	packaged	253	15.0	2.5	50.0	15.0	200
+荠菜（冷冻）	冷冻荠菜	packaged	31	2.9	0.4	4.7	1.7	32
+西兰花（冷冻）	冷冻西兰花 frozen broccoli	packaged	30	2.8	0.3	5.4	3.0	24
+菠菜（冷冻）	冷冻菠菜 frozen spinach	packaged	31	3.6	0.6	4.2	2.9	74
+菜花（冷冻）	冷冻菜花 frozen cauliflower	packaged	25	2.0	0.3	4.7	2.3	24
+四季豆（冷冻）	冷冻四季豆 frozen green beans	packaged	33	1.8	0.2	7.4	2.8	3
+蚕豆（冷冻）	冷冻蚕豆 frozen broad beans	packaged	81	7.6	0.6	14.0	5.4	8
+混合蔬菜（冷冻）	冷冻杂菜 杂菜 青豆玉米胡萝卜 mixed vegetables	packaged	64	3.3	0.5	13.5	4.0	47
+芦笋（罐头）	罐头芦笋 canned asparagus	packaged	20	1.8	0.7	2.5	1.6	287
+荸荠（罐头）	马蹄罐头 canned water chestnut	packaged	50	1.1	0.1	12.3	2.2	8
+玉米笋（罐头）	罐头玉米笋 canned baby corn	packaged	19	1.1	0.2	3.7	1.0	300
+甜菜根（罐头）	罐头甜菜根 canned beetroot	packaged	30	0.9	0.1	7.2	1.7	194
+番茄丁（罐头）	番茄碎罐头 diced tomatoes	packaged	19	0.8	0.1	4.3	1.0	115
+番茄汁	tomato juice 番茄果汁	packaged	22	0.8	0.3	4.2	0.4	253
+胡萝卜汁	carrot juice	packaged	41	0.9	0.2	9.3	0.8	66
+芹菜汁	celery juice	packaged	16	0.5	0.1	3.5	0.6	90
+油葱酥	红葱酥 炸红葱头 炸洋葱酥 fried shallots bawang goreng	packaged	507	5.0	35.0	45.0	4.0	50
+蒜酥	炸蒜 金蒜 fried garlic	packaged	455	10.0	25.0	50.0	5.0	30
+姜（糖渍）	糖姜 姜糖片 crystallized ginger	packaged	348	0.2	0.2	87.0	1.5	11
+莼菜（瓶装）	瓶装莼菜 西湖莼菜	packaged	19	1.4	0.1	3.3	0.5	8
+莲藕（真空）	真空藕 袋装藕片	packaged	61	1.5	0.2	14.0	1.2	60
+西兰花（水煮）	焯西兰花 白灼西兰花 boiled broccoli	dish	35	2.4	0.4	7.2	3.3	41
+菜花（水煮）	焯菜花 boiled cauliflower	dish	24	1.8	0.5	4.1	2.3	15
+胡萝卜（水煮）	煮胡萝卜 boiled carrot	dish	32	0.8	0.2	8.2	3.0	58
+菠菜（焯水）	焯菠菜 煮菠菜 boiled spinach	dish	25	3.0	0.3	3.8	2.4	70
+南瓜（蒸）	蒸南瓜 steamed pumpkin	dish	22	0.7	0.1	5.0	1.1	1
+南瓜（日本，蒸）	蒸板栗南瓜 蒸栗子南瓜	dish	60	1.6	0.2	14.0	2.2	2
+冬瓜（煮）	煮冬瓜 清水冬瓜	dish	11	0.3	0.2	2.3	0.7	2
+四季豆（水煮）	煮豆角 boiled green beans	dish	36	1.9	0.3	7.9	3.2	1
+芥兰（白灼）	白灼芥兰（无酱汁） 焯芥兰	dish	23	2.6	0.4	3.0	1.7	40
+菜心（白灼）	白灼菜心（无酱汁） 焯菜心	dish	20	2.0	0.3	3.0	1.5	30
+小白菜（焯水）	焯小白菜 白灼小白菜	dish	14	1.5	0.2	2.0	1.0	50
+空心菜（焯水）	焯空心菜 白灼通菜	dish	21	2.0	0.3	3.5	1.8	80
+卷心菜（水煮）	煮包菜 boiled cabbage	dish	24	1.3	0.1	5.5	1.9	8
+大白菜（煮）	煮白菜 清水白菜	dish	14	1.1	0.2	2.4	0.8	50
+莲藕（煮）	煮藕 boiled lotus root	dish	65	1.6	0.1	16.0	3.1	45
+毛豆（水煮）	煮毛豆 盐水毛豆（少盐） boiled edamame	dish	120	11.9	5.2	8.9	5.2	6
+豌豆（水煮）	煮青豆 boiled green peas	dish	75	5.4	0.2	15.6	5.5	3
+芦笋（水煮）	焯芦笋 boiled asparagus	dish	24	2.4	0.2	4.1	2.0	14
+秋葵（水煮）	焯秋葵 白灼秋葵 boiled okra	dish	22	1.9	0.2	4.5	2.5	6
+茄子（蒸）	蒸茄子 steamed eggplant	dish	35	0.8	0.2	8.7	2.5	1
+苦瓜（水煮）	焯苦瓜 boiled bitter gourd	dish	18	0.8	0.2	4.3	2.0	6
+黄豆芽（水煮）	焯黄豆芽	dish	43	4.0	1.4	4.2	1.4	7
+西葫芦（水煮）	煮西葫芦 boiled zucchini	dish	17	1.1	0.4	2.7	1.0	3
+洋葱（煮）	煮洋葱 boiled onion	dish	45	1.4	0.2	10.2	1.4	3
+番茄（煮）	煮番茄 stewed tomato	dish	26	1.0	0.1	5.6	0.7	11
+竹笋（煮）	煮竹笋 boiled bamboo shoots	dish	13	1.5	0.2	1.9	1.0	4
+荸荠（煮）	煮马蹄	dish	56	1.0	0.1	13.5	1.5	14
+油菜（焯水）	焯上海青 白灼油菜	dish	22	1.6	0.4	3.5	1.2	50
+娃娃菜（煮）	上汤娃娃菜（无汤） 煮娃娃菜	dish	16	1.6	0.2	2.3	0.8	35
+丝瓜（煮）	煮丝瓜 丝瓜汤料	dish	24	0.7	0.3	5.0	1.0	10
+菠菜（红根）	红根菠菜 尖叶菠菜	ingredient	28	2.6	0.3	4.5	1.7	85
+菠菜（大叶）	圆叶菠菜 日本菠菜 大叶菠菜	ingredient	25	2.9	0.4	3.6	2.2	79
+菠菜（嫩叶）	嫩菠菜 菠菜苗 baby spinach	ingredient	25	2.9	0.4	3.6	2.2	79
+菜心苗	菜心仔 小菜心 baby choy sum	ingredient	22	1.8	0.4	3.5	1.6	20
+白菜薹	白菜苔 白菜心薹	ingredient	22	2.0	0.3	3.5	1.3	10
+生菜（绿叶）	意大利生菜 散叶生菜 绿叶生菜 green leaf lettuce	ingredient	16	1.4	0.2	2.9	1.3	28
+沙拉菜（混合）	混合沙拉菜 沙拉叶 嫩叶生菜 mixed salad greens baby leaves	ingredient	18	1.5	0.3	3.0	1.5	30
+番茄（黄）	黄番茄 黄樱桃番茄 yellow tomato	ingredient	17	1.0	0.3	3.0	0.7	23
+番茄（青）	青番茄 绿番茄 green tomato	ingredient	25	1.2	0.2	5.1	1.1	13
+番茄（粉）	粉番茄 沙瓤番茄	ingredient	18	0.9	0.2	3.6	1.0	5	1个:200
+辣椒（青小）	青小米辣 青指天椒 青朝天椒	ingredient	33	1.5	0.3	7.5	3.0	5
+二荆条	二荆条辣椒 二金条	ingredient	27	1.4	0.3	6.0	2.5	3
+美人椒	红美人椒 红线椒	ingredient	32	1.4	0.4	7.0	2.8	4
+甜椒（迷你）	迷你甜椒 小彩椒 mini sweet pepper	ingredient	27	1.0	0.3	6.0	1.8	3
+黄瓜（旱）	旱黄瓜 东北旱黄瓜 小旱黄瓜	ingredient	16	0.8	0.2	2.9	0.5	5	1根:150
+苦瓜（野）	野苦瓜 山苦瓜 小苦瓜	ingredient	23	1.5	0.2	5.0	2.5	4
+丝瓜尖	丝瓜苗 丝瓜藤尖	ingredient	28	3.0	0.4	4.0	1.8	10
+扁豆（紫）	紫扁豆 紫眉豆	ingredient	41	2.8	0.3	8.0	2.5	4
+蒜（新鲜）	新蒜 鲜蒜 湿蒜	ingredient	94	3.5	0.2	20.0	1.0	15
+洋葱（珍珠）	珍珠洋葱 小白洋葱 pearl onion	ingredient	38	0.9	0.1	9.0	1.5	4
+分葱	四季葱 细葱	ingredient	29	2.0	0.3	5.5	1.8	8
+姜芽	嫩姜芽 姜苗	ingredient	18	0.8	0.3	3.5	1.0	5
+芫荽根	香菜根 coriander root	ingredient	45	1.5	0.5	10.0	3.0	40
+臭菜	羽叶金合欢 臭菜尖 cha-om	ingredient	45	5.7	0.6	6.0	3.5	5
+荆芥	假苏 荆芥叶	ingredient	45	3.5	0.5	8.0	3.0	10
+藿香	土藿香 藿香叶	ingredient	53	3.5	0.8	10.0	4.0	10
+雷笋	雷竹笋	ingredient	23	2.6	0.2	3.8	2.0	5
+绿竹笋	绿竹笋 甜竹笋 台湾绿竹笋	ingredient	21	1.4	0.2	4.2	1.5	5
+莲藕（粉）	粉藕 七孔藕 红花藕	ingredient	80	2.0	0.2	18.5	2.0	44
+莲藕（脆）	脆藕 九孔藕 白花藕	ingredient	64	1.8	0.1	14.5	1.0	40
+菱角（嫩）	嫩菱角 水红菱 鲜菱角	ingredient	78	3.6	0.2	16.0	1.0	5
+芡实杆	鸡头米杆 芡梗	ingredient	12	0.6	0.1	2.5	0.8	5
+泡菜（台式）	台式泡菜 黄金泡菜 台湾泡菜	packaged	27	0.8	0.2	6.0	1.2	500
+扁尖笋	扁尖 天目扁尖 咸笋干 salted bamboo shoots	packaged	52	5.0	0.4	10.0	6.0	8000
+娘惹阿杂	阿杂 腌杂菜 acar Nyonya pickles	packaged	118	1.5	5.0	18.0	2.5	500
+番薯叶（焯水）	焯番薯叶 白灼番薯叶	dish	26	2.5	0.3	4.0	1.5	35
+苋菜（煮）	煮苋菜 boiled amaranth	dish	24	2.1	0.2	4.1	1.5	21
+节瓜（煮）	煮节瓜 毛瓜（煮）	dish	11	0.5	0.1	2.6	1.2	1
+佛手瓜（煮）	煮佛手瓜 boiled chayote	dish	19	0.6	0.5	4.5	2.8	1
+甜菜根（煮）	煮甜菜根 boiled beetroot	dish	45	1.7	0.2	10.0	2.0	77
+豇豆（煮）	煮长豆角 boiled long beans	dish	44	2.5	0.1	9.2	2.0	4
+荷兰豆（煮）	焯荷兰豆 boiled snow peas	dish	38	3.3	0.2	7.1	2.8	4
+白萝卜（煮）	煮萝卜 boiled daikon	dish	15	0.7	0.2	3.4	1.6	13
+抱子甘蓝（煮）	煮抱子甘蓝 boiled Brussels sprouts	dish	38	2.6	0.5	7.1	2.6	21
+羽衣甘蓝（煮）	煮羽衣甘蓝 boiled kale	dish	34	2.9	0.4	5.6	2.0	23
+茼蒿（焯水）	焯茼蒿 白灼茼蒿	dish	21	1.7	0.3	3.6	1.4	140
+生菜（白灼）	白灼生菜（无酱汁） 焯生菜	dish	16	1.2	0.3	2.5	1.0	10
+韭菜（焯水）	焯韭菜	dish	26	2.2	0.4	4.3	1.6	7

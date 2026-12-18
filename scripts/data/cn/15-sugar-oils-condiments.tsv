@@ -1,0 +1,174 @@
+# 糖、蜜饯类，油脂类，调味品类 (sugars, candies, preserved fruit, ice cream, fats and oils, condiments)
+绵白糖	白糖 soft white sugar	ingredient	396	0	0	98.9	0	2	1勺:15,1茶匙:5
+冰糖	rock sugar	ingredient	397	0	0	99.3	0	3	1块:10
+红糖	黑糖 赤砂糖 brown sugar	ingredient	389	0.7	0	96.6	0	18	1勺:15,1茶匙:5
+椰糖	椰花糖 马六甲椰糖 gula melaka palm sugar	ingredient	382	0.5	0.5	94.0	0	40	1勺:15
+方糖	sugar cube	ingredient	400	0	0	99.9	0	1	1块:4
+糖粉	icing sugar powdered sugar	ingredient	389	0	0	97.0	0	2	1勺:10
+蜂蜜	honey	ingredient	321	0.4	1.9	75.6	0	0.3	1勺:20,1茶匙:7
+麦芽糖	饴糖 maltose syrup	ingredient	331	0.2	0.2	82.0	0	20	1勺:20
+枫糖浆	maple syrup	ingredient	265	0	0.1	67.0	0	12	1勺:20
+果葡糖浆	玉米糖浆 糖浆 fructose syrup corn syrup	ingredient	290	0	0	76.0	0	2	1勺:20
+糖桂花	桂花糖 osmanthus syrup	ingredient	290	0.2	0	72.0	0.5	20	1勺:15
+巧克力（黑）	黑巧克力 70%黑巧 dark chocolate	packaged	577	7.8	42.6	46.0	10.9	20	1块:10
+巧克力（牛奶）	牛奶巧克力 milk chocolate	packaged	535	7.6	29.7	59.4	3.4	79	1块:10
+巧克力（白）	白巧克力 white chocolate	packaged	545	5.9	32.1	59.2	0.2	90	1块:10
+巧克力（夹心）	巧克力棒 filled chocolate bar	packaged	480	5.0	22.0	65.0	2.0	150	1条:50
+巧克力豆	糖衣巧克力 chocolate candies	packaged	490	4.5	21.0	71.0	2.5	60	1小包:45
+可可粉	cocoa powder	ingredient	320	19.6	13.7	57.9	37.0	21	1勺:10
+糖果（硬糖）	硬糖 水果糖 hard candy	packaged	394	0	0	98.0	0	38	1粒:5
+奶糖	milk candy toffee	packaged	407	2.5	6.6	84.5	0	222	1粒:5
+软糖	橡皮糖 QQ糖 gummy candy	packaged	340	6.0	0.2	78.0	0	30	1粒:3
+牛轧糖	nougat	packaged	430	8.0	12.0	72.0	2.0	80	1粒:10
+棉花糖	marshmallow	packaged	330	1.8	0.2	81.3	0.1	80	1粒:7
+口香糖	chewing gum	packaged	368	0	0.3	96.7	2.4	1	1片:3
+花生糖	peanut brittle	packaged	500	11.0	22.0	66.0	3.0	80	1块:15
+芝麻糖	sesame candy	packaged	495	10.0	24.0	62.0	5.0	20	1块:15
+酥糖	crisp candy	packaged	444	6.0	14.0	74.0	2.0	50	1块:15
+姜糖	ginger candy	packaged	380	0.5	0.5	94.0	0.5	20	1粒:5
+润喉糖	throat lozenge	packaged	390	0	0	97.0	0	10	1粒:3
+果冻	jelly	packaged	50	0	0	12.5	0.2	25	1个:40
+龟苓膏	herbal jelly guilinggao	packaged	52	0.2	0	13.0	0.2	20	1盒:250
+仙草	烧仙草 凉粉草 grass jelly	dish	35	0.1	0	8.5	0.5	10	1碗:250
+布丁	custard pudding	packaged	120	3.0	3.5	19.0	0	60	1个:100
+杏脯	candied apricot	packaged	330	0.8	0.6	83.2	1.8	213
+苹果脯	candied apple	packaged	336	0.6	0.1	84.9	1.8	133
+桃脯	candied peach	packaged	310	1.4	0.3	76.9	1.3	130
+梨脯	candied pear	packaged	300	0.4	0.3	75.0	1.5	100
+蜜枣	金丝蜜枣 candied jujube	packaged	321	1.3	0.2	78.4	5.8	10	1颗:15
+果丹皮	haw fruit roll	packaged	321	1.0	0.8	79.0	2.6	80	1卷:10
+山楂片	haw flakes	packaged	360	0.5	0.6	88.0	1.0	10	1小包:15
+山楂糕	山楂条 haw jelly	packaged	187	0.4	0.2	46.0	0.8	10
+冬瓜糖	candied winter melon	packaged	370	0.1	0	92.5	0.5	20
+陈皮梅	preserved plum with orange peel	packaged	300	1.0	0.5	75.0	3.0	2500	1粒:5
+话梅（甘草）	甘草话梅 licorice plum	packaged	260	1.0	0.6	66.0	6.0	4000	1粒:5
+话梅（无核）	无核话梅 pitted preserved plum	packaged	270	1.0	0.5	68.0	4.0	3500	1粒:4
+加应子	嘉应子 preserved plum	packaged	290	0.8	0.3	72.0	2.5	1200	1粒:5
+甘草橄榄	licorice olive	packaged	250	0.8	1.5	60.0	5.0	2000	1粒:5
+九制陈皮	陈皮 preserved orange peel	packaged	280	1.5	0.5	70.0	8.0	2000
+蜜饯青梅	青梅 candied green plum	packaged	290	0.5	0.2	72.0	2.0	500	1粒:8
+杨梅干（蜜饯）	蜜饯杨梅 preserved bayberry	packaged	300	0.8	0.3	75.0	3.0	300
+芒果干（蜜饯）	蜜饯芒果 candied mango	packaged	330	1.5	0.5	82.0	2.5	150
+冰淇淋（香草）	雪糕 香草冰淇淋 vanilla ice cream	packaged	207	3.5	11.0	23.6	0.7	80	1球:60
+冰淇淋（巧克力）	巧克力冰淇淋 chocolate ice cream	packaged	220	3.8	11.0	28.2	1.2	76	1球:60
+冰淇淋（低脂）	低脂冰淇淋 light ice cream	packaged	150	4.0	4.0	25.0	0.5	70	1球:60
+冰淇淋（甜筒）	甜筒 ice cream cone	packaged	250	4.0	12.0	32.0	0.8	90	1个:100
+冰淇淋（榴莲）	榴莲冰淇淋 durian ice cream	packaged	220	3.5	11.0	27.0	1.0	60	1球:60
+雪糕	奶油雪糕 ice cream bar	packaged	181	2.3	7.4	26.6	0.3	35	1支:70
+雪糕（巧克力脆皮）	脆皮雪糕 chocolate coated ice cream bar	packaged	300	3.5	19.0	29.0	1.0	50	1支:80
+冰棍	冰棒 冰条 ice lolly popsicle	packaged	47	0.8	0.2	10.5	0	20	1支:70
+冰棍（红豆）	红豆冰棒 red bean ice pop	packaged	120	2.5	1.0	25.5	1.5	20	1支:70
+冰沙	雪芭 sorbet	packaged	130	0.2	0.2	32.0	0.5	20	1球:60
+红豆冰	ice kacang ais kacang 雪花冰	dish	100	1.5	1.5	21.0	1.5	30	1碗:400
+煎蕊	chendol cendol	dish	150	1.5	6.0	23.0	1.5	50	1碗:300
+大豆油	豆油 soybean oil	ingredient	899	0	99.9	0	0	0	1勺:10,1茶匙:5
+菜籽油	菜油 rapeseed oil canola oil	ingredient	899	0	99.9	0	0	0	1勺:10,1茶匙:5
+玉米油	corn oil	ingredient	895	0	99.2	0.5	0	1	1勺:10,1茶匙:5
+橄榄油	olive oil	ingredient	899	0	99.9	0	0	2	1勺:10,1茶匙:5
+葵花籽油	葵花油 sunflower oil	ingredient	899	0	99.9	0	0	0	1勺:10,1茶匙:5
+芝麻油	香油 麻油 sesame oil	ingredient	898	0	99.7	0.2	0	1	1勺:10,1茶匙:5
+椰子油	coconut oil	ingredient	899	0	99.9	0	0	0	1勺:10,1茶匙:5
+棕榈油	palm oil	ingredient	899	0	99.9	0	0	0	1勺:10
+调和油	食用调和油 blended cooking oil	ingredient	899	0	99.9	0	0	0	1勺:10,1茶匙:5
+米糠油	稻米油 rice bran oil	ingredient	899	0	99.9	0	0	0	1勺:10
+茶籽油	山茶油 茶油 camellia oil	ingredient	899	0	99.9	0	0	0	1勺:10
+亚麻籽油	胡麻油 flaxseed oil linseed oil	ingredient	899	0	99.9	0	0	0	1勺:10
+牛油果油	avocado oil	ingredient	899	0	99.9	0	0	0	1勺:10
+花椒油	麻椒油 sichuan pepper oil	ingredient	898	0	99.7	0.2	0	1	1茶匙:5
+辣椒油	红油 chili oil	ingredient	881	0.5	97.0	2.0	1.0	10	1茶匙:5
+油辣椒（豆豉）	风味豆豉油辣椒 辣椒脆 chili crisp	ingredient	610	5.0	60.0	15.0	5.0	1800	1勺:15
+猪油（炼）	荤油 板油 lard	ingredient	897	0	99.6	0.2	0	0	1勺:10
+牛油（炼）	牛脂 beef tallow	ingredient	898	0	99.7	0	0	0	1勺:10
+鸡油	chicken fat	ingredient	895	0	99.4	0	0	0	1勺:10
+黄油	牛油 butter salted	ingredient	730	0.9	81.1	0.1	0	640	1勺:14,1小块:10
+黄油（无盐）	无盐黄油 unsalted butter	ingredient	730	0.9	81.1	0.1	0	11	1勺:14
+酥油	印度酥油 ghee	ingredient	897	0.3	99.5	0	0	2	1勺:13
+人造黄油	植物黄油 麦淇淋 margarine	ingredient	720	0.2	80.0	0.7	0	700	1勺:14
+起酥油	shortening	ingredient	884	0	100.0	0	0	0
+奶精	植脂末 non-dairy creamer	packaged	545	2.0	35.0	55.0	0	130	1包:5
+蛋黄酱	美乃滋 mayonnaise	ingredient	680	1.0	75.0	0.6	0	635	1勺:15
+沙拉酱（甜）	沙拉酱 sweet salad dressing	ingredient	470	1.0	45.0	16.0	0	600	1勺:15
+千岛酱	thousand island dressing	ingredient	370	1.0	35.0	14.0	0.5	900	1勺:15
+油醋汁	vinaigrette	ingredient	300	0.2	30.0	8.0	0	800	1勺:15
+芝麻沙拉酱	焙煎芝麻酱 sesame dressing	ingredient	400	3.0	36.0	16.0	1.0	1500	1勺:15
+生抽	light soy sauce	ingredient	63	5.6	0.1	10.1	0	5757	1勺:15,1茶匙:5
+老抽	dark soy sauce	ingredient	110	7.0	0.1	20.0	0	6200	1勺:15,1茶匙:5
+酱油（低盐）	减盐酱油 reduced sodium soy sauce	ingredient	60	6.0	0	9.0	0	3200	1勺:15
+酱油（蒸鱼豉油）	蒸鱼豉油 seasoned soy sauce for fish	ingredient	70	4.5	0	13.0	0	4500	1勺:15
+甜酱油	kecap manis 印尼甜酱油 sweet soy sauce	ingredient	260	3.0	0	62.0	0	3500	1勺:15
+蚝油	oyster sauce	ingredient	114	10.9	0.1	16.8	0	4000	1勺:15
+醋（米醋）	米醋 rice vinegar	ingredient	31	2.1	0.3	4.9	0	262	1勺:15
+陈醋	老陈醋 山西陈醋 aged vinegar	ingredient	114	9.8	0.3	17.9	0	836	1勺:15
+香醋	镇江香醋 黑醋 black vinegar	ingredient	68	3.8	0.1	13.0	0	900	1勺:15
+白醋	white vinegar	ingredient	6	0	0	1.5	0	20	1勺:15
+苹果醋	apple cider vinegar	ingredient	18	0	0	0.9	0	5	1勺:15
+寿司醋	sushi vinegar	ingredient	150	0.5	0	37.0	0	3500	1勺:15
+豆瓣酱	郫县豆瓣 broad bean chili paste	ingredient	181	13.6	6.8	17.1	1.5	6012	1勺:15
+黄豆酱	黄酱 大酱 soybean paste	ingredient	130	12.1	1.2	17.9	3.4	3606	1勺:15
+甜面酱	sweet bean sauce	ingredient	139	5.5	0.6	28.5	1.4	2097	1勺:15
+海鲜酱	hoisin sauce	ingredient	215	3.3	3.4	44.0	2.8	1600	1勺:15
+沙茶酱	sha cha sauce	ingredient	590	9.0	55.0	15.0	3.0	3000	1勺:15
+叉烧酱	char siu sauce	ingredient	250	2.5	2.0	55.0	0.5	2500	1勺:15
+柱侯酱	chu hou sauce	ingredient	180	6.0	3.0	32.0	2.0	4000	1勺:15
+XO酱	XO sauce	ingredient	500	10.0	45.0	14.0	1.0	2500	1勺:15
+辣椒酱	蒜蓉辣椒酱 chili sauce	ingredient	90	1.5	2.0	17.0	2.5	3000	1勺:15
+甜辣酱	泰式甜辣酱 sweet chili sauce	ingredient	200	0.5	0.5	49.0	1.0	1300	1勺:15
+是拉差辣椒酱	sriracha	ingredient	90	1.9	0.9	19.0	2.2	2100	1勺:15
+参巴酱	叁巴酱 sambal chili paste	ingredient	150	3.0	10.0	13.0	3.0	2500	1勺:15
+剁椒	剁辣椒 chopped salted chili	ingredient	40	1.5	0.5	8.0	3.0	5000	1勺:15
+韩式辣酱	gochujang	ingredient	200	4.5	1.0	45.0	3.0	2500	1勺:15
+味噌	miso	ingredient	198	12.8	6.0	25.4	5.4	3700	1勺:18
+番茄酱（沙司）	番茄沙司 茄汁 ketchup	ingredient	105	1.0	0.2	24.7	0.3	900	1勺:15
+番茄膏	浓缩番茄酱 tomato paste	ingredient	85	4.3	0.5	18.9	4.1	60	1勺:15
+沙爹酱	satay sauce peanut sauce	ingredient	380	10.0	28.0	25.0	4.0	1200	1勺:15
+照烧汁	teriyaki sauce	ingredient	88	5.9	0	15.6	0.1	3800	1勺:15
+烧烤酱	BBQ sauce	ingredient	170	0.8	0.6	40.0	0.9	1000	1勺:15
+黑椒汁	黑胡椒酱 black pepper sauce	ingredient	110	2.0	3.0	19.0	1.0	2500	1勺:15
+卤水汁	卤汁 braising master sauce	ingredient	80	4.0	0	16.0	0	5500	1勺:15
+芥末	青芥辣 wasabi paste	ingredient	200	3.0	8.0	30.0	3.0	2500	1茶匙:5
+黄芥末酱	mustard	ingredient	60	3.7	3.3	5.8	4.0	1100	1茶匙:5
+鸡精	鸡粉 chicken bouillon powder	ingredient	188	10.0	1.5	33.0	0	18000	1茶匙:3
+味精	味素 MSG monosodium glutamate	ingredient	268	40.1	0.2	26.5	0	8160	1茶匙:3
+高汤块	浓汤宝 bouillon cube stock cube	ingredient	250	11.0	14.0	20.0	0	24000	1块:10
+低钠盐	reduced sodium salt	ingredient	0	0	0	0	0	27000	1茶匙:5
+海盐	sea salt	ingredient	0	0	0	0	0	38000	1茶匙:5
+料酒	黄酒料酒 cooking wine	ingredient	63	1.5	0	2.5	0	600	1勺:15
+鱼露	fish sauce	ingredient	35	5.1	0	3.6	0	7720	1勺:15
+虾酱	shrimp sauce	ingredient	85	13.0	1.5	5.0	0	9000	1勺:15
+腐乳汁	豆腐乳汁 fermented bean curd juice	ingredient	58	4.0	1.0	8.0	0	6000	1勺:15
+咖喱块	curry roux block	ingredient	512	6.0	35.0	45.0	3.5	4300	1块:20
+咖喱粉	curry powder	ingredient	325	12.7	13.8	55.8	33.2	52	1茶匙:3
+火锅底料（牛油）	牛油火锅底料 spicy hot pot base	ingredient	700	3.0	70.0	15.0	3.0	5500	1袋:150
+火锅底料（清汤）	清汤锅底 clear hot pot soup base	ingredient	150	5.0	8.0	15.0	1.0	7000	1袋:150
+五香粉	five spice powder	ingredient	330	10.0	10.0	65.0	30.0	100	1茶匙:2
+十三香	thirteen spice powder	ingredient	320	10.0	10.0	60.0	25.0	100	1茶匙:2
+花椒粉	sichuan pepper powder	ingredient	290	6.7	8.9	66.5	28.7	47	1茶匙:2
+胡椒粉（白）	白胡椒粉 white pepper	ingredient	357	9.6	2.2	76.9	2.3	5	1茶匙:2
+胡椒粉（黑）	黑胡椒粉 black pepper	ingredient	251	10.4	3.3	64.0	25.3	20	1茶匙:2
+辣椒粉	辣椒面 chili powder	ingredient	290	15.2	9.5	57.7	43.5	40	1茶匙:2
+孜然粉	cumin powder	ingredient	375	17.8	22.3	44.2	10.5	168	1茶匙:2
+八角	大料 star anise	ingredient	281	3.8	5.6	75.4	43.0	15	1颗:1
+桂皮	肉桂 cinnamon	ingredient	242	3.9	1.2	80.6	53.1	10	1块:3
+蒜粉	garlic powder	ingredient	340	16.6	0.7	72.7	9.0	60	1茶匙:3
+果酱（草莓）	草莓酱 strawberry jam	ingredient	269	0.4	0.1	67.0	1.1	30	1勺:20
+果酱（蓝莓）	蓝莓酱 blueberry jam	ingredient	250	0.4	0.1	62.0	1.5	20	1勺:20
+果酱（橘子）	柑橘果酱 marmalade	ingredient	250	0.3	0	66.0	0.7	56	1勺:20
+咖椰酱	咖椰 kaya coconut jam	ingredient	300	3.0	10.0	50.0	1.0	50	1勺:15
+榛子巧克力酱	hazelnut chocolate spread	ingredient	539	6.3	30.9	57.5	3.4	41	1勺:15
+酸梅酱	plum sauce	ingredient	200	0.5	0.2	50.0	0.8	500	1勺:15
+糖醋汁	sweet and sour sauce	ingredient	150	0.3	0.2	37.0	0.3	600	1勺:15
+豉汁	black bean sauce	ingredient	146	7.0	6.0	17.0	2.0	4500	1勺:15
+鲍汁	abalone sauce	ingredient	90	5.0	1.0	15.0	0	4000	1勺:15
+烧汁	日式烧汁 yakiniku sauce	ingredient	130	3.0	0.5	28.0	0.5	3500	1勺:15
+鸡汁	浓缩鸡汁 chicken concentrate	ingredient	120	8.0	3.0	15.0	0	12000	1茶匙:5
+喼汁	伍斯特酱 worcestershire sauce	ingredient	78	0	0	19.5	0	980	1勺:15
+塔塔酱	tartar sauce	ingredient	500	1.0	53.0	5.0	0.3	700	1勺:15
+凯撒酱	caesar dressing	ingredient	540	2.0	57.0	3.5	0	1100	1勺:15
+冬阴功酱	tom yum paste	ingredient	300	3.0	20.0	28.0	3.0	5000	1勺:15
+叻沙酱	laksa paste	ingredient	400	5.0	35.0	18.0	5.0	3000	1勺:15
+鸡饭辣椒酱	海南鸡饭辣椒 chicken rice chili sauce	ingredient	70	1.5	1.0	14.0	2.5	1500	1勺:15
+麻辣香锅调料	spicy stir-fry sauce base	ingredient	540	3.0	52.0	16.0	3.0	5000	1勺:15
+椒盐	椒盐粉 spiced salt	ingredient	30	1.0	1.0	5.0	1.5	33000	1茶匙:3
+姜黄粉	turmeric powder	ingredient	312	9.7	3.3	67.1	22.7	27	1茶匙:3
+姜粉	ginger powder	ingredient	335	9.0	4.2	71.6	14.1	27	1茶匙:2
+香叶	月桂叶 bay leaf	ingredient	313	7.6	8.4	75.0	26.3	23	1片:0.5

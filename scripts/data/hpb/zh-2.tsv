@@ -1,0 +1,539 @@
+D09020053	冰奶茶（Teh Peng）	teh peng 冰teh 冰奶茶 奶茶 拉茶
+D09020054	现泡红茶（无糖）	红茶 black tea 无糖红茶 茶
+D09020055	茉莉绿茶（少糖，包装）	茉莉花茶 绿茶 瓶装茶 jasmine green tea
+D09020056	茉莉绿茶（无糖，包装）	茉莉花茶 绿茶 无糖茶 瓶装茶
+D09020057	茉莉绿茶（含糖，包装）	茉莉花茶 绿茶 瓶装茶 jasmine tea
+D09020058	韩国葡萄干茶（无糖，包装）	葡萄干茶 韩国茶 瓶装茶
+D09020059	抹茶拿铁（包装）	抹茶 拿铁 抹茶牛奶 matcha latte
+D09020060	奶茶（包装）	瓶装奶茶 milk tea 奶茶
+D09020061	乌龙茶（无糖，包装）	乌龙 oolong 瓶装茶 无糖茶
+D09020062	蜜桃乌龙茶（少糖，包装）	桃子乌龙 乌龙茶 peach oolong 瓶装茶
+D09020063	玄米茶（无糖，包装）	genmaicha 糙米茶 日本茶 瓶装茶
+D09020064	奶油茶	加奶油的茶 tea with cream 茶
+D09020065	奶盖茶	奶盖 芝士奶盖 cheese foam tea
+D09020066	咖啡店奶茶（Teh）	teh 南洋奶茶 炼奶茶 拉茶
+D09020067	茶西（Teh C）	teh c 淡奶茶 茶C 奶茶
+D09020068	茶西无糖（Teh C Kosong）	teh c kosong 淡奶茶 无糖奶茶 茶C
+D09020069	茶西少甜（Teh C Siu Dai）	teh c siu dai 淡奶茶 少糖 茶C
+D09020070	姜汁奶茶（Teh Halia）	teh halia 姜茶 姜奶茶
+D09020071	茶乌（Teh O）	teh o 甜红茶 黑茶 红茶
+D09020072	茶乌无糖（Teh O Kosong）	teh o kosong 无糖红茶 红茶
+D09020073	茶乌少甜（Teh O Siu Dai）	teh o siu dai 少糖红茶 红茶
+D09020074	奶茶少甜（Teh Siu Dai）	teh siu dai 少糖奶茶 奶茶
+D09020075	拉茶（Teh Tarik）	teh tarik 印度拉茶 奶茶
+D09020076	泰式红茶（无糖）	泰国茶 thai tea 红茶
+D09020077	泰式绿奶茶	泰式绿茶 thai green tea 奶茶
+D09020078	泰式奶茶	泰国奶茶 thai milk tea 手标奶茶 奶茶
+D09020079	鸳鸯（Yuan Yang）	yuan yang 鸳鸯茶 咖啡奶茶
+D09020080	鸳鸯无糖（Yuan Yang Kosong）	yuan yang kosong 鸳鸯茶 无糖
+D09020081	鸳鸯少甜（Yuan Yang Siu Dai）	yuan yang siu dai 鸳鸯茶 少糖
+D09020130	鸳鸯乌无糖（Yuan Yang O Kosong）	yuan yang o kosong 鸳鸯茶 无糖 黑鸳鸯
+D09020131	冰鸳鸯乌无糖	iced yuan yang o kosong 冰鸳鸯 无糖
+D09020132	冰咖啡乌无糖（Kopi O Peng）	kopi o kosong peng 冰黑咖啡 无糖咖啡 美式
+D09020133	冰茶乌（Teh O Peng）	teh o peng 冰红茶 红茶
+D09020134	冰茶乌无糖（Teh O Kosong Peng）	teh o kosong peng 无糖冰红茶 红茶
+D09020135	冰茶西（Teh C Peng）	teh c peng 冰淡奶茶 茶C
+D09020136	冰茶西无糖	teh c kosong peng 冰淡奶茶 无糖奶茶
+D09020137	冰茶西少甜	teh c siu dai peng 冰淡奶茶 少糖
+D09020138	冰姜汁奶茶	teh halia peng 冰姜茶 姜奶茶
+D09020139	冰奶茶少甜（Teh Siu Dai Peng）	teh siu dai peng 少糖冰奶茶 奶茶
+D09020140	冰茶乌少甜	teh o siu dai peng 少糖冰红茶 红茶
+D09020141	冰鸳鸯	iced yuan yang peng 鸳鸯 鸳鸯茶
+D09020142	冰鸳鸯少甜	yuan yang siu dai peng 鸳鸯 少糖
+F01010001	切达再制奶酪	切达 芝士 车打芝士 cheddar 奶酪
+F01010002	奶油奶酪	奶油芝士 cream cheese 芝士 奶酪
+F01010003	芝士片	奶酪片 再制芝士 sliced cheese 芝士
+F01010004	蓝纹奶酪	蓝纹芝士 blue cheese 芝士 奶酪
+F01010005	布里奶酪	布里芝士 brie 芝士 奶酪
+F01010006	卡门贝尔奶酪	金文必芝士 camembert 芝士 奶酪
+F01010007	切达奶酪（低盐）	切达 低钠芝士 cheddar 芝士
+F01010008	柴郡奶酪	柴郡芝士 cheshire 芝士 奶酪
+F01010009	科尔比奶酪	科尔比芝士 colby 芝士 奶酪
+F01010010	茅屋奶酪	农家芝士 白软干酪 cottage cheese 芝士
+F01010011	茅屋奶酪（低脂）	农家芝士 低脂芝士 cottage cheese
+F01010012	奶油奶酪抹酱	奶油芝士酱 cream cheese spread 芝士
+F01010013	奶油茅屋奶酪	农家芝士 creamed cottage cheese 芝士
+F01010014	伊顿奶酪	伊丹芝士 红波芝士 edam 芝士
+F01010015	高达奶酪	高达芝士 gouda 芝士 奶酪
+F01010016	马苏里拉奶酪	马苏里拉 莫扎瑞拉 mozzarella 芝士
+F01010017	马苏里拉奶酪（低脂）	马苏里拉 莫扎瑞拉 低脂芝士 mozzarella
+F01010018	帕玛森奶酪	帕马森芝士 巴马臣 parmesan 芝士
+F01010020	波萝伏洛奶酪	provolone 芝士 奶酪
+F01010021	意大利乳清奶酪（Ricotta）	ricotta 乳清芝士 芝士
+F01010022	意大利乳清奶酪（低脂）	ricotta 乳清芝士 低脂芝士
+F01010023	罗马诺奶酪	romano 羊奶芝士 芝士
+F01010024	瑞士奶酪	瑞士芝士 埃文达 swiss cheese 芝士
+F01020001	杏仁奶	杏仁露 almond milk 植物奶
+F01020002	杏仁奶（无糖）	杏仁露 无糖杏仁奶 almond milk 植物奶
+F01020003	调味杏仁奶	杏仁奶 almond milk 植物奶
+F01020004	调味椰奶（少糖）	椰奶饮料 coconut milk 植物奶
+F01020005	调味燕麦奶	燕麦奶 oat milk 植物奶
+F01020006	调味植物奶	植物奶 plant milk 素奶
+F01020007	调味米奶	米奶 rice milk 植物奶
+F01020008	榛子奶（包装）	榛果奶 hazelnut milk 植物奶
+F01020009	夏威夷果奶（无糖）	澳洲坚果奶 macadamia milk 植物奶
+F01020010	混合坚果奶	坚果奶 nut milk 植物奶
+F01020011	燕麦奶	燕麦饮 oat milk 植物奶
+F01020012	米奶	米浆 rice milk 植物奶
+F01030001	巧克力牛奶	朱古力牛奶 chocolate milk 牛奶
+F01030002	巧克力牛奶（少糖）	朱古力牛奶 少糖 chocolate milk 牛奶
+F01030003	调味牛奶	风味牛奶 flavoured milk 牛奶
+F01030004	调味牛奶（少糖）	风味牛奶 少糖 牛奶
+F01030005	全脂牛奶	全脂奶 full cream milk 牛奶
+F01030006	全脂奶粉	奶粉 milk powder 全脂
+F01030007	羊奶	山羊奶 goat milk
+F01030008	低脂巧克力牛奶	朱古力牛奶 低脂 牛奶
+F01030009	低脂调味牛奶	风味牛奶 低脂 牛奶
+F01030010	低脂牛奶	低脂奶 low fat milk 牛奶
+F01030011	低脂奶粉	奶粉 低脂 milk powder
+F01030012	牛奶	鲜奶 鲜牛奶 milk
+F01030013	脱脂羊奶	羊奶 脱脂 goat milk
+F01030014	脱脂牛奶	脱脂奶 skim milk 牛奶
+F01030015	UHT调味牛奶	盒装牛奶 风味牛奶 uht 牛奶
+F01030016	UHT鲜牛奶	盒装牛奶 常温奶 uht 牛奶
+F01030017	UHT低脂牛奶	盒装牛奶 低脂 uht 牛奶
+F01030018	UHT脱脂牛奶	盒装牛奶 脱脂 uht 牛奶
+F01030019	酪乳	白脱牛奶 buttermilk
+F01030020	速溶脱脂奶粉	脱脂奶粉 奶粉 skim milk powder
+F01040001	菠菜奶酪咖喱（Palak Paneer）	palak paneer 菠菜咖喱 印度芝士
+F01040002	黄油奶酪咖喱（Paneer Masala）	paneer butter masala 印度芝士 咖喱
+F01040003	印度酸奶黄瓜沙拉（Raita）	raita 酸奶沙拉 印度酸奶
+F01050001	卤蛋	酱油蛋 卤鸡蛋 braised egg 鸡蛋
+F01050002	茶碗蒸	日式蒸蛋 chawanmushi 蒸蛋
+F01050003	芙蓉蛋	虾仁芙蓉蛋 egg fuyong 煎蛋
+F01050005	煎蛋	荷包蛋 fried egg 鸡蛋
+F01050006	豆角虾仁肉碎煎蛋	长豆煎蛋 煎蛋 鸡蛋
+F01050007	午餐肉煎蛋	午餐肉 luncheon meat 煎蛋
+F01050008	洋葱煎蛋卷	洋葱蛋 洋葱炒蛋 omelette 煎蛋
+F01050009	蚝煎	蚝烙 orh luak 蚝仔煎 oyster omelette
+F01050010	原味煎蛋卷	蛋卷 omelette 煎蛋 鸡蛋
+F01050011	虾仁葱花煎蛋	虾仁煎蛋 葱花蛋 omelette 煎蛋
+F01050012	参巴蛋	sambal egg 辣椒蛋 鸡蛋
+F01050013	炒蛋	西式炒蛋 scrambled egg 鸡蛋
+F01050014	蒸蛋	水蒸蛋 鸡蛋羹 steamed egg
+F01050015	肉碎蒸蛋	肉末蒸蛋 蒸蛋 鸡蛋羹
+F01050016	豆腐蒸蛋	蒸蛋 鸡蛋羹 豆腐
+F01050017	茶叶蛋	茶蛋 tea egg 鸡蛋
+F01050018	番茄蛋花汤	西红柿蛋汤 蛋花汤 番茄汤
+F01060001	皮蛋	松花蛋 century egg
+F01060002	全熟水煮鸡蛋（整只）	水煮蛋 白煮蛋 鸡蛋 hard boiled egg
+F01060003	水煮鹌鹑蛋（整只）	鹌鹑蛋 quail egg
+F01060004	咸鸭蛋（整只）	咸蛋 salted egg
+F01060005	咸蛋黄	蛋黄 salted egg yolk 咸蛋
+F01060006	半熟水煮鸡蛋（整只）	溏心蛋 半熟蛋 soft boiled egg 鸡蛋
+F01060007	鸡蛋白（生）	蛋白 蛋清 egg white 鸡蛋
+F01060008	鸡蛋（生，整只）	鸡蛋 生鸡蛋 egg
+F01060009	鸡蛋黄（生）	蛋黄 egg yolk 鸡蛋
+F01060010	鸭蛋（生，整只）	鸭蛋 duck egg
+F01060011	全熟水煮蛋白	熟蛋白 蛋白 鸡蛋
+F01060012	全熟水煮蛋黄	熟蛋黄 蛋黄 鸡蛋
+F01060013	水波蛋（整只）	水煮荷包蛋 poached egg 鸡蛋
+F01060014	鹌鹑蛋（生，整只）	鹌鹑蛋 quail egg
+F01070001	有盐黄油	牛油 咸黄油 butter 黄油
+F01070002	无盐黄油	牛油 butter 黄油
+F01070003	全脂淡奶	淡奶 炼乳 evaporated milk 花奶
+F01070004	低脂淡奶	淡奶 evaporated milk 花奶
+F01070005	调制奶（植物油）	filled milk 植脂奶 淡奶
+F01080001	低脂调味酸奶	酸奶 低脂 yoghurt 优格
+F01080002	低脂原味酸奶	酸奶 低脂 yoghurt 优格
+F01080003	原味酸奶	酸奶 yoghurt 优格 乳酪
+F01080004	南印度酸奶（Thairu）	thairu 酸奶 curd 印度酸奶
+F01080005	水果酸奶	酸奶 果粒酸奶 yoghurt
+F02010001	香蕉蛋糕	香蕉糕 banana cake 蛋糕
+F02010002	布朗尼	巧克力布朗尼 brownie 蛋糕
+F02010003	牛油蛋糕	黄油蛋糕 butter cake 蛋糕
+F02010004	胡萝卜蛋糕（西式甜点）	红萝卜蛋糕 carrot cake 蛋糕
+F02010005	芝士长崎蛋糕	芝士卡斯提拉 castella 蛋糕
+F02010006	芝士蛋糕	乳酪蛋糕 cheesecake 蛋糕
+F02010007	巧克力蛋糕	朱古力蛋糕 chocolate cake 蛋糕
+F02010008	熔岩巧克力蛋糕	岩浆蛋糕 lava cake 巧克力蛋糕
+F02010009	千层可丽饼蛋糕	千层蛋糕 crepe cake 蛋糕
+F02010010	糖霜纸杯蛋糕	纸杯蛋糕 cupcake 蛋糕
+F02010011	榴莲蛋糕	榴梿蛋糕 durian cake 蛋糕
+F02010012	水果蛋糕	果干蛋糕 fruit cake 蛋糕
+F02010013	千层糕（Kueh Lapis）	kueh lapis 印尼千层蛋糕 蛋糕
+F02010014	班兰戚风蛋糕	斑斓蛋糕 pandan chiffon 蛋糕
+F02010015	班兰咖椰蛋糕	斑斓咖椰蛋糕 pandan kaya 蛋糕
+F02010016	蒸海绵蛋糕	鸡蛋糕 蒸蛋糕 sponge cake
+F02010017	草莓奶油蛋糕	草莓蛋糕 strawberry shortcake 蛋糕
+F02010018	瑞士卷	蛋糕卷 swiss roll 蛋糕
+F02010019	提拉米苏	tiramisu 蛋糕
+F02010020	核桃蛋糕	walnut cake 蛋糕
+F02020001	水果雪冰	韩式刨冰 bingsu 刨冰
+F02020002	煎蕊	chendol cendol 珍多
+F02020003	巧克力圣代	朱古力圣代 sundae 冰淇淋
+F02020004	水果雪葩	雪芭 sorbet 冰沙
+F02020005	冰淇淋	雪糕 ice cream
+F02020006	冰水果冻	ice jelly 爱玉冰 冰
+F02020007	红豆冰（Ice Kacang）	ice kacang ais 刨冰 ABC
+F02020008	冰红毛榴莲	ice soursop 红毛榴梿 刨冰
+F02020009	冰玉米	ice sweetcorn 玉米冰 刨冰
+F02020010	冰棒	冰棍 popsicle 雪条
+F02020011	方块雪糕（Potong）	potong 雪条 ice cream 冰淇淋
+F02020012	海底椰冰	sea coconut 海底椰 刨冰
+F02020013	软雪糕甜筒	甜筒 软冰淇淋 soft serve
+F02020014	泰式椰子冰淇淋（配料）	椰子雪糕 coconut ice cream 冰淇淋
+F02020015	威化饼夹雪糕	面包雪糕 雪糕三明治 ice cream sandwich
+F02030001	燕菜糕（Agar-Agar）	agar agar 果冻 燕菜 千层果冻
+F02030002	爱玉冻（配料）	爱玉 aiyu jelly 果冻
+F02030003	杏仁豆腐龙眼	杏仁冻 almond jelly 龙眼
+F02030004	豆花（配料）	豆腐花 beancurd 豆花
+F02030005	榴莲布丁	榴梿布丁 durian pudding 布丁
+F02030006	仙草冻（配料）	烧仙草 grass jelly 凉粉
+F02030007	龟苓膏（加糖浆）	龟苓膏 herbal jelly
+F02030008	印度粗粒小麦甜点（Kesari）	kesari rava 印度甜点
+F02030009	芒果布丁	mango pudding 布丁
+F02030010	印度米布丁（Kheer）	kheer 牛奶米布丁 印度甜点
+F02030011	豆花（糖水）	tau huey 豆腐花 豆花水
+F02040001	巴西莓碗	acai bowl 巴西莓
+F02040002	蜂蜜吐司	厚多士 honey toast 吐司
+F02040003	泰式芒果糯米饭	芒果糯米饭 mango sticky rice 糯米饭
+F02050001	杏仁糊	杏仁露 almond paste 糖水
+F02050002	腐竹白果糖水	腐竹糖水 白果 fuchok 糖水
+F02050003	芝麻糊	黑芝麻糊 black sesame 糖水
+F02050004	摩摩喳喳	bo bo cha cha 椰奶糖水 bubur
+F02050005	马来豆子椰奶糖水（Bubur Kacang）	bubur kacang 豆子糖水 椰奶
+F02050006	马来麦粥（Bubur Terigu）	bubur terigu 麦粥 椰奶
+F02050007	清汤	cheng tng 清汤糖水 莲子 白木耳
+F02050008	绿豆汤	绿豆糖水 green bean soup 糖水
+F02050009	蜜瓜西米露	哈密瓜西米 honeydew sago 西米露
+F02050010	杨枝甘露	芒果西米 mango pomelo sago 糖水
+F02050011	芋泥（Orh Nee）	orh nee 芋泥 芋头 白果
+F02050012	桃胶糖水	桃胶 peach gum 雪耳 糖水
+F02050013	花生糊	peanut paste 花生 糖水
+F02050014	南瓜番薯椰奶糖水（Pengat）	pengat 椰奶 南瓜 番薯
+F02050015	黑糯米糖水	pulut hitam 黑糯米 糖水
+F02050016	印度奶酪球甜点（Rasmalai）	rasmalai 印度甜点 奶酪球
+F02050017	红豆汤	红豆沙 红豆糖水 red bean soup
+F02050018	红宝石（马蹄冰）	red ruby 马蹄 椰奶 糖水
+F02050019	花生汤	花生糖水 甜花生汤 peanut soup
+F02050020	番薯糖水	地瓜糖水 sweet potato soup 糖水
+F02050021	豆爽	tau suan 绿豆爽 油条 糖水
+F02050022	泰式椰奶木薯	木薯 tapioca 椰奶 糖水
+F02050023	核桃糊	walnut paste 核桃 糖水
+F02050024	雪耳龙眼糖水	白木耳 龙眼 糖水
+F02050029	汤圆（有馅，带糖水）	汤圆 元宵 tang yuan 糖水
+F03010001	江鱼仔	ikan bilis 小鱼干 银鱼干
+F03010002	三文鱼（生）	鲑鱼 salmon 三文鱼
+F03010003	烤三文鱼排	烤鲑鱼 grilled salmon 三文鱼
+F03010004	清蒸三文鱼排	蒸鲑鱼 steamed salmon 三文鱼
+F03010005	沙丁鱼（生）	sardine 沙丁鱼 鱼
+F03010006	金目鲈（生）	尖吻鲈 barramundi 鲈鱼 sea bass
+F03010007	烤鲭鱼（Saba）	saba 青花鱼 鲭鱼
+F03010008	烤半干多春鱼	多春鱼 柳叶鱼 shishamo
+F03010009	黑鲳鱼（生）	黑鲳 pomfret 鲳鱼
+F03010010	鲤鱼（生）	carp 鲤鱼 鱼
+F03010011	鲶鱼（生）	catfish 塘虱 鲶鱼
+F03010012	鳕鱼（生）	cod 鳕鱼 鱼
+F03010013	红鸡鱼（生）	ang ko li 红鸡 红鲷 snapper
+F03010014	鳗鱼（生）	eel 鳗鱼 鱼
+F03010015	七星刀鱼（生）	belida 刀鱼 featherback
+F03010016	炸黑鲳鱼	炸鲳鱼 黑鲳 pomfret
+F03010017	炸白鲳鱼	炸鲳鱼 白鲳 银鲳 pomfret
+F03010018	斑鰶（生）	selangat 鰶鱼 gizzard shad
+F03010019	乌鱼（鲻鱼，生）	鲻鱼 grey mullet 乌头
+F03010020	石斑鱼（生）	grouper 石斑 鱼
+F03010021	比目鱼（生）	halibut 大比目鱼 鱼
+F03010022	鲱鱼（生）	herring 鲱鱼 鱼
+F03010023	甘望鱼（生）	kembong 印度鲭 巴朗鱼 mackerel
+F03010024	金线鱼（生）	threadfin bream 红衫鱼 金线
+F03010025	虱目鱼（生）	milkfish 遮目鱼 鱼
+F03010026	河鲈（生）	perch 鲈鱼 鱼
+F03010027	红罗非鱼（生）	red tilapia 红非洲鱼 罗非鱼
+F03010028	鲭鱼（Saba，生）	saba 青花鱼 鲭鱼 mackerel
+F03010029	半干多春鱼（生）	多春鱼 柳叶鱼 shishamo
+F03010030	白鲳鱼（生）	白鲳 银鲳 pomfret 鲳鱼
+F03010031	生鱼（Toman，生）	toman 生鱼 鳢鱼 snakehead
+F03010032	龙利鱼（生）	sole 舌鳎 龙脷鱼
+F03010033	马鲛鱼（Batang，生）	batang 马鲛 tenggiri 鲅鱼
+F03010034	清蒸金目鲈	蒸鲈鱼 barramundi sea bass
+F03010035	清蒸石斑鱼	蒸石斑 grouper 石斑
+F03010036	清蒸马鲛鱼	蒸马鲛 batang 马鲛
+F03010037	清蒸罗非鱼	蒸非洲鱼 tilapia 罗非鱼
+F03010038	剑鱼（生）	swordfish 旗鱼 剑鱼
+F03010039	罗非鱼（生）	tilapia 非洲鱼 罗非鱼
+F03010040	金枪鱼刺身	吞拿鱼刺身 tuna sashimi 刺身
+F03010041	白饭鱼（生）	银鱼 whitebait 小鱼
+F03010042	沙尖鱼（生）	whiting 沙梭 鱼
+F03010043	鰤鱼（生）	油甘鱼 yellowtail hamachi
+F03010044	鳀鱼（生）	anchovy 江鱼仔 鳀鱼
+F03020001	亚参鱼	assam fish 酸辣鱼 asam
+F03020002	炸鱼排（裹粉）	炸鱼 fish fillet 炸鱼柳
+F03020003	双鱼汤（无奶）	双鱼片汤 鱼片汤 fish soup
+F03020004	双鱼汤（加奶）	双鱼片汤 鱼片米粉汤 fish soup
+F03020005	咖喱鱼	fish curry 咖喱 鱼
+F03020006	咖喱鱼头	fish head curry 鱼头咖喱 咖喱
+F03020007	鱼头炉	鱼头火锅 fish head steamboat 火锅
+F03020008	印度马萨拉炸鱼	fish masala 马萨拉鱼 炸鱼
+F03020009	鱼鳔汤	花胶汤 鱼肚汤 fish maw soup
+F03020010	印度烤鱼块（Tikka）	fish tikka 烤鱼
+F03020012	鱼圆汤（无面）	鱼丸汤 fishball soup 鱼圆
+F03020013	炸鱼皮	鱼皮 fish skin 咸蛋鱼皮
+F03020014	炸鱼片汤（无奶）	炸鱼汤 fried fish soup 鱼片汤
+F03020015	炸鱼片汤（加奶）	炸鱼汤 fried fish soup 鱼片汤
+F03020016	炸黄尾鲹	ikan kuning 炸鱼
+F03020017	炸马鲛鱼	tenggiri 炸鱼 马鲛
+F03020018	马来辣酸鱼（Masak Pedas）	ikan masak pedas 辣鱼 亚参
+F03020019	五香（鱼肉卷）	ngoh hiang 五香卷 卤肉
+F03020020	鲳鱼科尔马	pomfret korma 鲳鱼
+F03020021	印度烤鲳鱼（Tandoori）	pomfret tandoori 鲳鱼
+F03020022	参巴马鲛鱼	sambal batang 马鲛 辣鱼
+F03020023	参巴鲳鱼	sambal pomfret 鲳鱼 辣鱼
+F03020024	鱼翅汤	shark fin soup 鱼翅
+F03020025	鱼片汤（无奶）	鱼片米粉汤 sliced fish soup 鱼汤
+F03020026	鱼片汤（加奶）	鱼片米粉汤 sliced fish soup 鱼汤
+F03020027	酱油煎鲳鱼	煎鲳鱼 pomfret 鲳鱼
+F03020028	清蒸鱼（杂菜饭）	蒸鱼 经济饭 steamed fish
+F03020029	豆豉蒸鱼	豆豉鱼 蒸鱼 black bean
+F03020030	港式清蒸鲳鱼	清蒸鲳鱼 豉油蒸鱼 鲳鱼
+F03020031	姜葱炒鱼片	姜葱鱼 炒鱼片 鱼
+F03020032	咕噜鱼	糖醋鱼 sweet sour fish 鱼
+F03020033	照烧三文鱼排	照烧鲑鱼 teriyaki salmon 三文鱼
+F03040001	面包糠炸鱼饼	鱼饼 fish cake 炸鱼排
+F03040002	芝士豆腐	cheese tofu 芝士鱼豆腐 火锅料
+F03040003	蟹柳	蟹棒 crab stick 蟹肉棒
+F03040004	墨鱼条	cuttlefish finger 墨鱼饼 火锅料
+F03040005	鱿鱼丝	墨鱼丝 cuttlefish snack 零食
+F03040006	鱼肉五香卷	fish ngoh hiang 五香 鱼卷
+F03040007	鱼豆腐	fish tofu 火锅料 鱼腐
+F03040008	鱼饼	fishcake 炸鱼饼 鱼糕
+F03040010	炸鱼丸	炸鱼圆 fried fishball 鱼丸
+F03040011	乌达	otah otak 乌打 鱼糕
+F03040012	烟熏三文鱼	烟熏鲑鱼 smoked salmon 三文鱼
+F03040013	墨鱼丸	苏东丸 sotong ball 鱿鱼丸
+F03040014	辣鱼饼	辣椒鱼饼 spicy fishcake 鱼饼
+F03040015	罐头金枪鱼（盐水，沥干）	吞拿鱼罐头 tuna 金枪鱼
+F03040016	罐头金枪鱼（油浸，沥干）	吞拿鱼罐头 tuna 金枪鱼
+F03040017	金枪鱼蛋黄酱	吞拿鱼沙拉 tuna mayo 吞拿鱼
+F03040018	罐头鲍鱼（盐水）	鲍鱼罐头 abalone 鲍鱼
+F03040019	罐头鳀鱼（油浸，沥干）	鳀鱼罐头 anchovy 凤尾鱼
+F03040020	罐头粉红三文鱼（盐水，沥干）	三文鱼罐头 salmon 鲑鱼
+F03040021	罐头沙丁鱼（油浸）	沙丁鱼罐头 sardine 沙丁鱼
+F03040022	罐头沙丁鱼（油浸，沥干）	沙丁鱼罐头 sardine 沙丁鱼
+F03040023	茄汁沙丁鱼罐头	番茄沙丁鱼 sardine 沙丁鱼
+F03040024	罐头烟熏蚝（油浸）	烟熏生蚝 smoked oyster 蚝
+F03040025	罐头金枪鱼（水浸，沥干）	吞拿鱼罐头 tuna 金枪鱼
+F03040026	干鲍鱼	鲍鱼干 dried abalone 鲍鱼
+F03040027	鳀鱼干（整条）	江鱼仔 小鱼干 dried anchovy
+F03040028	墨鱼干	鱿鱼干 dried cuttlefish 墨鱼
+F03040029	干鱼鳔	花胶 鱼肚 fish maw
+F03040030	带鱼干	白带鱼干 咸鱼 dried fish
+F03040031	干贝	瑶柱 江瑶柱 dried scallop
+F03040032	干鱼翅	鱼翅 shark fin
+F03040033	烟熏鳕鱼（生）	smoked cod 鳕鱼
+F03050001	水煮啦啦	啦啦 la la 花蛤 蛤蜊
+F03050002	熟大虾	大虾 king prawn 虾
+F03050003	生蚝（生）	牡蛎 oyster 生蚝
+F03050004	鲍鱼（生）	abalone 鲍鱼
+F03050005	黑虎虾（生）	草虾 tiger prawn 虾
+F03050006	花蟹（生）	蓝蟹 blue crab 螃蟹
+F03050007	水煮黑虎虾	白灼虾 草虾 tiger prawn
+F03050008	水煮扇贝	扇贝 带子 scallop
+F03050009	蛤蜊（生）	花蛤 clam 啦啦
+F03050010	血蚶（生）	鸟蛤 cockle 血蛤 hum
+F03050011	小龙虾（生）	crayfish 龙虾 小龙虾
+F03050012	墨鱼（生）	cuttlefish 墨鱼 sotong
+F03050013	海蜇（生）	水母 jellyfish 海蜇
+F03050014	大虾（生）	king prawn 明虾 虾
+F03050015	龙虾（生）	lobster 龙虾
+F03050016	青口（生）	贻贝 淡菜 mussel
+F03050017	章鱼（生）	八爪鱼 octopus 章鱼
+F03050018	扇贝（生）	带子 scallop 扇贝
+F03050019	海参（生）	sea cucumber 海参
+F03050020	鲨鱼肉（生）	鲨鱼 shark 鱼
+F03050021	鱿鱼（生）	sotong squid 鱿鱼
+F03050022	清蒸花蟹	蒸蟹 蓝蟹 blue crab
+F03050023	清蒸蛤蜊	蒸啦啦 花蛤 clam
+F03050024	清蒸小龙虾	蒸小龙虾 crayfish
+F03050025	清蒸墨鱼	蒸墨鱼 cuttlefish sotong
+F03050026	清蒸龙虾	蒸龙虾 lobster
+F03050027	清蒸青口	蒸贻贝 mussel 青口
+F03050028	清蒸章鱼	蒸八爪鱼 octopus
+F03050029	清蒸生蚝	蒸蚝 蒸牡蛎 oyster
+F03060001	亚参虾	assam prawn 酸辣虾 虾
+F03060002	黑胡椒蟹	black pepper crab 胡椒蟹 螃蟹
+F03060003	奶油蟹	butter crab 牛油蟹 螃蟹
+F03060004	麦片虾	cereal prawn 麦片 虾
+F03060005	辣椒螃蟹	chilli crab 辣椒蟹 螃蟹
+F03060006	醉虾	drunken prawn 药材虾 虾
+F03060007	炸虾天妇罗	天妇罗 ebi tempura 炸虾
+F03060008	炸小鱿鱼	炸苏东 baby sotong 鱿鱼
+F03060009	腐皮虾卷	虾卷 腐竹虾卷 beancurd roll
+F03060010	炸鱿鱼圈	鱿鱼圈 calamari 鱿鱼
+F03060011	炸蟹钳	蟹钳 crab claw 炸蟹
+F03060012	辣椒粉炸墨鱼	炸墨鱼 辣鱿鱼 cuttlefish
+F03060013	炸软壳蟹	软壳蟹 soft shell crab
+F03060014	炸云吞（猪肉虾仁）	炸馄饨 fried wanton 云吞
+F03060015	炸云吞（虾仁）	炸馄饨 虾云吞 fried wanton
+F03060016	虾饺	har gao 水晶虾饺 点心
+F03060017	凉拌海蜇	海蜇 jellyfish 凉菜
+F03060018	虾仁水饺汤	水饺 prawn dumpling 虾饺汤
+F03060019	炸虾饼	虾炸 prawn fritter 炸虾
+F03060020	虾枣（Hae Zho）	hae zho 虾卷 炸虾枣
+F03060021	咸蛋鱿鱼	salted egg squid 咸蛋 鱿鱼
+F03060022	参巴啦啦	sambal la la 辣炒啦啦 蛤蜊
+F03060023	参巴虾	sambal prawn 辣椒虾 虾
+F03060024	参巴苏东	sambal sotong 参巴鱿鱼 辣鱿鱼
+F03060025	参巴魔鬼鱼	sambal stingray 烤魔鬼鱼 烤鱼 bbq
+F03060026	参巴炒鱿鱼干	sambal tumis sotong kering 鱿鱼干 参巴
+F03060027	海鲜汤	seafood soup 海鲜
+F03060028	清汤海鲜冬阴功	冬阴功 tom yum 海鲜汤
+F03060029	红汤海鲜冬阴功	冬阴功 tom yum 椰奶 海鲜汤
+F03060030	韩式调味小章鱼	小章鱼 八爪鱼 baby octopus
+F03060031	墨汁鱿鱼	sotong masak hitam 黑墨鱿鱼 鱿鱼
+F03060032	马来烤鱿鱼（Panggang）	sotong panggang 烤鱿鱼 鱿鱼
+F03060033	蒜蓉辣炒青口	青口 mussels 辣炒
+F03060034	清蒸螃蟹	蒸蟹 steamed crab 螃蟹
+F03060035	辣椒炒墨鱼	炒苏东 cuttlefish 墨鱼
+F03060036	咕噜虾	糖醋虾 sweet sour prawn 虾
+F03060037	甜不辣	天妇罗 tian bu la 炸鱼浆
+F04010001	红苹果	苹果 apple
+F04010002	牛油果	鳄梨 avocado
+F04010003	香蕉	banana 蕉
+F04010004	黑莓	blackberry 莓
+F04010005	蓝莓	blueberry 莓
+F04010006	樱桃	车厘子 cherry
+F04010007	圣女果	小番茄 樱桃番茄 cherry tomato
+F04010008	人心果	chiku 沙漠樱 ciku
+F04010009	什锦切水果	切水果 水果拼盘 fruit
+F04010010	火龙果	dragonfruit 红龙果
+F04010011	榴莲	榴梿 durian
+F04010012	红葡萄	葡萄 grape 提子
+F04010013	西柚	葡萄柚 grapefruit
+F04010014	番石榴	芭乐 guava
+F04010015	蜜瓜	哈密瓜 honeydew 甜瓜
+F04010016	菠萝蜜	波罗蜜 jackfruit
+F04010017	绿奇异果	猕猴桃 kiwi 奇异果
+F04010018	兰撒果	langsat 龙宫果
+F04010019	柠檬	lemon
+F04010020	青柠	酸柑 lime 青柠檬
+F04010021	龙眼	桂圆 longan
+F04010022	荔枝	lychee
+F04010023	芒果	mango
+F04010024	山竹	mangosteen
+F04010025	油桃	nectarine 桃
+F04010026	橙子	橙 orange 柳丁
+F04010027	木瓜	papaya
+F04010028	桃子	水蜜桃 peach 桃
+F04010029	褐梨	啤梨 梨 pear
+F04010030	柿子	persimmon 柿
+F04010031	菠萝	黄梨 凤梨 pineapple
+F04010032	李子	布林 plum 李
+F04010033	石榴	pomegranate
+F04010034	柚子	文旦 pomelo 柚
+F04010035	西梅干	李子干 prune 西梅
+F04010036	红毛丹	rambutan
+F04010037	覆盆子	树莓 raspberry 莓
+F04010038	哈密瓜（网纹瓜）	网纹瓜 rock melon 香瓜 cantaloupe
+F04010039	海底椰	sea coconut 亚达子 attap chee
+F04010040	草莓	strawberry 莓
+F04010041	番茄（红，生）	西红柿 tomato 番茄
+F04010042	水蓊	莲雾 water apple jambu
+F04010043	西瓜	watermelon
+F04010044	杏子	杏 apricot
+F04010045	酸杨桃	belimbi 木胡瓜 blimbing
+F04010046	椰肉	椰子肉 coconut 椰子
+F04010047	番荔枝	释迦 custard apple
+F04010048	无花果	fig
+F04010049	青葡萄	绿葡萄 葡萄 grape 提子
+F04010050	沙梨橄榄（Kedondong）	kedondong 金酸枣 太平洋榅桲
+F04010051	金奇异果	黄心奇异果 猕猴桃 kiwi
+F04010052	柠檬汁	lemon juice 柠檬
+F04010053	青柠汁	lime juice 酸柑汁
+F04010054	枇杷	loquat
+F04010055	桑葚	桑椹 mulberry
+F04010056	百香果	西番莲 passion fruit
+F04010057	中国梨（雪梨）	雪梨 鸭梨 pear 梨
+F04010058	青梨	绿梨 梨 pear
+F04010059	榅桲	quince 木梨
+F04010060	大黄	rhubarb
+F04010061	蛇皮果	salak 沙拉克
+F04010062	红毛榴莲	soursop 刺果番荔枝 红毛榴梿
+F04010063	杨桃	starfruit 五角星
+F04010064	树番茄	tamarillo 树蕃茄
+F04010065	罗望子	酸角 tamarind assam 亚参
+F04010066	青苹果	苹果 green apple
+F04020001	椰子酸辣酱（Chutney）	coconut chutney 椰子酱 印度酱
+F04020002	什锦水果罐头沙拉	水果沙拉 fruit salad 罐头水果
+F04020003	泰式芒果沙拉	芒果沙拉 mango salad 泰国菜
+F04030001	水果罐头	罐头水果 canned fruit
+F04030002	德格莱特椰枣	椰枣 deglet noor 枣
+F04030003	梅德约尔椰枣	椰枣 medjool 枣
+F04030004	柿饼	柿子干 dried persimmon
+F04030005	椰枣（Kurma）	kurma 椰枣干 枣
+F04030006	话梅	咸酸梅 preserved plum 蜜饯
+F04030007	葡萄干	提子干 raisin
+F04030008	糖渍芒果	芒果干 蜜饯 candied mango
+F04030009	糖渍菠萝	黄梨干 菠萝干 蜜饯
+F04030010	糖水杏罐头	杏子罐头 apricot 罐头水果
+F04030011	糖水杏罐头（沥干）	杏子罐头 apricot 罐头水果
+F04030012	糖水樱桃罐头	樱桃罐头 cherry 罐头水果
+F04030013	糖水梨罐头	梨罐头 pear 罐头水果
+F04030014	糖水梨罐头（沥干）	梨罐头 pear 罐头水果
+F04030015	糖水菠萝罐头	黄梨罐头 pineapple 罐头水果
+F04030016	糖水覆盆子罐头	树莓罐头 raspberry 罐头水果
+F04030017	椰丝	椰蓉 干椰丝 desiccated coconut
+F04030018	蔓越莓干	cranberry 蔓越莓
+F04030019	干椰枣	红枣 椰枣 dates
+F04030020	无花果干	dried fig 无花果
+F04030021	桂圆肉	龙眼干 桂圆 dried longan
+F04030022	芒果干	dried mango 芒果
+F04030023	西梅干（咸甜）	李子干 dried plum 西梅
+F04030024	腌芒果	酸芒果 pickled mango 蜜饯
+F05010001	印度米饼（Appam）	appam 椰奶米饼 印度煎饼
+F05010002	印度蒸米糕（Idli）	idli 米糕 印度早餐
+F05010003	韩式泡菜煎饼	泡菜饼 kimchi pancake 煎饼
+F05010004	韩式海鲜煎饼	海鲜饼 seafood pancake 煎饼
+F05010005	马萨拉薄饼（Masala Thosai）	masala thosai dosa 印度煎饼 土豆薄饼
+F05010006	大阪烧	okonomiyaki 御好烧 日式煎饼
+F05010007	纸薄饼（Paper Thosai）	paper thosai dosa 印度煎饼
+F05010008	粗麦薄饼（Rawa Thosai）	rawa thosai rava dosa 印度煎饼
+F05010009	印度薄饼（Thosai）	thosai dosai dosa 印度煎饼
+F05010010	芝士薄饼（Thosai）	cheese thosai dosa 印度煎饼 芝士
+F05010011	鸡蛋薄饼（Thosai）	egg thosai dosa 印度煎饼 鸡蛋
+F05010012	酥油薄饼（Thosai）	ghee thosai dosa 印度煎饼 酥油
+F05020001	土豆馅印度饼（Aloo Paratha）	aloo paratha 印度饼 土豆饼
+F05020002	牛油果吐司	avocado toast 吐司 牛油果
+F05020003	乌达面包	otah bun 乌达包 面包
+F05020004	越南牛肉法棍	banh mi 牛肉 越南三明治
+F05020005	牛肉汉堡	beef burger 汉堡
+F05020006	牛肉墨西哥卷饼	beef burrito 卷饼
+F05020007	牛肉沙威玛卷	beef kebab 卷饼 沙威玛
+F05020008	牛肉塔可	beef tacos 墨西哥卷
+F05020009	印度炸膨饼（Bhatura）	bhatura 印度炸饼 chole bhature
+F05020010	鸡肉大包	big pau 大包 鸡肉包 包子
+F05020011	猪肉大包	big pau 大包 肉包 包子
+F05020012	菠萝包	bo luo bao 菠萝面包 面包
+F05020013	牛油白糖吐司	牛油糖吐司 butter sugar toast 吐司
+F05020014	叉烧包	char siew pau 叉烧 包子 点心
+F05020015	叉烧酥	char siew soh 叉烧 点心
+F05020016	火腿芝士面包	ham cheese bun 面包
+F05020017	芝士面包（吐司）	cheese loaf 芝士吐司 面包
+F05020018	芝士面包（小圆包）	cheese bun 芝士包 面包
+F05020019	芝士西多士	cheese french toast 法式吐司 西多士
+F05020020	芝士汉堡	cheeseburger 汉堡
+F05020021	鸡肉蘑菇面包	chicken mushroom bun 面包
+F05020022	越南鸡肉法棍	banh mi 鸡肉 越南三明治
+F05020023	鸡肉汉堡	chicken burger 炸鸡汉堡 汉堡
+F05020024	鸡肉墨西哥卷饼	chicken burrito 卷饼
+F05020025	咖喱鸡面包	chicken curry bun 咖喱包 面包
+F05020026	鸡肉沙威玛卷	chicken kebab 卷饼 沙威玛
+F05020027	鸡肉包	chicken pau 鸡包 包子
+F05020028	鸡肉派	chicken pie 鸡批 酥皮派
+F05020029	鸡肉墨西哥薄饼	chicken quesadilla 芝士薄饼
+F05020030	鸡肉塔可	chicken tacos 墨西哥卷
+F05020031	肉桂卷	cinnamon roll 面包
+F05020032	椰丝面包	coconut bun 椰子包 面包
+F05020033	咖啡面包	coffee bun 墨西哥面包 rotiboy 面包
+F05020034	蔓越莓奶油奶酪面包	cranberry cream cheese bun 面包
+F05020035	奶油奶酪贝果	cream cheese bagel 贝果
+F05020036	奶黄面包	custard bun 吉士包 面包
+F05020037	双层牛肉汉堡	double beef burger 汉堡
+F05020038	虾米面包	dried shrimp bun 虾米包 面包
+F05020039	鸡蛋沙拉三明治	egg mayo 蛋沙拉三明治 三明治
+F05020040	全麦鸡蛋沙拉三明治	egg mayo 全麦三明治 三明治
+F05020041	班尼迪克蛋	eggs benedict 水波蛋 早午餐
+F05020042	鱼柳汉堡	fish burger 鱼汉堡 汉堡
+F05020043	鱼肉塔可	fish tacos 墨西哥卷
+F05020044	法式吐司	西多士 french toast 吐司
+F05020045	咖椰法式吐司	kaya french toast 咖椰西多士 西多士

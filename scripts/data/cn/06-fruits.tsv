@@ -1,0 +1,283 @@
+# 水果类及制品 (fruits and fruit products): 仁果, 核果, 浆果, 柑橘, 热带亚热带水果, 瓜果, 水果制品
+苹果（红富士）	红富士 富士苹果 apple fuji	ingredient	49	0.7	0.4	11.7	2.1	0.7	1个:220,半个:110
+苹果（国光）	国光	ingredient	56	0.3	0.3	13.4	0.8	1.3	1个:160
+苹果（黄香蕉）	黄香蕉苹果 金冠	ingredient	53	0.3	0.2	13.7	2.2	1.2	1个:180
+苹果（红星）	红星苹果 元帅 红元帅	ingredient	58	0.2	0.2	14.2	0.9	1.3	1个:200
+苹果（蛇果）	蛇果 红蛇果 red delicious apple	ingredient	58	0.1	0.2	14.5	1.2	1.1	1个:200
+苹果（青苹果）	青苹果 史密斯 granny smith apple	ingredient	49	0.4	0.2	12.3	1.6	1.0	1个:180
+苹果（嘎啦）	嘎啦果 皇家嘎啦 gala apple	ingredient	52	0.3	0.2	13.0	1.7	1.0	1个:150
+苹果（金帅）	金帅 黄元帅 golden delicious apple	ingredient	51	0.2	0.2	12.8	1.6	1.6	1个:180
+苹果（乔纳金）	乔纳金 jonagold apple	ingredient	53	0.3	0.2	13.1	1.4	1.0	1个:200
+苹果（花牛）	花牛苹果 天水花牛	ingredient	54	0.3	0.2	13.6	1.5	1.0	1个:200
+苹果（粉红女士）	粉红女士 pink lady apple	ingredient	58	0.3	0.2	14.6	1.8	1.0	1个:170
+苹果（爱妃）	爱妃苹果 envy apple	ingredient	59	0.3	0.2	14.8	1.8	1.0	1个:200
+苹果（冰糖心）	冰糖心 阿克苏苹果	ingredient	60	0.3	0.3	14.9	1.8	1.0	1个:220
+苹果（印度青）	印度青 青香蕉苹果	ingredient	53	0.3	0.2	13.0	1.2	1.0	1个:180
+苹果（伏苹果）	伏苹果	ingredient	47	0.4	0.2	11.5	1.1	1.0	1个:150
+苹果（倭锦）	倭锦	ingredient	53	0.2	0.2	13.2	1.0	1.3	1个:180
+苹果（祝光）	祝光苹果	ingredient	49	0.3	0.2	11.9	1.0	1.0	1个:150
+苹果（秦冠）	秦冠	ingredient	52	0.2	0.2	13.0	1.4	1.0	1个:200
+苹果（新西兰爵士）	爵士苹果 jazz apple 新西兰苹果	ingredient	55	0.3	0.2	14.0	2.0	1.0	1个:180
+沙果	花红 林檎 crabapple	ingredient	70	0.4	0.1	17.8	2.0	1.6	1个:40
+海棠果	楸子 海红 chinese crabapple	ingredient	76	0.3	0.2	19.2	1.8	0.4	1个:15
+梨（代表值）	梨 梨子 pear	ingredient	49	0.3	0.1	13.1	2.6	1.7	1个:200,半个:100
+梨（鸭梨）	鸭梨 ya pear	ingredient	45	0.2	0.2	11.1	1.1	1.5	1个:220
+梨（雪梨）	雪梨 sydney pear	ingredient	47	0.4	0.1	11.6	0.8	0.6	1个:250
+梨（香梨）	香梨 库尔勒香梨 fragrant pear	ingredient	53	0.3	0.1	13.4	1.2	0.7	1个:120
+梨（丰水梨）	丰水梨 丰水 nashi pear	ingredient	43	0.3	0.1	11.0	1.4	1.0	1个:300
+梨（啤梨）	啤梨 西洋梨 洋梨 bartlett pear	ingredient	57	0.4	0.1	15.2	3.1	1.0	1个:170
+梨（红啤梨）	红啤梨 红洋梨 red pear	ingredient	57	0.4	0.1	15.0	3.0	1.0	1个:170
+梨（巴梨）	巴梨	ingredient	54	0.4	0.1	14.0	2.5	1.0	1个:170
+梨（酥梨）	酥梨 砀山酥梨 砀山梨	ingredient	44	0.2	0.1	11.2	1.2	1.1	1个:250
+梨（京白梨）	京白梨	ingredient	57	0.2	0.5	13.7	1.4	1.4	1个:150
+梨（苹果梨）	苹果梨	ingredient	51	0.2	0.1	12.9	1.3	1.0	1个:220
+梨（南果梨）	南果梨	ingredient	59	0.3	0.2	15.0	2.0	1.0	1个:100
+梨（秋白梨）	秋白梨	ingredient	50	0.4	0.1	12.6	1.5	1.0	1个:150
+梨（莱阳梨）	莱阳梨 莱阳慈梨	ingredient	47	0.3	0.1	12.4	2.6	1.0	1个:250
+梨（皇冠梨）	皇冠梨	ingredient	41	0.2	0.1	10.5	1.2	0.8	1个:250
+梨（黄金梨）	黄金梨 韩国梨	ingredient	43	0.3	0.1	10.8	1.0	1.0	1个:350
+梨（水晶梨）	水晶梨	ingredient	43	0.3	0.1	10.6	1.0	1.0	1个:300
+梨（贡梨）	贡梨 蜜梨	ingredient	45	0.3	0.1	11.5	1.6	1.0	1个:250
+梨（早酥梨）	早酥梨	ingredient	42	0.2	0.1	10.8	1.3	1.0	1个:220
+梨（冬果梨）	冬果梨	ingredient	49	0.2	0.2	12.3	1.5	1.0	1个:300
+梨（雪花梨）	雪花梨	ingredient	44	0.2	0.1	10.9	0.8	0.7	1个:300
+梨（新世纪梨）	新世纪梨	ingredient	42	0.2	0.1	10.6	1.0	1.0	1个:250
+梨（南水梨）	南水梨 nansui pear	ingredient	50	0.3	0.1	12.5	1.0	1.0	1个:300
+梨（木梨）	木梨	ingredient	45	0.4	0.1	11.9	2.5	1.0	1个:150
+梨（软儿梨）	软儿梨 冻梨	ingredient	53	0.3	0.2	13.5	2.0	1.0	1个:150
+山楂	山里红 红果 hawthorn	ingredient	102	0.5	0.6	25.1	3.1	5.4	1颗:8
+枇杷	芦橘 loquat	ingredient	41	0.8	0.2	9.3	0.8	4.0	1个:25
+榅桲	木梨子 quince	ingredient	60	0.4	0.1	15.3	1.9	4.0	1个:200
+桃（代表值）	桃 桃子 peach	ingredient	42	0.6	0.1	10.1	1.0	1.7	1个:180,半个:90
+桃（水蜜桃）	水蜜桃 白桃	ingredient	43	0.9	0.1	10.0	0.6	1.0	1个:200
+桃（黄桃）	黄桃 黄肉桃 yellow peach	ingredient	53	0.5	0.2	12.8	1.2	0.5	1个:180
+桃（蟠桃）	蟠桃 扁桃子 flat peach donut peach	ingredient	59	0.6	0.2	14.4	1.3	0.5	1个:120
+桃（毛桃）	毛桃	ingredient	45	0.7	0.1	10.6	0.6	1.5	1个:150
+桃（久保桃）	久保桃 久保	ingredient	49	0.6	0.1	11.6	0.6	1.6	1个:200
+桃（白粉桃）	白粉桃	ingredient	47	0.7	0.1	11.5	1.2	1.5	1个:180
+桃（鹰嘴桃）	鹰嘴桃	ingredient	49	0.6	0.1	11.8	1.0	1.0	1个:150
+桃（冬桃）	冬桃 雪桃	ingredient	51	0.7	0.1	12.4	1.4	1.0	1个:180
+油桃	油桃 nectarine 光桃	ingredient	45	0.5	0.1	11.3	1.4	1.0	1个:120
+李子（代表值）	李子 李 plum	ingredient	38	0.7	0.2	8.7	0.9	3.8	1个:50
+李子（三华李）	三华李 红心李	ingredient	41	0.7	0.2	9.5	1.0	1.0	1个:30
+李子（黑布林）	黑布林 布林 黑李 black plum	ingredient	45	0.6	0.2	10.9	1.4	0.5	1个:80
+李子（青脆李）	青脆李 脆李 蜂糖李	ingredient	43	0.6	0.2	10.4	1.2	1.0	1个:50
+李子（红肉李）	红肉李 黑宝石李	ingredient	42	0.6	0.2	10.2	1.3	1.0	1个:70
+西梅（鲜）	西梅 鲜西梅 法兰西西梅 european plum	ingredient	48	0.7	0.3	11.4	1.4	1.0	1个:30
+杏	杏子 apricot	ingredient	38	0.9	0.1	9.1	1.3	2.3	1个:40
+杏（大接杏）	大接杏	ingredient	49	1.2	0.3	11.1	1.6	1.0	1个:60
+杏（凯特杏）	凯特杏 大杏	ingredient	42	0.9	0.1	10.0	1.3	1.0	1个:70
+杏李	恐龙蛋 味帝 风味皇后 pluot	ingredient	52	0.7	0.2	12.6	1.5	1.0	1个:80
+樱桃	樱桃 中国樱桃 cherry	ingredient	46	1.1	0.2	10.2	0.3	8.0	1颗:5
+樱桃（车厘子）	车厘子 美国樱桃 大樱桃 智利车厘子 sweet cherry	ingredient	66	1.1	0.2	16.0	2.1	0.5	1颗:10
+樱桃（黄樱桃）	黄樱桃 黄蜜樱桃 rainier cherry	ingredient	60	1.0	0.2	14.5	1.8	0.5	1颗:9
+枣（鲜）	鲜枣 枣 枣子 jujube	ingredient	125	1.1	0.3	30.5	1.9	1.2	1颗:12
+枣（冬枣）	冬枣 沾化冬枣 winter jujube	ingredient	113	1.8	0.2	27.8	3.8	33.0	1颗:15
+枣（金丝小枣，鲜）	金丝小枣 小枣	ingredient	119	1.2	0.2	29.0	1.6	1.0	1颗:6
+枣（梨枣）	梨枣	ingredient	105	1.0	0.2	26.0	2.3	1.0	1颗:25
+枣（酸枣）	酸枣 山枣	ingredient	132	3.5	1.5	31.4	10.6	3.8	1颗:3
+杨梅	杨梅 树梅 山杨梅 yangmei chinese bayberry	ingredient	30	0.8	0.2	6.7	1.0	0.7	1颗:12
+橄榄	青果 白榄 黄榄 中国橄榄 chinese olive	ingredient	57	0.8	0.2	15.1	4.0	0.0	1颗:8
+余甘子	油柑 滇橄榄 牛甘果 indian gooseberry amla	ingredient	45	0.3	0.1	12.4	3.4	0.0	1颗:8
+葡萄（巨峰）	巨峰 巨峰葡萄 kyoho grape	ingredient	44	0.4	0.2	10.3	0.4	2.0	1颗:10,1串:300
+葡萄（玫瑰香）	玫瑰香 玫瑰香葡萄 muscat grape	ingredient	47	0.4	0.4	10.9	1.0	1.6	1颗:5,1串:250
+葡萄（马奶子）	马奶子 马奶葡萄	ingredient	49	0.6	0.4	10.9	0.4	1.4	1颗:6
+葡萄（红提）	红提 提子 红地球 美国红提 克瑞森 red grape	ingredient	55	0.5	0.2	13.1	0.7	1.0	1颗:10,1串:400
+葡萄（青提）	青提 提子 无籽青提 白提 green grape	ingredient	66	0.6	0.2	16.0	0.9	2.0	1颗:6
+葡萄（黑提）	黑提 提子 黑加仑提子 black grape	ingredient	72	0.6	0.2	17.4	0.9	2.0	1颗:8
+葡萄（阳光玫瑰）	阳光玫瑰 香印青提 晴王 shine muscat	ingredient	76	0.6	0.2	18.5	0.9	1.0	1颗:12
+葡萄（夏黑）	夏黑 夏黑葡萄 无核夏黑	ingredient	63	0.5	0.2	15.0	0.6	1.0	1颗:6
+葡萄（无核白）	无核白 新疆葡萄 thompson seedless	ingredient	65	0.6	0.2	15.5	0.8	1.0	1颗:3
+葡萄（美人指）	美人指 手指葡萄 witch finger grape	ingredient	63	0.5	0.2	15.2	0.8	1.0	1颗:10
+葡萄（紫）	紫葡萄	ingredient	45	0.7	0.3	10.3	1.0	1.8	1颗:5
+葡萄（藤稔）	藤稔 乒乓葡萄	ingredient	51	0.5	0.2	12.0	0.5	1.0	1颗:15
+草莓	士多啤梨 草莓果 strawberry	ingredient	32	1.0	0.2	7.1	1.1	4.2	1颗:15,1盒:250
+草莓（奶油草莓）	奶油草莓 红颜草莓	ingredient	37	0.9	0.2	8.5	1.2	2.0	1颗:20
+草莓（白草莓）	白草莓 淡雪 white strawberry	ingredient	36	0.9	0.2	8.2	1.3	2.0	1颗:20
+蓝莓	蓝梅 越橘 blueberry	ingredient	59	0.7	0.3	14.5	2.4	1.0	1盒:125,1颗:1.5
+树莓	覆盆子 红树莓 raspberry	ingredient	46	1.2	0.7	11.9	6.5	1.0	1盒:125
+黑莓	黑树莓 blackberry	ingredient	38	1.4	0.5	9.6	5.3	1.0	1盒:125
+桑葚	桑椹 桑果 桑枣 mulberry	ingredient	57	1.7	0.4	13.8	4.1	2.0	1颗:3
+桑葚（白）	白桑葚 白桑椹 white mulberry	ingredient	53	1.8	0.4	12.0	3.0	2.0	1颗:3
+蔓越莓（鲜）	蔓越莓 小红莓 cranberry	ingredient	43	0.5	0.1	12.2	4.6	2.0
+黑加仑	黑醋栗 黑穗醋栗 blackcurrant	ingredient	60	1.4	0.4	15.4	5.4	2.0
+醋栗	鹅莓 灯笼果 gooseberry	ingredient	41	0.9	0.6	10.2	4.3	1.0
+红醋栗	红加仑 redcurrant	ingredient	54	1.4	0.2	13.8	4.3	1.0
+沙棘	沙枣 醋柳果 sea buckthorn	ingredient	120	0.9	1.8	25.5	0.8	28.0
+菇娘	姑娘果 灯笼果 酸浆 黄菇娘 physalis cape gooseberry	ingredient	58	1.9	0.7	11.2	0.5	1.0	1颗:4
+刺梨	茨梨 木梨子 rosa roxburghii	ingredient	63	0.7	0.1	16.9	4.1	1.0
+猕猴桃	奇异果 狐狸桃 kiwi kiwifruit	ingredient	61	0.8	0.6	14.5	2.6	10.0	1个:80
+猕猴桃（金果）	黄心猕猴桃 黄金奇异果 金奇异果 阳光金果 gold kiwi	ingredient	67	1.0	0.3	15.8	1.4	3.0	1个:90
+猕猴桃（红心）	红心猕猴桃 红心奇异果 red kiwi	ingredient	65	1.1	0.5	15.0	2.0	3.0	1个:70
+猕猴桃（徐香）	徐香 徐香猕猴桃	ingredient	59	0.8	0.5	14.0	2.4	5.0	1个:90
+软枣猕猴桃	奇异莓 迷你猕猴桃 kiwi berry	ingredient	67	1.0	0.6	16.0	3.0	3.0	1颗:8
+石榴	安石榴 pomegranate	ingredient	73	1.4	0.2	18.7	4.8	0.9	1个:150
+石榴（软籽）	软籽石榴 突尼斯软籽	ingredient	73	1.3	0.2	18.0	3.0	1.0	1个:200
+柿子	柿 persimmon	ingredient	74	0.4	0.1	18.5	1.4	0.8	1个:200
+柿子（脆柿）	脆柿 甜柿 次郎柿 富有柿 fuyu persimmon	ingredient	65	0.6	0.2	17.0	3.6	1.0	1个:180
+柿子（磨盘柿）	磨盘柿 盖柿	ingredient	65	0.7	0.1	16.0	1.5	1.0	1个:250
+柿子（火晶柿子）	火晶柿子 火晶柿 小柿子	ingredient	79	0.6	0.1	19.5	1.3	1.0	1个:60
+无花果	映日果 fig	ingredient	65	1.5	0.1	16.0	3.0	5.5	1个:50
+番石榴	芭乐 拔子 鸡屎果 guava jambu batu	ingredient	53	1.1	0.4	14.2	5.9	3.3	1个:200
+番石榴（红心）	红心芭乐 红心番石榴 pink guava	ingredient	49	1.1	0.3	13.0	5.0	3.0	1个:150
+橙（脐橙）	脐橙 赣南脐橙 新奇士橙 navel orange	ingredient	50	0.8	0.2	11.9	1.2	0.8	1个:200
+橙（血橙）	血橙 塔罗科 blood orange	ingredient	48	0.9	0.2	11.6	2.0	1.0	1个:150
+橙（冰糖橙）	冰糖橙 褚橙	ingredient	52	0.6	0.2	12.6	1.3	0.6	1个:130
+橙（甜橙）	甜橙 柳橙 柳丁 sweet orange	ingredient	48	0.8	0.2	11.1	0.6	1.2	1个:150
+橙（伦晚）	伦晚脐橙 晚熟脐橙	ingredient	49	0.8	0.2	11.5	1.1	1.0	1个:220
+橙（夏橙）	夏橙 伏令夏橙 valencia orange	ingredient	47	0.9	0.2	11.2	1.4	1.0	1个:180
+橘（代表值）	橘 橘子 桔子 桔 柑橘 mandarin tangerine	ingredient	52	0.8	0.4	11.9	1.4	1.3	1个:90
+橘（砂糖橘）	砂糖橘 砂糖桔 沙糖桔 十月橘 sugar mandarin	ingredient	49	0.6	0.1	11.7	0.6	1.0	1个:30
+橘（沃柑）	沃柑 orri mandarin	ingredient	53	0.7	0.2	12.6	1.0	1.0	1个:110
+橘（丑橘）	丑橘 不知火 丑柑 dekopon	ingredient	53	0.8	0.2	12.4	1.0	1.0	1个:200
+橘（春见）	春见 耙耙柑 粑粑柑	ingredient	51	0.8	0.2	12.0	1.0	1.0	1个:180
+橘（芦柑）	芦柑 椪柑 碰柑 ponkan	ingredient	44	0.6	0.2	10.3	0.6	1.0	1个:120
+橘（蜜橘）	蜜橘 南丰蜜橘 黄岩蜜橘	ingredient	45	0.8	0.4	10.3	1.4	1.3	1个:60
+橘（温州蜜柑）	温州蜜柑 宫川 satsuma mandarin	ingredient	44	0.6	0.2	10.4	1.0	1.0	1个:100
+橘（贡柑）	贡柑 皇帝柑 年桔 emperor mandarin	ingredient	51	0.7	0.2	12.0	0.9	1.0	1个:100
+橘（茂谷柑）	茂谷柑 默科特 murcott	ingredient	54	0.8	0.2	12.8	1.2	1.0	1个:130
+橘（果冻橙）	果冻橙 爱媛 爱媛38号	ingredient	49	0.7	0.2	11.5	0.9	1.0	1个:200
+橘（红美人）	红美人 爱媛28号	ingredient	51	0.7	0.2	12.0	0.9	1.0	1个:200
+橘（小柑橘）	克莱门氏小柑橘 小柑橘 clementine	ingredient	50	0.9	0.2	12.0	1.7	1.0	1个:75
+橘（福橘）	福橘 红橘 大红袍	ingredient	49	0.8	0.1	11.5	0.4	1.0	1个:80
+橘（四会贡柑）	四会柑 马水橘	ingredient	50	0.7	0.2	11.8	0.8	1.0	1个:50
+金橘	金桔 金柑 kumquat	ingredient	58	1.0	0.2	13.7	1.4	3.0	1颗:12
+柚子（代表值）	柚子 柚 文旦 pomelo	ingredient	42	0.8	0.2	9.5	0.4	3.0	1瓣:30
+柚子（沙田柚）	沙田柚	ingredient	46	0.6	0.2	10.8	0.6	1.0	1瓣:30
+柚子（红心柚）	红心柚 红肉蜜柚 红柚	ingredient	41	0.7	0.2	9.6	0.8	1.0	1瓣:30
+柚子（蜜柚）	蜜柚 琯溪蜜柚 白柚	ingredient	42	0.6	0.2	9.8	0.8	1.0	1瓣:30
+葡萄柚	西柚 grapefruit	ingredient	35	0.6	0.1	8.5	1.4	1.0	1个:250,半个:125
+柠檬	黄柠檬 lemon	ingredient	37	1.1	1.2	6.2	1.3	1.1	1个:80,1片:5
+柠檬（香水柠檬）	香水柠檬 青柠檬	ingredient	36	0.8	0.5	8.0	1.8	1.0	1个:120
+青柠	青柠檬 酸柑 lime limau	ingredient	41	0.7	0.2	10.5	2.8	2.0	1个:45
+青柠（小青柠）	小青柠 酸桔 calamansi limau kasturi	ingredient	36	0.4	0.3	9.0	2.0	3.0	1个:12
+香蕉（小米蕉）	小米蕉 米蕉 小香蕉 lady finger banana	ingredient	100	1.2	0.3	24.0	1.6	1.0	1根:40
+香蕉（皇帝蕉）	皇帝蕉 贡蕉 帝王蕉 pisang mas	ingredient	112	1.3	0.3	27.0	1.8	1.0	1根:40
+香蕉（粉蕉）	粉蕉 糯米蕉 西贡蕉 pisang rastali	ingredient	117	1.3	0.2	28.5	1.8	1.0	1根:80
+香蕉（芭蕉）	芭蕉 大蕉 煮食蕉 plantain pisang raja	ingredient	115	1.2	0.1	28.9	3.1	1.0	1根:120
+香蕉（红香蕉）	红香蕉 红皮蕉 red banana	ingredient	95	1.3	0.3	23.0	2.6	1.0	1根:100
+香蕉（进口）	进口香蕉 菲律宾香蕉 cavendish banana	ingredient	93	1.1	0.3	22.8	2.6	1.0	1根:120
+芒果（代表值）	芒果 杧果 抹猛果 mango	ingredient	35	0.6	0.2	8.3	1.3	2.8	1个:200,半个:100
+芒果（台农）	台农芒 小台芒 台农一号	ingredient	54	0.6	0.2	13.0	1.2	2.0	1个:120
+芒果（凯特）	凯特芒 keitt mango	ingredient	49	0.6	0.2	12.0	1.4	2.0	1个:450
+芒果（金煌）	金煌芒 大芒果	ingredient	52	0.6	0.2	12.5	1.3	2.0	1个:500
+芒果（澳芒）	澳芒 澳洲芒果 kensington pride mango	ingredient	62	0.8	0.4	14.5	1.6	2.0	1个:350
+芒果（贵妃）	贵妃芒 红金龙 红贵妃	ingredient	56	0.6	0.2	13.5	1.3	2.0	1个:250
+芒果（象牙）	象牙芒 象牙芒果	ingredient	53	0.6	0.2	13.0	1.4	2.0	1个:300
+芒果（泰国）	泰国芒 南多美 nam dok mai mango	ingredient	63	0.7	0.3	15.0	1.5	2.0	1个:250
+芒果（青芒）	青皮芒 青芒 green mango	ingredient	51	0.6	0.2	12.5	1.6	2.0	1个:350
+芒果（鸡蛋芒）	鸡蛋芒 小鸡蛋芒	ingredient	56	0.6	0.2	13.5	1.3	2.0	1个:100
+芒果（吕宋）	吕宋芒 菲律宾芒 carabao mango	ingredient	62	0.5	0.3	15.0	1.6	2.0	1个:250
+菠萝	凤梨 黄梨 菠萝 pineapple nanas	ingredient	44	0.5	0.1	10.8	1.3	0.8	1块:100,1个:800
+凤梨（金钻）	金钻凤梨 台湾凤梨 无眼凤梨	ingredient	51	0.5	0.1	12.5	1.2	1.0	1块:100
+木瓜	番木瓜 万寿果 papaya	ingredient	29	0.4	0.1	7.0	0.8	28.0	1块:150,1个:500
+木瓜（红肉）	红肉木瓜 夏威夷木瓜 冰糖木瓜	ingredient	41	0.5	0.3	10.0	1.7	8.0	1个:400
+荔枝	丹荔 离枝 lychee litchi	ingredient	71	0.9	0.2	16.6	0.5	1.7	1颗:20
+荔枝（妃子笑）	妃子笑	ingredient	68	0.8	0.2	16.0	0.5	1.0	1颗:22
+荔枝（桂味）	桂味 桂味荔枝	ingredient	74	0.9	0.2	17.5	0.5	1.0	1颗:18
+荔枝（糯米糍）	糯米糍 糯米糍荔枝	ingredient	78	0.9	0.2	18.5	0.5	1.0	1颗:22
+龙眼	桂圆 鲜桂圆 longan	ingredient	71	1.2	0.1	16.6	0.4	3.9	1颗:8
+榴莲	榴梿 durian	ingredient	150	2.6	3.3	28.3	1.7	2.9	1块:60,1房:150
+榴莲（猫山王）	猫山王 musang king 马来西亚榴莲	ingredient	162	2.7	5.5	27.0	3.0	1.0	1块:40,1盒:400
+榴莲（金枕）	金枕头 泰国榴莲 monthong durian	ingredient	149	2.4	3.0	29.0	2.0	1.0	1块:60
+榴莲（D24）	D24 苏丹王 sultan durian	ingredient	156	2.6	4.8	27.0	3.0	1.0	1块:40
+榴莲（黑刺）	黑刺 black thorn durian	ingredient	163	2.8	5.8	26.5	3.0	1.0	1块:40
+榴莲（红虾）	红虾 red prawn durian	ingredient	153	2.6	4.5	27.0	3.0	1.0	1块:40
+山竹	莽吉柿 mangosteen manggis	ingredient	72	0.4	0.2	18.0	1.5	3.8	1个:25
+红毛丹	毛荔枝 韶子 rambutan	ingredient	82	1.0	0.2	19.5	0.9	11.0	1颗:20
+火龙果（白心）	火龙果 白肉火龙果 红龙果 dragon fruit pitaya	ingredient	55	1.1	0.2	13.3	2.0	2.7	1个:350,半个:175
+火龙果（红心）	红心火龙果 红肉火龙果 red dragon fruit	ingredient	62	1.2	0.3	14.5	1.8	2.0	1个:350,半个:175
+火龙果（燕窝果）	燕窝果 麒麟果 黄皮火龙果 yellow dragon fruit	ingredient	72	1.0	0.4	17.0	2.0	2.0	1个:250
+百香果	西番莲 鸡蛋果 passion fruit	ingredient	88	2.2	0.7	23.4	10.4	28.0	1个:40
+番荔枝	释迦 佛头果 sugar apple custard apple	ingredient	98	1.3	0.3	24.0	3.0	3.0	1个:120
+番荔枝（凤梨释迦）	凤梨释迦 atemoya	ingredient	92	1.4	0.4	22.0	2.5	3.0	1个:250
+刺果番荔枝	红毛榴莲 酸刺果 soursop durian belanda	ingredient	67	1.0	0.3	16.8	3.3	14.0	1块:100
+菠萝蜜	木菠萝 树菠萝 大树菠萝 jackfruit nangka	ingredient	106	1.7	0.6	24.2	1.6	2.0	1瓣:25
+尖必达	小菠萝蜜 榴莲蜜 cempedak	ingredient	118	1.5	0.4	28.0	2.0	2.0	1瓣:20
+杨桃	阳桃 五敛子 star fruit carambola	ingredient	31	0.6	0.2	7.4	1.2	1.4	1个:150
+莲雾	洋蒲桃 天桃 水蓊 wax apple jambu air	ingredient	32	0.5	0.2	7.6	1.0	12.0	1个:80
+蒲桃	水蒲桃 香果 rose apple	ingredient	30	0.6	0.3	7.0	1.8	1.0	1个:30
+人参果	香瓜茄 pepino melon	ingredient	27	0.6	0.7	6.2	3.5	7.1	1个:150
+椰子肉	椰肉 老椰肉 coconut meat	ingredient	241	4.0	12.1	31.3	4.7	55.6	1块:50
+椰子肉（嫩）	嫩椰肉 椰青肉 young coconut meat	ingredient	62	1.0	3.5	7.0	1.0	10.0
+椰子水	椰青水 椰汁 椰青 coconut water air kelapa	ingredient	17	0.7	0.2	3.7	1.1	105.0	1个椰青:300
+牛油果	鳄梨 油梨 avocado	ingredient	165	2.0	15.3	7.4	5.3	10.0	1个:150,半个:75
+蛇皮果	沙拉克 salak snake fruit	ingredient	83	0.8	0.4	20.0	2.0	1.0	1个:40
+黄皮	黄皮果 黄弹子 wampee	ingredient	59	1.6	0.2	14.8	4.3	5.0	1颗:6
+龙宫果	榔色果 冷饭果 langsat duku	ingredient	62	0.9	0.2	14.6	1.0	1.0	1颗:15
+人心果	吃库 赤铁果 sapodilla ciku	ingredient	81	0.4	1.1	20.0	5.3	12.0	1个:80
+蛋黄果	狮头果 仙桃 canistel egg fruit	ingredient	121	1.7	0.1	30.0	3.5	10.0	1个:100
+嘉宝果	树葡萄 jabuticaba	ingredient	53	0.6	0.2	13.0	1.5	2.0	1颗:6
+酸角	罗望子 酸豆 tamarind	ingredient	256	2.8	0.6	62.5	5.1	28.0
+甜角	甜罗望子 sweet tamarind	ingredient	262	2.8	0.6	64.0	5.1	20.0	1个:15
+甘蔗	糖蔗 竹蔗 sugarcane tebu	ingredient	65	0.4	0.1	16.0	0.6	3.0	1节:100
+海南蒲桃	乌墨 堇宝莲 jambolan java plum	ingredient	66	0.7	0.2	15.6	0.6	14.0
+西瓜（京欣）	京欣 京欣西瓜	ingredient	34	0.5	0.1	7.9	0.3	4.2	1块:200
+西瓜（麒麟瓜）	麒麟瓜 麒麟西瓜	ingredient	35	0.6	0.1	8.1	0.3	2.0	1块:200
+西瓜（黑美人）	黑美人 黑美人西瓜	ingredient	36	0.5	0.1	8.5	0.4	2.0	1块:200
+西瓜（无籽）	无籽西瓜 无子西瓜 seedless watermelon	ingredient	34	0.6	0.2	7.6	0.4	2.0	1块:200
+西瓜（小兰）	小兰 小西瓜 黄肉小西瓜	ingredient	38	0.6	0.1	8.8	0.3	2.0	1块:150
+西瓜（8424）	8424 8424西瓜	ingredient	36	0.6	0.1	8.4	0.3	2.0	1块:200
+西瓜（黄瓤）	黄瓤西瓜 黄肉西瓜 黄心西瓜 yellow watermelon	ingredient	34	0.5	0.1	8.0	0.3	2.0	1块:200
+哈密瓜	新疆甜瓜 hami melon	ingredient	34	0.5	0.1	7.9	0.2	26.7	1块:150
+甜瓜（代表值）	甜瓜 香瓜 melon	ingredient	27	0.4	0.1	6.2	0.4	8.8	1个:300
+香瓜（薄皮）	香瓜 薄皮甜瓜 白香瓜	ingredient	29	0.6	0.1	6.5	0.4	2.0	1个:250
+白兰瓜	兰州白兰瓜 白兰	ingredient	25	0.6	0.1	5.7	0.8	8.8	1块:150
+伊丽莎白瓜	伊丽莎白 黄金瓜 小黄瓜甜瓜	ingredient	31	0.5	0.1	7.2	0.4	8.0	1个:400
+网纹瓜	网纹甜瓜 网纹蜜瓜 罗马甜瓜 cantaloupe rock melon	ingredient	36	0.8	0.2	8.2	0.9	16.0	1块:150
+蜜瓜	白蜜瓜 蜜露瓜 honeydew melon	ingredient	38	0.5	0.1	9.1	0.8	18.0	1块:150
+羊角蜜	羊角蜜瓜 羊角脆	ingredient	32	0.6	0.1	7.5	0.5	5.0	1个:300
+玉菇甜瓜	玉菇	ingredient	34	0.5	0.1	8.0	0.4	5.0	1块:150
+黄河蜜瓜	黄河蜜 瓜州蜜瓜	ingredient	36	0.5	0.1	8.5	0.4	10.0	1块:150
+华莱士瓜	华莱士 绿肉华莱士	ingredient	35	0.5	0.1	8.2	0.5	10.0	1块:150
+绿宝甜瓜	绿宝 绿宝石甜瓜	ingredient	31	0.6	0.1	7.0	0.4	5.0	1个:400
+葡萄干	提子干 raisin	packaged	344	2.5	0.4	83.4	1.6	19.1	1小把:20,1勺:10
+葡萄干（绿）	绿葡萄干 无核白葡萄干 吐鲁番葡萄干 green raisin	packaged	333	2.6	0.4	81.0	2.5	15.0	1小把:20
+葡萄干（黑加仑）	黑加仑葡萄干 黑提子干 黑葡萄干	packaged	327	2.7	0.4	80.0	3.5	15.0	1小把:20
+枣（干）	干枣 红枣 干红枣 大枣 dried jujube red date	packaged	276	3.2	0.5	67.8	6.2	6.2	1颗:5
+枣（金丝小枣，干）	金丝小枣干 干小枣	packaged	323	1.2	1.1	80.6	7.0	7.4	1颗:3
+枣（和田大枣）	和田枣 骏枣 和田玉枣	packaged	286	2.6	0.4	71.0	6.0	6.0	1颗:12
+枣（灰枣）	灰枣 若羌灰枣 新疆灰枣	packaged	285	3.0	0.5	70.0	6.0	6.0	1颗:5
+枣（黑枣）	黑枣 乌枣	packaged	275	3.7	0.5	68.6	9.2	1.2	1颗:5
+椰枣	伊拉克蜜枣 海枣 波斯枣 dates kurma medjool	packaged	298	2.5	0.4	75.0	8.0	2.0	1颗:20
+杏干	杏脯干 apricot dried	packaged	297	2.6	0.4	73.0	4.4	40.4	1个:6
+芒果干	芒果片 dried mango	packaged	333	1.2	0.6	82.0	2.4	60.0	1片:10
+柿饼	柿干 dried persimmon	packaged	255	1.8	0.2	62.8	2.6	6.4	1个:50
+无花果干	干无花果 dried fig	packaged	257	3.3	0.9	63.9	9.8	10.0	1个:20
+蔓越莓干	小红莓干 dried cranberry craisins	packaged	332	0.1	1.4	82.4	5.3	3.0	1小把:20
+桂圆干	干桂圆 龙眼干 带壳桂圆干	packaged	277	5.0	0.2	64.8	2.0	3.9	1颗:4
+桂圆肉	龙眼肉 元肉 dried longan	packaged	317	4.6	1.0	73.5	2.0	7.3	1小把:15
+荔枝干	干荔枝 dried lychee	packaged	324	3.2	0.3	77.4	0.7	3.0	1颗:8
+西梅（干）	西梅干 加州西梅 prune dried plum	packaged	254	2.2	0.4	63.9	7.1	2.0	1颗:9
+苹果干	苹果片 苹果脆 dried apple	packaged	253	0.9	0.3	65.9	8.7	87.0	1小把:20
+香蕉干	香蕉片 芭蕉干 dried banana	packaged	365	3.9	1.8	88.3	9.9	3.0	1小把:20
+菠萝干	凤梨干 dried pineapple	packaged	329	0.8	0.2	82.0	2.0	20.0	1片:8
+蓝莓干	dried blueberry	packaged	338	2.5	2.5	80.0	7.5	3.0	1小把:20
+草莓干	dried strawberry	packaged	323	2.0	0.5	80.0	5.0	10.0	1小把:20
+猕猴桃干	奇异果干 dried kiwi	packaged	335	1.0	1.0	82.0	3.0	20.0	1片:8
+黄桃干	桃干 dried peach	packaged	250	3.6	0.8	61.3	8.2	7.0	1片:10
+梨干	干梨片 dried pear	packaged	277	1.9	0.6	69.7	7.5	6.0	1片:10
+桑葚干	干桑葚 dried mulberry	packaged	302	9.0	2.0	68.0	12.0	20.0	1小把:15
+山楂（干）	干山楂 山楂干 dried hawthorn	packaged	251	4.3	2.2	78.4	49.7	6.0	1片:2
+罗汉果	罗汉果干 monk fruit luo han guo	packaged	280	13.4	0.8	74.0	38.6	4.0	1个:20
+枸杞子	枸杞 干枸杞 goji wolfberry	packaged	292	13.9	1.5	64.1	16.9	252.1	1小把:10,1勺:5
+沙棘（干）	沙棘干	packaged	298	4.0	8.0	60.0	15.0	30.0
+黄桃罐头	糖水黄桃 canned yellow peach	packaged	60	0.5	0.1	14.6	0.6	5.0	1罐:425,1块:40
+菠萝罐头	糖水菠萝 canned pineapple	packaged	63	0.4	0.1	15.6	0.8	2.0	1罐:565
+橘子罐头	糖水橘子 糖水桔子 canned mandarin	packaged	60	0.4	0.1	14.5	0.4	4.0	1罐:425
+荔枝罐头	糖水荔枝 canned lychee	packaged	79	0.4	0.2	19.0	0.4	3.0	1罐:565
+龙眼罐头	糖水龙眼 canned longan	packaged	78	0.4	0.1	19.0	0.4	5.0	1罐:565
+梨罐头	糖水梨 canned pear	packaged	59	0.2	0.1	15.0	1.5	5.0	1罐:425
+山楂罐头	糖水山楂	packaged	109	0.3	0.3	27.0	1.5	6.0
+什锦水果罐头	水果杂锦 fruit cocktail canned	packaged	57	0.4	0.1	14.0	1.0	5.0	1罐:425
+樱桃罐头	糖水樱桃 canned cherry	packaged	81	0.6	0.1	20.0	1.1	3.0
+芒果罐头	糖水芒果 canned mango	packaged	69	0.5	0.2	17.0	1.2	5.0
+红毛丹罐头	糖水红毛丹 canned rambutan	packaged	86	0.6	0.2	21.0	0.9	10.0
+桃（油蟠桃）	油蟠桃 flat nectarine	ingredient	58	0.6	0.2	14.0	1.3	0.5	1个:100
+杨梅（东魁）	东魁杨梅 东魁	ingredient	33	0.8	0.2	7.5	1.0	0.7	1颗:20
+葡萄（巨玫瑰）	巨玫瑰	ingredient	59	0.5	0.2	14.0	0.6	1.0	1颗:10
+百香果（黄金）	黄金百香果 黄皮百香果 yellow passion fruit	ingredient	82	2.0	0.5	22.0	9.5	20.0	1个:50
+草莓（章姬）	章姬 章姬草莓	ingredient	35	0.9	0.2	8.0	1.1	2.0	1颗:20
+李子（青柰）	青柰 青奈 奈李	ingredient	40	0.6	0.2	9.5	1.0	1.0	1个:50
+樱桃干	车厘子干 dried cherry	packaged	330	2.5	0.7	80.0	3.0	5.0	1小把:20
+椰子干	椰肉干 椰片 dried coconut chips	packaged	676	6.9	65.0	24.0	16.3	20.0	1小把:15

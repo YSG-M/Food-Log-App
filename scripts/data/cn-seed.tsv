@@ -1,0 +1,64 @@
+# Starter seed (batch 1). Values per 100 g edible part, approximate, typed from common China Food Composition
+# Table (6th ed.) figures; NOT yet checked against the book -> imported with verified = 0 (batch 4 checks).
+# name	aliases	kind	kcal	protein_g	fat_g	carbs_g	fibre_g	sodium_mg	portions (label:grams, comma separated)
+米饭	白米饭 大米饭 饭	dish	116	2.6	0.3	25.9	0.3	2.5	1碗:150,半碗:75
+糙米饭	糙米	dish	111	2.6	0.9	23.0	1.8	5	1碗:150
+白粥	稀饭 大米粥 粥	dish	46	1.1	0.3	9.9	0.1	2.8	1碗:250
+小米粥		dish	46	1.4	0.7	8.4	-	4.1	1碗:250
+馒头	白馒头	dish	223	7.0	1.1	47.0	1.3	165	1个:100
+花卷		dish	214	6.4	1.0	45.6	1.5	95	1个:80
+面条（煮）	面条 汤面 面	dish	110	3.9	0.4	24.2	0.2	15	1碗:200
+油条		dish	388	6.9	17.6	51.0	0.9	585	1根:60
+包子（猪肉）	肉包 包子	dish	227	8.8	9.0	28.0	1.0	-	1个:80
+饺子（猪肉白菜）	水饺 饺子	dish	240	9.0	10.0	28.0	1.0	-	10个:250
+面包	白面包 吐司	packaged	313	8.3	5.1	58.6	0.5	230	1片:35
+燕麦片	燕麦	ingredient	367	15.0	6.7	61.6	5.3	3.7	1份:40
+红薯	地瓜 番薯	ingredient	99	1.1	0.2	24.7	1.6	28.5	1个:200
+玉米（鲜）	玉米 玉米棒	ingredient	112	4.0	1.2	22.8	2.9	1.1	1根:200
+土豆	马铃薯	ingredient	81	2.6	0.2	17.8	1.1	5.9	1个:150
+鸡蛋	蛋 鸡蛋（煮）	ingredient	144	13.3	8.8	2.8	0	131.5	1个:50
+猪肉（瘦）	瘦肉 里脊	ingredient	143	20.3	6.2	1.5	0	57.5	
+猪肉（肥瘦）	五花肉 猪肉	ingredient	395	13.2	37.0	2.4	0	59.4	
+排骨	猪小排 猪排骨	ingredient	278	16.7	23.1	0.7	0	62.6	
+牛肉（瘦）	牛肉	ingredient	106	20.2	2.3	1.2	0	53.6	
+鸡胸肉	鸡胸	ingredient	133	19.4	5.0	2.5	0	34.4	
+鸡腿	鸡腿肉	ingredient	181	16.0	13.0	0	0	64.4	1只:150
+鸡翅		ingredient	194	17.4	11.8	4.6	0	50.8	1只:50
+鸭肉		ingredient	240	15.5	19.7	0.2	0	69	
+草鱼	鱼	ingredient	113	16.6	5.2	0	0	46	
+鲈鱼		ingredient	105	18.6	3.4	0	0	144	
+虾（基围虾）	虾 虾仁	ingredient	101	18.2	1.4	3.9	0	172	
+三文鱼		ingredient	139	17.2	7.8	0	0	63.3	
+豆腐（北）	老豆腐 豆腐	ingredient	98	12.2	4.8	2.0	0.5	7.3	1块:100
+豆腐（南）	嫩豆腐	ingredient	57	6.2	2.5	2.6	0.2	3.1	1块:100
+豆浆		dish	31	3.0	1.6	1.2	-	3.7	1杯:250
+牛奶	纯牛奶	packaged	65	3.3	3.6	4.9	0	63.7	1盒:250
+酸奶		packaged	72	2.5	2.7	9.3	0	39.8	1杯:150
+大白菜	白菜	ingredient	18	1.5	0.1	3.2	0.8	57.5	
+小白菜	青菜	ingredient	15	1.5	0.3	2.7	1.1	73.5	
+菜心		ingredient	25	2.8	0.5	4.0	1.7	26	
+菠菜		ingredient	28	2.6	0.3	4.5	1.7	85.2	
+西兰花	西蓝花 绿花菜	ingredient	36	4.1	0.6	4.3	1.6	18.8	
+番茄	西红柿	ingredient	20	0.9	0.2	4.0	0.5	5	1个:150
+黄瓜		ingredient	16	0.8	0.2	2.9	0.5	4.9	1根:200
+胡萝卜		ingredient	32	1.0	0.2	8.1	1.1	71.4	1根:120
+青椒	甜椒 柿子椒	ingredient	22	1.0	0.2	5.4	1.4	3.3	1个:100
+茄子		ingredient	23	1.1	0.2	4.9	1.3	5.4	1根:250
+洋葱		ingredient	40	1.1	0.2	9.0	0.9	4.4	1个:200
+蒜	大蒜 蒜头	ingredient	128	4.5	0.2	27.6	1.1	19.6	1瓣:5
+生菜		ingredient	13	1.3	0.3	2.0	0.7	32.8	
+绿豆芽	豆芽	ingredient	18	1.7	0.1	2.6	0.8	4.4	
+香菇（鲜）	蘑菇 香菇	ingredient	26	2.2	0.3	5.2	3.3	1.4	
+苹果		ingredient	53	0.4	0.2	13.7	1.7	1.3	1个:200
+香蕉		ingredient	93	1.4	0.2	22.0	1.2	0.8	1根:120
+橙子	橙	ingredient	48	0.8	0.2	11.1	0.6	1.2	1个:200
+西瓜		ingredient	31	0.5	0.3	6.8	0.2	3.3	1块:250
+葡萄		ingredient	45	0.4	0.3	10.3	1.0	1	
+花生油	油 食用油 植物油	ingredient	899	0	99.9	0	0	3.5	1勺:10
+白砂糖	糖 砂糖	ingredient	400	0	0	99.9	0	0.4	1勺:10
+酱油	生抽 老抽	ingredient	63	5.6	0.1	10.1	0.2	5757	1勺:10
+食盐	盐	ingredient	0	0	0	0	0	39311	1勺:6
+花生（生）	花生 花生米	ingredient	574	24.8	44.3	21.7	5.5	3.6	1把:30
+话梅	梅子	packaged	202	1.0	0.4	51.9	2.0	-	1颗:5
+可乐		packaged	43	0	0	10.8	0	4	1罐:330
+啤酒		packaged	32	0.4	0	-	0	11.4	1罐:330

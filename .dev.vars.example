@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+APP_ENV=development
+APP_PASSWORD=
+SESSION_SECRET=
+USDA_API_KEY=

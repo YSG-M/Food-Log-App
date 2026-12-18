@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-Hans" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日食记</title>
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="css/shared.css">
+<link rel="stylesheet" href="css/today.css">
+<link rel="stylesheet" href="css/calendar.css">
+<link rel="stylesheet" href="css/add.css">
+<link rel="stylesheet" href="css/recipe.css">
+<link rel="stylesheet" href="css/trends.css">
+<link rel="stylesheet" href="css/me.css">
+</head>
+<body class="ui-page">
+<div class="app">
+  <header class="brand">
+    <div class="wordmark"><span class="mark" aria-hidden="true"></span>每日食记</div>
+    <span class="demo">示例数据</span>
+  </header>
+  <main>
+    <section data-screen="today" aria-labelledby="today-title">
+      <div class="heading">
+        <h1 id="today-title" tabindex="-1">今天</h1>
+        <div class="date-control">
+          <button type="button" id="previous" aria-label="前一天">‹</button><time id="date"></time>
+          <button type="button" id="next" aria-label="后一天">›</button>
+        </div>
+      </div>
+      <div id="history-actions" hidden><button type="button" class="primary" data-action="copy-day">复制这天到今天</button></div>
+      <div class="hero">
+        <div class="energy">
+          <div>
+            <p class="hero-label" id="energy-label">剩余热量</p>
+            <div class="energy-number"><strong data-testid="kcal-remaining">—</strong><span>千卡</span></div>
+            <p class="energy-meta"><span>已吃 <b data-testid="kcal-eaten">—</b></span><span>目标 <b data-testid="kcal-target">—</b></span></p>
+          </div>
+          <div class="ring" id="ring"><span id="percent"></span></div>
+        </div>
+        <div class="macros">
+          <div class="macro">蛋白质<b id="protein"></b><progress data-macro="protein" aria-label="蛋白质进度"></progress></div>
+          <div class="macro">碳水<b id="carbs"></b><progress data-macro="carbs" aria-label="碳水进度"></progress></div>
+          <div class="macro">脂肪<b id="fat"></b><progress data-macro="fat" aria-label="脂肪进度"></progress></div>
+        </div>
+      </div>
+      <div class="panel weight-entry">
+        <div><b>体重</b><p class="fine" data-testid="weight-today"></p></div>
+        <button class="chip" type="button" data-action="log-weight">记录体重</button>
+      </div>
+      <div class="panel weight-entry">
+        <div><b>标签与备注</b><p class="fine day-context" id="day-context"></p></div>
+        <button class="chip" type="button" data-action="edit-day-tags">编辑</button>
+      </div>
+      <div class="section-heading"><h2>餐食记录</h2><span class="fine" id="entry-count"></span></div>
+      <div id="meals"></div>
+    </section>
+    <section data-screen="calendar" aria-labelledby="calendar-title" hidden>
+      <div class="heading"><h1 id="calendar-title" tabindex="-1">日历</h1><span class="fine">每日目标 <b id="calendar-target"></b> 千卡</span></div>
+      <div class="panel calendar-panel">
+        <div class="month-control date-control">
+          <button type="button" id="previous-month" aria-label="上个月">‹</button>
+          <h2 id="calendar-month" aria-live="polite"></h2>
+          <button type="button" id="next-month" aria-label="下个月">›</button>
+        </div>
+        <dl class="month-summary" data-testid="month-summary"></dl>
+        <svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <symbol id="calendar-weight" viewBox="0 0 16 16">
+            <rect x="1.75" y="2.25" width="12.5" height="11.5" rx="2.5"/>
+            <path d="M4 7a4 4 0 0 1 8 0M8 7l1.5-2"/>
+          </symbol>
+          <symbol id="calendar-tag" viewBox="0 0 16 16">
+            <path d="M2 2h5.5l6.75 6.75-5.5 5.5L2 7.5z"/>
+            <circle cx="5.25" cy="5.25" r=".85" fill="currentColor" stroke="none"/>
+          </symbol>
+        </svg>
+        <div class="calendar-legend fine" role="group" aria-label="日历图例">
+          <ul aria-label="记录标记">
+            <li><svg class="calendar-icon" aria-hidden="true"><use href="#calendar-weight"/></svg>体重记录</li>
+            <li><svg class="calendar-icon" aria-hidden="true"><use href="#calendar-tag"/></svg>日期标签</li>
+            <li>热量（千卡）</li>
+          </ul>
+          <ul aria-label="热量状态占每日目标的比例">
+            <li>未记录</li>
+            <li class="calendar-key-under">未达标 &lt;90%</li>
+            <li class="calendar-key-on">达标 90–110%</li>
+            <li class="calendar-key-over">超标 &gt;110%</li>
+          </ul>
+        </div>
+        <div class="calendar-grid" id="calendar-grid"></div>
+      </div>
+    </section>
+    <section data-screen="add" aria-labelledby="add-title" hidden>
+      <div class="heading"><h1 id="add-title" tabindex="-1">添加食物</h1>
+        <span id="meal-context" class="fine"></span>
+      </div>
+      <input class="search" type="search" data-testid="food-search" aria-label="搜索食物" placeholder="搜索食物，如「话梅30克」" autocomplete="off">
+      <div id="filters" class="chips" aria-label="筛选食物">
+        <button type="button" class="chip" data-filter="recent">最近</button>
+        <button type="button" class="chip" data-filter="favorite">收藏</button>
+        <button type="button" class="chip" data-filter="recipes">我的菜谱</button>
+        <button type="button" class="chip" data-filter="all">全部</button>
+      </div>
+      <div class="panel" id="results" data-search-state="local">
+        <div id="search-status" role="status"></div>
+        <div id="result-items" class="rows"></div>
+      </div>
+      <form class="panel" id="manual-form" hidden>
+        <h2>手动输入</h2>
+        <p class="fine manual-reason">所有资料库都没找到，请照包装营养标签填写</p>
+        <div class="chips" role="group" aria-label="热量输入方式">
+          <button class="chip" type="button" data-manual-mode="label">按营养标签</button>
+          <button class="chip" type="button" data-manual-mode="estimate">直接估总热量</button>
+        </div>
+        <label class="field">食物名称<input name="foodName" type="text" required maxlength="40"></label>
+        <label class="field">吃了多少（克）<input name="weight" type="number" required min="1" max="3000" step="any" inputmode="decimal"></label>
+        <fieldset id="label-fields">
+          <legend>每 100 克的营养值</legend>
+          <p class="fine">热量必填，其余按标签选填。</p>
+          <div class="manual-fields">
+            <label class="field">热量（千卡）<input name="per100" data-testid="manual-per100-kcal" type="number" required min="0" max="1000" step="any"></label>
+            <label class="field">蛋白质（克）<input name="protein" type="number" min="0" max="100" step="any"></label>
+            <label class="field">脂肪（克）<input name="fat" type="number" min="0" max="100" step="any"></label>
+            <label class="field">碳水（克）<input name="carbs" type="number" min="0" max="100" step="any"></label>
+            <label class="field">钠（毫克）<input name="sodium" type="number" min="0" max="100000" step="any"></label>
+          </div>
+        </fieldset>
+        <fieldset id="estimate-fields" hidden disabled>
+          <legend>估算</legend>
+          <label class="field">这次吃的总热量（千卡）<input name="energy" type="number" required min="0" max="10000" step="any"></label>
+        </fieldset>
+        <dl class="nutrition" id="manual-preview" aria-live="polite"></dl>
+        <button class="primary" type="submit">预览添加</button>
+        <button type="button" class="chip compact" id="cancel-manual">取消</button>
+      </form>
+    </section>
+    <section data-screen="me" aria-labelledby="me-heading" hidden>
+      <div class="heading"><h1 id="me-heading" tabindex="-1">我的</h1></div>
+      <div class="panel rows" id="me-menu">
+        <button class="result me-link" type="button" data-me-panel="recipes"><span><b>我的菜谱</b><small>新建或编辑家常菜</small></span><span aria-hidden="true">›</span></button>
+        <button class="result me-link" type="button" data-me-panel="foods"><span><b>我的食物</b><small>查看个人食物条目</small></span><span aria-hidden="true">›</span></button>
+        <button class="result me-link" type="button" data-me-panel="goals"><span><b>目标设置</b><small>选择每日热量目标</small></span><span aria-hidden="true">›</span></button>
+        <button class="result me-link" type="button" data-me-panel="profile"><span><b>身体资料</b><small>身高、年龄与活动量</small></span><span aria-hidden="true">›</span></button>
+      </div>
+      <div class="panel" id="me-detail" hidden></div>
+      <form class="panel" id="profile" aria-labelledby="profile-title" hidden>
+        <h2 id="profile-title" tabindex="-1">身体资料</h2>
+        <div class="profile-grid">
+          <label class="field">身高（厘米）<input type="number" name="height" data-testid="profile-height" min="50" max="300" step="0.1" required></label>
+          <label class="field">生理性别<select name="sex" data-testid="profile-sex"><option value="male">男</option><option value="female">女</option></select></label>
+          <label class="field">出生年份<input type="number" name="birthYear" data-testid="profile-birth-year" min="1906" max="2026" required></label>
+          <label class="field">今日体重（公斤）<input type="number" name="weight" data-testid="profile-weight" min="1" max="700" step="0.1" required></label>
+          <label class="field profile-wide">活动水平<select name="activity" data-testid="profile-activity">
+            <option value="1.2">久坐 · 很少运动</option>
+            <option value="1.375">轻度活动 · 偶尔运动</option>
+            <option value="1.55">中度活动 · 经常运动</option>
+            <option value="1.725">高度活动 · 多数日子运动</option>
+          </select></label>
+        </div>
+        <p class="fine" id="profile-feedback" role="status">有效的修改会立即更新指标和目标。</p>
+      </form>
+      <section class="panel" id="my-metrics" aria-label="身体指标"></section>
+      <section class="panel" id="goals" aria-labelledby="goals-title" hidden>
+        <h2 id="goals-title" tabindex="-1">每日热量目标</h2>
+        <div class="tier-list" id="tiers" role="group" aria-label="选择热量目标"></div>
+        <p class="fine" id="target-updated"></p>
+        <p class="fine" id="target-change" aria-live="polite"></p>
+        <button class="chip compact" type="button" data-action="recalc-targets">现在重新计算</button>
+        <p class="fine" id="recalc-status" role="status"></p>
+      </section>
+    </section>
+    <section data-screen="recipe" aria-labelledby="recipe-heading" hidden>
+      <div class="heading"><h1 id="recipe-heading" tabindex="-1">我的菜谱</h1><button class="chip" type="button" id="recipe-back">返回</button></div>
+      <div id="recipe-library">
+        <div class="panel rows" id="recipe-list"></div>
+        <button class="primary" type="button" data-action="new-recipe">新建菜谱</button>
+      </div>
+      <form data-testid="recipe-builder" hidden>
+        <div class="panel recipe-title"><label for="recipe-name">菜谱名称</label>
+          <input id="recipe-name" type="text" maxlength="40" required>
+          <p class="ui-notice serving-info" data-testid="serving-info" id="recipe-serving-info"></p>
+        </div>
+        <div class="panel">
+          <h2>整盘食材</h2>
+          <div class="rows" id="ingredients"></div>
+          <button type="button" class="chip compact" data-action="add-ingredient">＋ 添加食材</button>
+          <div class="rows">
+            <div class="ingredient"><label for="servings">一盘约几人份</label><input id="servings" data-testid="recipe-servings" type="number" min="1" max="60" required><span>份</span></div>
+            <div class="ingredient"><label for="cooked-weight">熟重 <small class="fine">选填</small></label><input id="cooked-weight" data-testid="recipe-cooked-weight" type="number" min="1" max="10000" step="any"><span>克</span></div>
+          </div>
+        </div>
+        <div class="panel"><h2>营养合计</h2><dl class="nutrition" id="recipe-nutrients" aria-live="polite"></dl></div>
+        <button class="primary" type="submit" data-action="save-recipe">保存菜谱</button>
+      </form>
+    </section>
+    <section data-screen="trends" aria-labelledby="trends-title" hidden>
+      <div class="heading"><h1 id="trends-title" tabindex="-1">趋势</h1><span class="fine">最近 7 天</span></div>
+      <label class="field">饮食标签筛选<select class="ui-input" data-testid="tag-filter"></select></label>
+      <div class="panel">
+        <h2>每日热量</h2><p class="fine">虚线标示今日目标 · <span id="trend-target"></span> 千卡</p>
+        <p class="fine" id="trend-average"></p>
+        <div id="chart" class="chart"></div>
+      </div>
+      <div class="panel">
+        <h2>宏量热量占比</h2><p class="fine">最近 7 天</p>
+        <div class="split" id="split" aria-hidden="true"></div>
+        <dl class="nutrition" id="split-legend"></dl>
+      </div>
+      <section class="panel" aria-labelledby="weight-heading">
+        <div class="weight-heading">
+          <h2 id="weight-heading">体重趋势</h2>
+          <div class="chips" role="group" aria-label="体重趋势日期范围">
+            <button class="chip" type="button" data-weight-range="30" aria-pressed="true">30 天</button>
+            <button class="chip" type="button" data-weight-range="90" aria-pressed="false">90 天</button>
+          </div>
+        </div>
+        <div data-testid="weight-chart">
+          <div class="weight-key fine" aria-hidden="true"><span>每日记录</span><span>7 日平均</span></div>
+          <canvas id="weight-plot" role="img"></canvas>
+          <div class="weight-axis fine" id="weight-axis" aria-hidden="true"></div>
+          <dl class="nutrition" id="weight-summary"></dl>
+          <details><summary>查看每日数据</summary><dl class="nutrition" id="weight-points"></dl></details>
+        </div>
+      </section>
+      <section class="panel" id="trend-metrics" aria-label="身体指标"></section>
+    </section>
+  </main>
+  <nav class="nav" aria-label="主导航">
+    <button type="button" data-nav="today" aria-current="page"><i aria-hidden="true">▤</i>今天</button>
+    <button type="button" data-nav="calendar"><i aria-hidden="true">▦</i>日历</button>
+    <button type="button" data-nav="add" aria-label="添加食物"><i class="nav-dot" aria-hidden="true">+</i></button>
+    <button type="button" data-nav="trends"><i aria-hidden="true">↗</i>趋势</button>
+    <button type="button" data-nav="me"><i aria-hidden="true">◎</i>我的</button>
+  </nav>
+  <p class="status" id="status" role="status"></p>
+</div>
+<dialog id="weight-sheet" aria-labelledby="weight-title">
+  <div class="sheet-head"><h2 id="weight-title">记录体重</h2><form method="dialog"><button class="close" aria-label="关闭体重记录">×</button></form></div>
+  <form id="weight-form">
+    <p class="fine" id="weight-date"></p>
+    <label class="field">体重（公斤）<input type="number" name="weight" min="1" max="700" step="0.1" required inputmode="decimal" autofocus></label>
+    <button class="primary" type="submit">保存体重</button>
+  </form>
+</dialog>
+<dialog id="tags-sheet" aria-labelledby="tags-title">
+  <div class="sheet-head"><h2 id="tags-title">标签与备注</h2><form method="dialog"><button class="close" aria-label="关闭标签与备注">×</button></form></div>
+  <form id="tags-form">
+    <div class="chips" id="tag-options" role="group" aria-label="日期标签"></div>
+    <label class="field">备注（最多 200 字）<textarea class="ui-input" id="day-note" maxlength="200" rows="3"></textarea></label>
+    <button type="submit" class="primary">保存标签与备注</button>
+  </form>
+</dialog>
+<dialog id="ingredient-sheet" aria-labelledby="ingredient-title">
+  <div class="sheet-head"><h2 id="ingredient-title">添加食材</h2><form method="dialog"><button class="close" aria-label="关闭食材搜索">×</button></form></div>
+  <input class="search ui-input" id="ingredient-search" type="search" aria-label="搜索食材" placeholder="搜索，如「猪肉」" autofocus>
+  <div class="rows" id="ingredient-results"></div>
+</dialog>
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-head"><h2 id="sheet-title"></h2><form method="dialog"><button type="submit" class="close" aria-label="关闭">×</button></form></div>
+  <p id="sheet-meta" class="fine"></p>
+  <div id="amount-controls">
+    <p class="ui-notice serving-info" id="sheet-serving-info" data-testid="serving-info" aria-live="polite"></p>
+    <div id="portion-modes" class="chips" aria-label="记录单位">
+      <button type="button" class="chip" data-portion-mode="share">按整盘比例</button>
+      <button type="button" class="chip" data-portion-mode="servings">按份数</button>
+      <button type="button" class="chip" data-portion-mode="grams">按克数</button>
+    </div>
+    <div id="portions" class="chips" aria-label="快捷份量"></div>
+    <div class="amount" id="amount-field"><label for="amount">重量（克）</label><input type="number" id="amount" data-testid="amount-input" min="1" max="3000" step="any" inputmode="decimal"></div>
+    <div class="amount batch" id="batch"><label for="batch-size">这次做了</label>
+      <select id="batch-size" data-testid="batch-multiplier"><option value="1">×1</option><option value="1.5">×1.5</option><option value="2">×2</option></select>
+    </div>
+  </div>
+  <dl class="nutrition" id="preview" aria-live="polite"></dl>
+  <label class="field" id="sheet-meal">记录餐别
+    <select id="meal-picker" data-testid="meal-picker"></select>
+  </label>
+  <button type="button" class="primary" data-action="confirm-add">确认添加</button>
+</dialog>
+<script src="js/shared.js"></script>
+<script src="js/today.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/add.js"></script>
+<script src="js/amount.js"></script>
+<script src="js/recipe.js"></script>
+<script src="js/trends.js"></script>
+<script src="js/me.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

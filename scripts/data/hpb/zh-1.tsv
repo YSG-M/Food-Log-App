@@ -1,0 +1,539 @@
+D01010001	无酒精啤酒	零度啤酒 啤酒 alcohol free beer
+D01020001	艾尔啤酒	ale 啤酒
+D01020002	啤酒	beer 麦酒
+D01020003	苹果酒（各种口味）	cider 西打 果酒
+D01020004	风味啤酒	果味啤酒 啤酒
+D01020005	起泡苹果酒（各种口味）	sparkling cider 苹果酒 气泡酒
+D01020006	黑啤（司陶特）	stout 黑啤酒 世涛 啤酒
+D01030001	鸡尾酒（各种口味）	cocktail 调酒
+D01040001	风味利口酒	liqueur 力娇酒 甜酒
+D01040002	烈酒（各类）	spirit 洋酒 威士忌 伏特加
+D01050001	香槟	champagne 起泡酒
+D01050002	韩国米酒（马格利）	makgeolli 马格利 米酒
+D01050003	米酒	rice wine 清酒 黄酒
+D01050004	葡萄酒（各类）	wine 红酒 白葡萄酒
+D02010001	乳酸菌饮料（各种口味）	发酵乳饮料 益生菌饮料 cultured milk
+D02010002	Vitagen乳酸菌饮料（各种口味）	vitagen 乳酸菌 益生菌
+D02010003	Vitagen胶原蛋白乳酸菌饮料	vitagen collagen 胶原蛋白 乳酸菌
+D02010004	养乐多	yakult 益力多 乳酸菌
+D02020001	蛋酒（包装）	eggnog 蛋奶酒
+D02020002	风味奶昔（包装，各种口味）	milkshake 奶昔
+D02020003	风味酸奶饮料（包装，各种口味）	酸奶饮品 优酪乳 yogurt drink
+D02020004	开菲尔发酵乳	kefir 克菲尔
+D02020005	开菲尔发酵乳（包装）	kefir 克菲尔
+D02020006	拉西酸奶饮料	lassi 印度酸奶
+D02020007	奶昔	milkshake
+D02020008	原味酸奶饮料	yogurt drink 酸奶 优酪乳
+D02020015	莓果奶昔	berry milkshake 奶昔
+D02030001	风味豆奶（少糖，包装）	豆浆 豆奶 soy milk
+D02030002	风味豆奶（包装）	豆浆 豆奶 soy milk
+D02030003	多谷物豆奶（包装）	杂粮豆浆 豆奶 soy milk
+D02030004	豆浆（无配料）	豆奶 soya milk
+D02030005	豆浆（少糖）	豆奶 soya milk
+D02030006	豆浆（少糖，包装）	豆奶 soya milk
+D02030007	豆浆（无糖，无配料）	豆奶 无糖豆浆 soya milk
+D02030008	豆浆（无糖，包装）	豆奶 无糖豆浆 soya milk
+D02030009	豆浆（包装）	豆奶 soya milk
+D02030010	豆浆加仙草	仙草豆浆 豆奶 grass jelly
+D02030011	豆浆加珍珠	珍珠豆浆 豆奶
+D02030039	豆浆加珍珠（无糖）	珍珠豆浆 豆奶
+D02030040	豆浆加珍珠（少糖）	珍珠豆浆 豆奶
+D02030041	豆浆（少糖，无配料）	豆奶 soya milk
+D02030042	豆浆加仙草（无糖）	仙草豆浆 豆奶
+D02030043	豆浆加仙草（少糖）	仙草豆浆 豆奶
+D03040001	苹果汁（包装）	apple juice 果汁
+D03040002	胡萝卜汁（包装）	红萝卜汁 carrot juice
+D03040003	带果肉椰子水（包装）	椰子汁 椰肉 coconut
+D03040004	椰子水	椰青 椰水 coconut water
+D03040005	椰子水（少糖，包装）	椰水 coconut water
+D03040006	椰子水（包装）	椰水 coconut water
+D03040007	风味椰子水（包装）	椰水 coconut water
+D03040008	鲜榨果汁（各种口味）	果汁 fresh juice
+D03040009	鲜榨混合果蔬汁	果蔬汁 mixed juice
+D03040010	鲜榨甘蔗汁	甘蔗水 sugarcane juice
+D03040011	鲜榨蔬菜汁（各种口味）	蔬菜汁 vegetable juice
+D03040012	果汁（少糖，包装，各种口味）	fruit juice
+D03040013	果汁（包装，各种口味）	fruit juice
+D03040014	带果肉果汁（包装，各种口味）	果粒果汁 fruit juice
+D03040015	葡萄汁（包装）	grape juice 果汁
+D03040016	芒果汁（包装，各种口味）	mango juice 果汁
+D03040017	混合果汁（少糖，包装）	mixed fruit juice
+D03040018	混合果汁（包装）	mixed fruit juice
+D03040019	混合果蔬汁（包装）	果蔬汁
+D03040020	橙汁（少糖，包装）	orange juice 柳橙汁
+D03040021	橙汁（包装）	orange juice 柳橙汁
+D03040022	菠萝汁（包装）	黄梨汁 pineapple juice
+D03040023	石榴汁（包装）	pomegranate juice
+D03040024	西梅汁（包装）	prune juice 李子汁
+D03040025	蔬菜汁（包装，各种口味）	vegetable juice
+D03050001	浓缩果味糖浆（各种口味）	cordial 糖浆 果露
+D03050002	利宾纳（糖浆冲调）	ribena 黑加仑
+D03050003	玫瑰糖浆水	玫瑰露 rose syrup sirap
+D03060001	椰子牛油果奶昔（无配料）	鳄梨 avocado coconut shake
+D03060002	椰子奶昔（无配料）	coconut shake 椰子冰沙
+D03060003	果昔（包装，各种口味）	smoothie 思慕雪
+D03060004	果昔	smoothie 思慕雪
+D03060025	椰子牛油果奶昔（无糖，无配料）	鳄梨 avocado coconut shake
+D03060026	椰子牛油果奶昔（少糖，无配料）	鳄梨 avocado coconut shake
+D03060027	牛油果果昔	鳄梨 avocado smoothie
+D03060028	香蕉果昔	banana smoothie
+D03060029	椰子奶昔（无糖，无配料）	coconut shake 椰子冰沙
+D03060030	椰子奶昔（少糖，无配料）	coconut shake 椰子冰沙
+D03070001	苹果芦荟果汁饮料	芦荟 苹果汁 aloe vera
+D03070002	苹果汁饮料	苹果汁 apple juice
+D03070003	胡萝卜汁饮料	红萝卜汁 carrot juice
+D03070004	风味椰子汁饮料	椰子汁 椰水
+D03070005	果汁饮料	果汁 fruit juice
+D03070006	果汁饮料（少糖）	果汁 fruit juice
+D03070007	芦荟果汁饮料	芦荟 aloe vera
+D03070008	芦荟果汁饮料（少糖）	芦荟 aloe vera
+D03070009	椰果果汁饮料	椰果 nata de coco
+D03070010	带果肉果汁饮料	果粒果汁 果汁
+D03070011	葡萄汁饮料	grape juice
+D03070012	番石榴汁饮料	芭乐汁 guava juice
+D03070013	番石榴汁饮料（少糖）	芭乐汁 guava juice
+D03070014	蜂蜜果汁饮料	蜂蜜 honey
+D03070015	浓缩果汁（各种口味）	果汁浓缩液 juice concentrate
+D03070016	柠檬汁饮料	柠檬水 lemon juice
+D03070017	柠檬水（包装，各种口味）	lemonade 柠檬饮料
+D03070018	青柠/酸柑汁饮料	酸柑水 桔子水 calamansi lime juice
+D03070019	荔枝汁饮料	lychee juice
+D03070020	芒果汁饮料	mango juice
+D03070021	混合莓果汁饮料	莓果汁 berry juice
+D03070022	混合果汁饮料	mixed fruit juice
+D03070023	混合果蔬汁饮料	果蔬汁
+D03070024	橙汁饮料	柳橙汁 orange juice
+D03070025	橙汁饮料（少糖）	柳橙汁 orange juice
+D03070026	带果肉橙汁饮料	果粒橙 orange juice
+D03070027	桃汁饮料	蜜桃汁 peach juice
+D03070028	梨汁饮料	pear juice
+D03070029	菠萝汁饮料	黄梨汁 pineapple juice
+D03070030	石榴汁饮料	pomegranate juice
+D03070031	酷儿果汁饮料（各种口味）	qoo 酷儿
+D03070032	利宾纳（各种口味）	ribena 黑加仑
+D03070033	利宾纳（少糖）	ribena 黑加仑
+D03070034	红毛榴莲汁饮料	soursop 刺果番荔枝
+D03070035	罗望子汁饮料	tamarind 酸子 asam
+D03070036	番茄汁饮料	西红柿汁 tomato juice
+D03070037	蔬菜汁饮料	vegetable juice
+D03070038	日本柚子汁饮料	yuzu 柚子
+D03070051	鲜榨混合蔬菜汁（西芹为主）	芹菜汁 celery juice 蔬菜汁
+D03070052	鲜榨混合果汁（橙为主）	橙汁 混合果汁
+D03070053	鲜榨混合果汁（莓果为主）	莓果汁 混合果汁
+D03070054	鲜榨混合蔬菜汁（胡萝卜为主）	红萝卜汁 carrot juice 蔬菜汁
+D04010001	谷物饮料	麦片饮料 cereal drink
+D04010002	谷物饮料（少糖）	麦片饮料 cereal drink
+D04010003	风味谷物饮料	麦片饮料 cereal drink
+D04010004	风味谷物饮料（少糖）	麦片饮料 cereal drink
+D04010005	风味全谷物饮料（少糖）	全谷物 cereal drink
+D04010006	多谷物饮料	杂粮饮料 multigrain
+D04010007	多谷物饮料（少糖）	杂粮饮料 multigrain
+D04010011	燕麦谷物饮料	燕麦饮 oat drink
+D04010012	燕麦谷物饮料（少糖）	燕麦饮 oat drink
+D04010013	全谷物饮料（少糖，包装）	全谷物 cereal drink
+D04010014	全谷物饮料（无糖）	全谷物 cereal drink
+D04020001	好立克三合一	horlicks 好力克 麦芽饮料
+D04020002	巧克力饮料	朱古力 chocolate drink
+D04020003	巧克力饮料（无糖）	朱古力 chocolate drink
+D04020004	巧克力麦芽饮料	麦芽 chocolate malt
+D04020005	风味巧克力饮料	朱古力 chocolate drink
+D04020006	风味好立克（各类）	horlicks 好力克
+D04020007	好立克	horlicks 好力克 麦芽饮料
+D04020008	好立克恐龙	horlicks dinosaur 好立克
+D04020010	热巧克力	热朱古力 hot chocolate
+D04020011	热巧克力冲剂（少糖）	热朱古力 hot chocolate
+D04020012	热巧克力冲剂	热朱古力 hot chocolate
+D04020013	棉花糖热巧克力冲剂	热朱古力 棉花糖 hot chocolate
+D04020014	热巧克力加鲜奶油	热朱古力 hot chocolate 奶油
+D04020015	冰美禄	milo peng ice 美禄
+D04020016	美禄	milo 热美禄
+D04020017	美禄（包装）	milo 罐装美禄
+D04020018	美禄粉	milo powder 美禄
+D04020019	美禄二合一（小包）	milo 2in1 美禄
+D04020020	美禄三合一（小包）	milo 3in1 美禄
+D04020021	美禄恐龙	milo dinosaur 美禄
+D04020022	美禄浓少甜粉	milo gao siew dai 美禄
+D04020023	美禄哥斯拉	milo godzilla 美禄
+D04020024	冰美禄（包装）	milo peng 美禄
+D04020025	美禄少甜	milo siu dai 美禄
+D04020026	阿华田	ovaltine 麦芽饮料
+D04020045	冰美禄少甜	milo peng siu dai 美禄
+D04020046	冰好立克	horlicks peng 好立克
+D05010001	万隆玫瑰奶	bandung 玫瑰露奶 玫瑰奶
+D05010002	万隆玫瑰奶（包装）	bandung 玫瑰露奶 玫瑰奶
+D05010003	薏米水	大麦水 barley 薏米
+D05010004	薏米水（少糖，包装）	大麦水 barley 薏米
+D05010005	薏米水（包装）	大麦水 barley 薏米
+D05010006	燕窝饮料（少糖，包装）	燕窝 bird's nest
+D05010007	燕窝饮料（包装）	燕窝 bird's nest
+D05010008	凉茶（少糖，包装）	王老吉 herbal tea
+D05010009	凉茶（无糖，包装）	herbal tea
+D05010010	凉茶（包装）	王老吉 herbal tea
+D05010011	菊花茶（少糖）	chrysanthemum tea 菊花
+D05010012	菊花茶（少糖，包装）	chrysanthemum tea 菊花
+D05010013	菊花茶（包装）	chrysanthemum tea 菊花
+D05010014	风味薏米水（包装）	大麦水 barley
+D05010015	风味花草茶（无糖，包装）	花茶 herbal tea
+D05010016	风味蜂蜜饮料（包装）	蜂蜜水 honey drink
+D05010017	风味醋饮料（包装）	果醋 醋饮 vinegar drink
+D05010018	仙草水	草粿 chin chow grass jelly
+D05010019	仙草水（包装）	草粿 chin chow grass jelly
+D05010020	花草茶	花茶 herbal tea
+D05010021	凉茶（无糖）	中药茶 herbal tea
+D05010022	蜂蜜菊花茶（包装）	菊花茶 chrysanthemum
+D05010023	蜂蜜仙草饮料（包装）	仙草 grass jelly
+D05010024	蜂蜜柠檬（包装）	蜜糖柠檬 honey lemon
+D05010025	蜂蜜柠檬茶（少糖，包装）	蜜糖柠檬 honey lemon tea
+D05010026	爱玉冰饮料（包装）	爱玉 ice jelly ai yu
+D05010027	冰镇龙眼/荔枝水	龙眼冰 荔枝冰 longan lychee
+D05010028	柠檬薏米水（少糖，包装）	lemon barley 薏米水
+D05010029	柠檬薏米水（包装）	lemon barley 薏米水
+D05010030	香茅姜茶（少糖，包装）	lemongrass ginger 姜茶
+D05010031	香茅姜茶（包装）	lemongrass ginger 姜茶
+D05010032	龙眼红枣茶（无糖，包装）	桂圆红枣茶 红枣茶
+D05010033	龙眼红枣茶（包装）	桂圆红枣茶 红枣茶
+D05010034	酸梅汤（包装）	梅子饮料 plum drink
+D05010035	枸杞雪耳甜汤（少糖，包装）	雪耳 白木耳 银耳 枸杞
+D05010036	雪梨饮料（包装）	雪梨水 snow pear
+D05010037	甘蔗水（包装）	甘蔗汁 sugarcane
+D05010038	马蹄水	马蹄 荸荠 water chestnut
+D05010039	马蹄水（少糖，包装）	马蹄 荸荠 water chestnut
+D05010040	马蹄甘蔗水（少糖，包装）	马蹄 甘蔗 water chestnut
+D05010041	马蹄甘蔗水（包装）	马蹄 甘蔗 water chestnut
+D05010042	小麦草汁	wheatgrass
+D05010043	冬瓜茶（少糖，包装）	冬瓜水 winter melon
+D05010044	冬瓜茶（包装）	冬瓜水 winter melon
+D05010069	罗汉果水	罗汉果 luo han guo monk fruit
+D05010070	人参菊花茶	人参 菊花茶 ginseng
+D05010071	蜂蜜芦荟饮料	芦荟 aloe vera
+D05010072	杏仁无花果茶	无花果 杏仁 figs
+D05020002	100 Plus运动饮料（各种口味）	100plus 100号 运动饮料
+D05020003	100 Plus运动饮料（无气）	100plus 运动饮料
+D05020005	能量饮料	功能饮料 energy drink
+D05020006	运动饮料	电解质饮料 isotonic
+D05020007	风味运动饮料（各种口味）	电解质饮料 isotonic
+D05020008	风味运动饮料（少糖）	电解质饮料 isotonic
+D05020009	魔爪能量饮料（各种口味）	monster 魔爪
+D05020010	魔爪能量饮料（无糖）	monster 魔爪
+D05020011	红牛（各种口味）	red bull 能量饮料
+D05020012	红牛（少糖）	red bull 能量饮料
+D05020013	红牛（无糖）	red bull 能量饮料
+D05030001	瓶装水	矿泉水 water
+D05030002	水	白开水 清水 water
+D05030003	冰块	冰 ice
+D06010001	风味气泡水（无糖）	苏打水 sparkling water
+D06010002	风味维生素水	vitamin water
+D06020001	七喜（各种口味）	7up 汽水
+D06020002	七喜无糖	7up free 汽水
+D06020007	可乐	cola coke 汽水
+D06020008	可乐（少糖）	cola coke 汽水
+D06020009	无糖沙士	diet root beer 沙士
+D06020012	芬达（各种口味）	fanta 汽水
+D06020014	风味汽水（各种口味）	soda 汽水
+D06020015	风味汽水（少糖）	soda 汽水
+D06020016	风味汽水（无糖）	soda 汽水
+D06020017	风味汤力水	tonic water 汤力水
+D06020018	姜汁汽水	ginger beer 姜啤
+D06020019	雪糕汽水	ice cream soda 汽水
+D06020021	柠檬汽水（无糖，包装）	lemonade 柠檬水
+D06020022	柠檬汽水（包装）	lemonade 柠檬水
+D06020023	激浪汽水（各种口味）	mountain dew 汽水
+D06020024	橙味汽水（包装）	orange soda 汽水
+D06020026	百事无糖可乐（零卡）	pepsi black 百事 可乐
+D06020027	百事轻怡可乐	pepsi light 百事 可乐
+D06020028	沙士	root beer 汽水
+D06020029	沙士雪糕	root beer float 沙士
+D06020031	汽水雪糕	float 汽水
+D06020032	果汁汽水（各种口味）	sparkling juice 汽水
+D06020033	果汁汽水（少糖）	sparkling juice 汽水
+D06020035	汤力水	tonic water
+D08010001	黑糖奶茶	brown sugar milk tea 奶茶
+D08010002	黑糖奶茶（少糖）	brown sugar milk tea 奶茶
+D08010003	无奶手摇茶	bubble tea 手摇饮 果茶
+D08010004	无奶手摇茶（少糖）	bubble tea 手摇饮 果茶
+D08010005	无奶手摇茶（少糖，无配料）	bubble tea 手摇饮 果茶
+D08010006	无奶手摇茶（无配料）	bubble tea 手摇饮 果茶
+D08010007	手摇奶茶	bubble tea 奶茶 珍奶
+D08010008	手摇奶茶（少糖）	bubble tea 奶茶
+D08010009	手摇奶茶（少糖，无配料）	bubble tea 奶茶
+D08010010	手摇奶茶（无配料）	bubble tea 奶茶
+D08010011	焦糖奶茶	caramel milk tea 奶茶
+D08010012	焦糖奶茶（少糖）	caramel milk tea 奶茶
+D08010013	焦糖奶茶（少糖，无配料）	caramel milk tea 奶茶
+D08010014	焦糖奶茶（无配料）	caramel milk tea 奶茶
+D08010015	菊花奶茶	chrysanthemum milk tea 奶茶
+D08010016	菊花奶茶（少糖）	chrysanthemum milk tea 奶茶
+D08010017	菊花奶茶（少糖，无配料）	chrysanthemum milk tea 奶茶
+D08010018	菊花奶茶（无配料）	chrysanthemum milk tea 奶茶
+D08010019	伯爵奶茶	earl grey milk tea 奶茶
+D08010020	伯爵奶茶（少糖）	earl grey milk tea 奶茶
+D08010021	伯爵奶茶（少糖，无配料）	earl grey milk tea 奶茶
+D08010022	伯爵奶茶（无配料）	earl grey milk tea 奶茶
+D08010023	风味无奶手摇茶	bubble tea 果茶 手摇饮
+D08010024	风味无奶手摇茶（少糖）	bubble tea 果茶 手摇饮
+D08010025	风味无奶手摇茶（少糖，无配料）	bubble tea 果茶 手摇饮
+D08010026	风味无奶手摇茶（无配料）	bubble tea 果茶 手摇饮
+D08010027	风味手摇奶茶	bubble tea 奶茶
+D08010028	风味手摇奶茶（少糖）	bubble tea 奶茶
+D08010029	风味手摇奶茶（少糖，无配料）	bubble tea 奶茶
+D08010030	风味手摇奶茶（无配料）	bubble tea 奶茶
+D08010031	西柚绿茶	grapefruit green tea 葡萄柚
+D08010032	西柚绿茶（少糖）	grapefruit green tea 葡萄柚
+D08010033	西柚绿茶（无配料）	grapefruit green tea 葡萄柚
+D08010034	奶绿	绿奶茶 green milk tea
+D08010035	奶绿（少糖）	绿奶茶 green milk tea
+D08010036	奶绿（少糖，无配料）	绿奶茶 green milk tea
+D08010037	奶绿（无配料）	绿奶茶 green milk tea
+D08010038	绿茶（少糖）	green tea
+D08010039	绿茶（无配料）	green tea 茉莉绿茶
+D08010040	绿茶（少糖，无配料）	green tea 茉莉绿茶
+D08010041	抹茶星冰乐（加奶油）	green tea frappuccino 抹茶 星巴克
+D08010042	抹茶星冰乐（无奶油）	green tea frappuccino 抹茶 星巴克
+D08010043	珍珠绿茶	green tea pearls 绿茶
+D08010044	榛果奶茶	hazelnut milk tea 奶茶
+D08010045	榛果奶茶（少糖）	hazelnut milk tea 奶茶
+D08010046	榛果奶茶（少糖，无配料）	hazelnut milk tea 奶茶
+D08010047	榛果奶茶（无配料）	hazelnut milk tea 奶茶
+D08010048	蜂蜜绿茶	honey green tea 绿茶
+D08010049	蜂蜜绿茶（少糖）	honey green tea 绿茶
+D08010050	蜂蜜绿茶（无配料）	honey green tea 绿茶
+D08010051	蜂蜜柠檬手摇茶	honey lemon 蜜糖柠檬
+D08010052	蜂蜜柠檬手摇茶（无配料）	honey lemon 蜜糖柠檬
+D08010053	蜂蜜奶茶	honey milk tea 奶茶
+D08010054	蜂蜜奶茶（少糖）	honey milk tea 奶茶
+D08010055	蜂蜜奶茶（少糖，无配料）	honey milk tea 奶茶
+D08010056	蜂蜜奶茶（无配料）	honey milk tea 奶茶
+D08010057	蜂蜜乌龙茶	honey oolong 乌龙茶
+D08010058	蜂蜜乌龙茶（少糖）	honey oolong 乌龙茶
+D08010059	蜂蜜乌龙茶（无配料）	honey oolong 乌龙茶
+D08010060	茉莉绿茶（少糖）	jasmine green tea 茉莉花茶
+D08010061	茉莉绿茶（无配料）	jasmine green tea 茉莉花茶
+D08010062	珍珠茉莉绿茶	jasmine green tea 茉莉花茶
+D08010063	柠檬绿茶	lemon green tea 绿茶
+D08010064	柠檬绿茶（少糖）	lemon green tea 绿茶
+D08010065	柠檬绿茶（无配料）	lemon green tea 绿茶
+D08010066	荔枝红茶	lychee black tea 红茶
+D08010067	荔枝红茶（少糖）	lychee black tea 红茶
+D08010068	荔枝红茶（无配料）	lychee black tea 红茶
+D08010069	芒果绿茶	mango green tea 绿茶
+D08010070	芒果绿茶（少糖）	mango green tea 绿茶
+D08010071	芒果绿茶（无配料）	mango green tea 绿茶
+D08010072	芒果桂花茶（少糖，无配料）	mango osmanthus 桂花
+D08010073	乌龙奶茶	oolong milk tea 奶茶
+D08010074	乌龙奶茶（少糖）	oolong milk tea 奶茶
+D08010075	乌龙奶茶（少糖，无配料）	oolong milk tea 奶茶
+D08010076	乌龙奶茶（无配料）	oolong milk tea 奶茶
+D08010077	乌龙茶（少糖）	oolong tea
+D08010078	乌龙茶（无配料）	oolong tea
+D08010079	珍珠乌龙茶	oolong tea pearls 乌龙茶
+D08010080	百香果绿茶	passionfruit green tea 绿茶
+D08010081	百香果绿茶（少糖）	passionfruit green tea 绿茶
+D08010082	百香果绿茶（少糖，无配料）	passionfruit green tea 绿茶
+D08010083	百香果绿茶（无配料）	passionfruit green tea 绿茶
+D08010084	蜜桃红茶	peach black tea 红茶
+D08010085	蜜桃红茶（少糖）	peach black tea 红茶
+D08010086	蜜桃红茶（无配料）	peach black tea 红茶
+D08010087	蜜桃绿茶	peach green tea 绿茶
+D08010088	蜜桃绿茶（少糖）	peach green tea 绿茶
+D08010089	蜜桃绿茶（无配料）	peach green tea 绿茶
+D08010090	珍珠奶茶	珍奶 bubble milk tea 奶茶 波霸奶茶
+D08010091	珍珠奶茶（少糖）	珍奶 bubble milk tea 奶茶
+D08010092	梅子绿茶	plum green tea 绿茶
+D08010093	梅子绿茶（少糖）	plum green tea 绿茶
+D08010094	梅子绿茶（无配料）	plum green tea 绿茶
+D08010095	养乐多绿茶	yakult green tea 多多绿
+D08010096	养乐多绿茶（少糖）	yakult green tea 多多绿
+D08010097	养乐多绿茶（少糖，无配料）	yakult green tea 多多绿
+D08010098	养乐多绿茶（无配料）	yakult green tea 多多绿
+D08010307	茉莉绿茶（无糖，无配料）	jasmine green tea 茉莉花茶
+D08010308	茉莉绿茶（少糖，无配料）	jasmine green tea 茉莉花茶
+D08010309	百香果绿茶（无糖，无配料）	passionfruit green tea 绿茶
+D08010310	荔枝红茶（无糖，无配料）	lychee black tea 红茶
+D08010311	荔枝红茶（少糖，无配料）	lychee black tea 红茶
+D08010313	蜂蜜乌龙茶（少糖，无配料）	honey oolong 乌龙茶
+D08010314	黑糖奶茶（无配料）	brown sugar milk tea 奶茶
+D08010315	西柚绿茶（无糖，无配料）	grapefruit green tea 葡萄柚
+D08010316	西柚绿茶（少糖，无配料）	grapefruit green tea 葡萄柚
+D08010317	养乐多绿茶（无糖，无配料）	yakult green tea 多多绿
+D08010318	焦糖奶茶（无糖，无配料）	caramel milk tea 奶茶
+D08010319	榛果奶茶（无糖，无配料）	hazelnut milk tea 奶茶
+D08010320	蜂蜜柠檬手摇茶（少糖，无配料）	honey lemon 蜜糖柠檬
+D08010321	绿茶（无糖，无配料）	green tea 茉莉绿茶
+D08010322	伯爵奶茶（无糖，无配料）	earl grey milk tea 奶茶
+D08010323	奶绿（无糖，无配料）	绿奶茶 green milk tea
+D08010324	柠檬绿茶（无糖，无配料）	lemon green tea 绿茶
+D08010325	柠檬绿茶（少糖，无配料）	lemon green tea 绿茶
+D08010326	蜂蜜绿茶（少糖，无配料）	honey green tea 绿茶
+D08010327	蜜桃绿茶（无糖，无配料）	peach green tea 绿茶
+D08010328	蜜桃绿茶（少糖，无配料）	peach green tea 绿茶
+D08010329	蜜桃绿茶加珍珠（无糖）	peach green tea 珍珠
+D08010330	蜜桃绿茶加雪糕（无糖）	peach green tea 冰淇淋
+D08010331	蜜桃绿茶加白珍珠（无糖）	peach green tea 白珍珠
+D08010332	蜜桃绿茶加芦荟（无糖）	peach green tea 芦荟
+D08010333	蜜桃绿茶加黑糖珍珠（无糖）	peach green tea 黑糖珍珠
+D08010334	蜜桃绿茶加仙草（无糖）	peach green tea 仙草
+D08010335	蜜桃绿茶加爱玉（无糖）	peach green tea 爱玉
+D08010336	奶茶（无糖，无配料）	milk tea
+D08010337	奶茶（少糖，无配料）	milk tea
+D08010338	奶茶（无配料）	milk tea
+D08010339	乌龙茶（无糖，无配料）	oolong tea
+D08010340	乌龙茶（少糖，无配料）	oolong tea
+D08010342	梅子绿茶（无糖，无配料）	plum green tea 绿茶
+D08010343	梅子绿茶（少糖，无配料）	plum green tea 绿茶
+D08010344	乌龙奶茶（无糖，无配料）	oolong milk tea 奶茶
+D08010345	芒果绿茶（少糖，无配料）	mango green tea 绿茶
+D08010346	芒果绿茶（无糖，无配料）	mango green tea 绿茶
+D08010347	菊花奶茶（无糖，无配料）	chrysanthemum milk tea 奶茶
+D08010348	珍珠绿茶（少糖）	green tea pearls 绿茶
+D08010349	珍珠绿茶（无糖）	green tea pearls 绿茶
+D08010350	珍珠乌龙茶（少糖）	oolong tea pearls 乌龙茶
+D08010351	珍珠乌龙茶（无糖）	oolong tea pearls 乌龙茶
+D08010352	蜂蜜柠檬手摇茶（少糖）	honey lemon 蜜糖柠檬
+D08010353	绿茶	green tea
+D08010354	乌龙茶	oolong tea
+D08010355	乌龙茶（无糖）	oolong tea
+D08010356	奶茶	milk tea
+D08010357	奶茶（少糖）	milk tea
+D08010358	奶茶（无糖）	milk tea
+D08010359	珍珠奶茶（无糖）	珍奶 bubble milk tea 奶茶
+D08010360	茉莉绿茶	jasmine green tea 茉莉花茶
+D08010361	茉莉绿茶（无糖）	jasmine green tea 茉莉花茶
+D08010362	西柚绿茶（无糖）	grapefruit green tea 葡萄柚
+D08010363	柠檬绿茶（无糖）	lemon green tea 绿茶
+D08010364	荔枝红茶（无糖）	lychee black tea 红茶
+D08010365	芒果绿茶（无糖）	mango green tea 绿茶
+D08010366	蜜桃绿茶（无糖）	peach green tea 绿茶
+D08010367	梅子绿茶（无糖）	plum green tea 绿茶
+D08010368	焦糖奶茶（无糖）	caramel milk tea 奶茶
+D08010369	菊花奶茶（无糖）	chrysanthemum milk tea 奶茶
+D08010370	伯爵奶茶（无糖）	earl grey milk tea 奶茶
+D08010371	奶绿（无糖）	绿奶茶 green milk tea
+D08010372	榛果奶茶（无糖）	hazelnut milk tea 奶茶
+D08010373	乌龙奶茶（无糖）	oolong milk tea 奶茶
+D08010374	百香果绿茶（无糖）	passionfruit green tea 绿茶
+D08010375	养乐多绿茶（无糖）	yakult green tea 多多绿
+D08010376	无奶手摇茶（无糖）	bubble tea 手摇饮 果茶
+D08010377	无奶手摇茶（无糖，无配料）	bubble tea 手摇饮 果茶
+D08010378	手摇奶茶（无糖）	bubble tea 奶茶
+D08010379	手摇奶茶（无糖，无配料）	bubble tea 奶茶
+D08010380	风味无奶手摇茶（无糖）	bubble tea 果茶 手摇饮
+D08010381	风味无奶手摇茶（无糖，无配料）	bubble tea 果茶 手摇饮
+D08010382	风味手摇奶茶（无糖）	bubble tea 奶茶
+D08010383	风味手摇奶茶（无糖，无配料）	bubble tea 奶茶
+D08010385	绿茶（无糖）	green tea
+D08010386	珍珠茉莉绿茶（少糖）	jasmine green tea 茉莉花茶
+D08010387	珍珠茉莉绿茶（无糖）	jasmine green tea 茉莉花茶
+D08010397	蜜桃红茶（无糖）	peach black tea 红茶
+D08020001	焦糖玛奇朵	caramel macchiato 咖啡
+D08020002	巧克力星冰乐（加奶油）	chocolate frappuccino 星巴克
+D08020003	巧克力星冰乐（无奶油）	chocolate frappuccino 星巴克
+D08020004	咖啡星冰乐（加奶油）	coffee frappuccino 星巴克
+D08020005	咖啡星冰乐（无奶油）	coffee frappuccino 星巴克
+D09010001	二合一黑咖啡（含糖）	速溶咖啡 instant coffee
+D09010002	二合一咖啡（含奶精，无糖）	速溶咖啡 instant coffee
+D09010003	二合一黑咖啡（少糖）	速溶咖啡 instant coffee
+D09010004	二合一白咖啡（含奶精，无糖）	速溶白咖啡 white coffee
+D09010005	二合一白咖啡（无糖）	速溶白咖啡 white coffee
+D09010006	三合一咖啡	速溶咖啡 3in1 coffee
+D09010007	三合一咖啡（少糖）	速溶咖啡 3in1 coffee
+D09010008	三合一风味咖啡	速溶咖啡 3in1 coffee
+D09010009	三合一风味咖啡（少糖）	速溶咖啡 3in1 coffee
+D09010010	三合一风味白咖啡	速溶白咖啡 white coffee
+D09010011	三合一摩卡	速溶摩卡 mocha
+D09010012	三合一越南咖啡	越南咖啡 vietnamese coffee
+D09010013	三合一白咖啡	速溶白咖啡 white coffee
+D09010014	三合一白咖啡（少糖）	速溶白咖啡 white coffee
+D09010015	三合一鸳鸯	鸳鸯 yuan yang 咖啡茶
+D09010016	美式咖啡	americano 黑咖啡
+D09010017	黑咖啡（无糖，速溶/挂耳）	black coffee 挂耳咖啡
+D09010018	黑咖啡（包装）	black coffee 罐装咖啡
+D09010019	卡布奇诺	cappuccino 咖啡
+D09010020	卡布奇诺（包装）	cappuccino 罐装咖啡
+D09010021	奶咖啡（少糖，瓶装）	milk coffee 瓶装咖啡
+D09010022	奶咖啡（无糖，瓶装）	milk coffee 瓶装咖啡
+D09010023	冷萃黑咖啡	cold brew 冷萃
+D09010024	冷萃白咖啡	cold brew 冷萃 拿铁
+D09010025	意式浓缩咖啡	espresso 浓缩咖啡
+D09010026	滴滤咖啡	filter coffee 手冲咖啡
+D09010027	风味卡布奇诺（包装）	cappuccino 罐装咖啡
+D09010028	风味拿铁（包装）	latte 罐装咖啡
+D09010029	风味奶咖啡（包装）	milk coffee 罐装咖啡
+D09010030	风味白咖啡（少糖，瓶装）	white coffee 白咖啡
+D09010031	风味白咖啡（无糖）	white coffee 白咖啡
+D09010032	冰咖啡（Kopi）	kopi peng 咖啡冰
+D09010033	速溶咖啡粉（无糖）	instant coffee 雀巢
+D09010034	低因速溶咖啡粉（无糖）	decaf 低咖啡因 instant coffee
+D09010035	咖啡（Kopi）	kopi 炼奶咖啡 咖啡
+D09010036	咖啡C	kopi c 咖啡西 淡奶咖啡
+D09010037	咖啡C无糖	kopi c kosong 咖啡西kosong 淡奶咖啡
+D09010038	咖啡C少甜	kopi c siu dai 咖啡西少甜 淡奶咖啡
+D09010039	咖啡乌	kopi o 黑咖啡
+D09010040	咖啡乌无糖	kopi o kosong 咖啡乌kosong 黑咖啡
+D09010041	咖啡乌少甜	kopi o siu dai 黑咖啡
+D09010042	咖啡少甜	kopi siu dai 咖啡
+D09010043	拿铁（全脂奶）	latte 拿铁咖啡
+D09010044	拿铁（包装）	latte 罐装咖啡
+D09010045	奶咖啡（包装）	milk coffee 罐装咖啡
+D09010046	摩卡	mocha 摩卡咖啡
+D09010047	摩卡（包装）	mocha 罐装咖啡
+D09010048	脱脂拿铁	skinny latte 拿铁
+D09010100	燕麦奶拿铁	oat latte 拿铁
+D09010101	豆奶拿铁	soy latte 拿铁
+D09010102	拿铁（低脂奶）	latte 低脂拿铁
+D09010103	冰咖啡C无糖	kopi c kosong peng 咖啡西
+D09010104	冰咖啡乌	kopi o peng 咖啡乌冰
+D09010105	冰咖啡少甜	kopi siu dai peng 咖啡冰
+D09010106	冰咖啡乌少甜	kopi o siu dai peng 咖啡乌冰
+D09010107	冰咖啡C少甜	kopi c siu dai peng 咖啡西
+D09010108	冰咖啡C	kopi c peng 咖啡西冰
+D09020001	三合一风味姜茶（各种口味）	速溶姜茶 ginger tea
+D09020002	三合一风味奶茶	速溶奶茶 milk tea
+D09020003	三合一风味茶	速溶茶 instant tea
+D09020004	三合一姜汁奶茶	速溶奶茶 ginger milk tea
+D09020005	三合一姜茶	速溶姜茶 ginger tea
+D09020006	三合一焙茶拿铁	hojicha 焙茶
+D09020007	三合一抹茶拿铁	matcha latte 抹茶
+D09020008	三合一奶茶	速溶奶茶 teh 3in1
+D09020009	三合一奶茶（少糖）	速溶奶茶 teh 3in1
+D09020010	三合一茶	速溶茶 instant tea
+D09020011	三合一泰式奶茶	泰奶 thai milk tea
+D09020012	绫鹰绿茶（无糖）	ayataka 日本绿茶
+D09020013	大麦茶（无糖，包装）	barley tea 麦茶
+D09020014	红茶（少糖，包装）	black tea
+D09020015	红茶（无糖）	black tea 茶乌kosong teh o kosong
+D09020016	红茶（包装）	black tea
+D09020017	玄米茶（无糖）	genmaicha brown rice tea
+D09020018	洋甘菊茶（无糖）	chamomile 甘菊茶
+D09020019	中国茶	chinese tea 清茶 茶水
+D09020020	中国茶（少糖，包装）	chinese tea 茶
+D09020021	玉米须茶（无糖，包装）	corn silk tea 玉米须
+D09020022	风味红茶（无糖）	black tea 红茶
+D09020023	风味红茶（无糖，包装）	black tea 红茶
+D09020024	风味红茶（包装）	black tea 红茶
+D09020025	风味绿茶（少糖，包装）	green tea 绿茶
+D09020026	风味绿茶（无糖，各种口味）	green tea 绿茶
+D09020027	风味绿茶（包装）	green tea 绿茶
+D09020028	风味冰茶（少糖，包装）	iced tea 冰茶
+D09020029	风味奶茶（包装）	milk tea 奶茶
+D09020030	风味乌龙茶（无糖）	oolong tea 乌龙茶
+D09020031	风味路易波士茶（包装）	rooibos 南非国宝茶
+D09020032	风味茶（少糖，包装，各种口味）	flavoured tea 茶饮
+D09020033	风味茶（无糖）	flavoured tea 茶饮
+D09020034	风味茶（无糖，包装，各种口味）	flavoured tea 茶饮
+D09020035	风味茶（包装）	flavoured tea 茶饮
+D09020036	水果茶（少糖，包装）	fruit tea 果茶
+D09020037	水果茶（包装）	fruit tea 果茶
+D09020038	鲜果茶（加水果配料）	fruit tea 果茶 水果茶
+D09020039	奶绿（包装）	绿奶茶 green milk tea
+D09020040	绿茶（少糖，包装）	green tea
+D09020041	绿茶（茶包冲泡，无糖）	green tea 茶包
+D09020042	绿茶（无糖，包装）	green tea
+D09020044	绿茶（包装）	green tea
+D09020045	蜂蜜绿茶（少糖，包装）	honey green tea 绿茶
+D09020046	蜂蜜绿茶（包装）	honey green tea 绿茶
+D09020047	蜂蜜桃子茶（少糖，包装）	honey peach tea 蜜桃茶
+D09020048	冰柠檬茶	iced lemon tea 柠檬茶
+D09020049	冰酸柑水	iced limau 桔子水 calamansi
+D09020050	冰茶乌酸柑	teh o limau peng 茶乌桔 酸柑茶
+D09020051	冰柠檬茶（少糖，包装）	iced lemon tea 柠檬茶
+D09020052	冰柠檬茶（包装）	iced lemon tea 柠檬茶

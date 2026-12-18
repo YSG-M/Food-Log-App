@@ -1,0 +1,14 @@
+.me-link { text-align: start; }
+.me-link small { display: block; }
+
+.profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; margin-top: 10px; }
+.profile-wide { grid-column: 1 / -1; }
+.body-metrics { display: grid; grid-template-columns: .85fr 1fr 1.15fr; gap: 5px; margin-top: 8px; }
+.body-metrics > div { padding: 7px; border-radius: 10px; background: var(--mint); }
+.body-metrics dt { font-size: 12px; }
+.body-metrics b { display: block; font-size: 17px; }
+.body-metrics dd span { display: block; }
+.tier-list { display: grid; gap: 6px; margin: 9px 0; }
+.tier { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 8px; border: 1px solid var(--line); border-radius: 11px; padding: 7px 9px; text-align: start; }
+.tier[aria-pressed="true"] { border-color: var(--green); background: var(--mint); }
+.tier .fine { grid-column: 1 / -1; }

@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "food-log-app",
+  "main": "./backend/src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  // One Worker serves the SPA (static assets) and /api/v1 on the same origin.
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+  "vars": {
+    "APP_TIMEZONE": "Asia/Singapore",
+    "APP_ENV": "production",
+  },
+  // APP_ENV defaults to production (Secure cookies); .dev.vars sets development locally.
+  // Secrets (never here): APP_PASSWORD, SESSION_SECRET, USDA_API_KEY. Local: .dev.vars. Production: wrangler secret put.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "food-log-app",
+      // Remote D1 created 2026-12-17 (region APAC). Local dev and tests use local storage, never this one.
+      "database_id": "942a415c-a7d7-4889-80f2-28372bd3d32a",
+      "migrations_dir": "backend/migrations",
+    },
+  ],
+}

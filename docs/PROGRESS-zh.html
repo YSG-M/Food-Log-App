@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>项目进度</title>
+<!--
+  怎么更新（给主会话和子 agent）：
+  只改下面 <script> 里的 UPDATED、ITEMS、ISSUES、LOG 这几个数据，页面会自己算进度、排版。
+  status 只能用：done（完成并已提交）、review（做完等提交）、doing（正在做）、todo（没开始）、
+  wait（在等别人）、ask（等维护者决定）。commit 在维护者提交前留空 ""，提交后补上。
+  每完成一项：改 status / date / verify，在 LOG 最前面加一行。文件保持 UTF-8 + LF。
+-->
+<style>
+:root{
+  --bg:#f7f7f5; --card:#ffffff; --ink:#1d1d1b; --muted:#6b6b66; --line:#d9d9d3;
+  --done:#1f8a5b; --done-bg:#e6f4ec; --review:#2b6cb0; --review-bg:#e5effa;
+  --doing:#b7791f; --doing-bg:#fbf1dc; --todo:#8a8a84; --todo-bg:#efefeb;
+  --wait:#6a5acd; --wait-bg:#ecebfa; --ask:#c0392b; --ask-bg:#fbe7e4;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#161615; --card:#201f1d; --ink:#ecebe6; --muted:#a3a29b; --line:#3a3936;
+    --done:#5fcf97; --done-bg:#17352a; --review:#7fb2ea; --review-bg:#1b2c40;
+    --doing:#e8b360; --doing-bg:#3a2e17; --todo:#9a9993; --todo-bg:#2a2927;
+    --wait:#a99cf0; --wait-bg:#2a2745; --ask:#f08a7d; --ask-bg:#3d1f1b;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#161615; --card:#201f1d; --ink:#ecebe6; --muted:#a3a29b; --line:#3a3936;
+  --done:#5fcf97; --done-bg:#17352a; --review:#7fb2ea; --review-bg:#1b2c40;
+  --doing:#e8b360; --doing-bg:#3a2e17; --todo:#9a9993; --todo-bg:#2a2927;
+  --wait:#a99cf0; --wait-bg:#2a2745; --ask:#f08a7d; --ask-bg:#3d1f1b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 22px}
+h2{font-size:19px;margin:38px 0 8px}
+.lead{color:var(--muted);margin:0 0 12px}
+a{color:var(--review)}
+code{font-family:Consolas,"Cascadia Mono",monospace;font-size:.92em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+
+/* top summary */
+.top{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+@media (max-width:760px){.top{grid-template-columns:1fr}}
+.big{font-size:34px;font-weight:700;line-height:1.1}
+.big small{font-size:15px;color:var(--muted);font-weight:400;margin-left:6px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--todo-bg);margin:12px 0 10px}
+.bar span{display:block;height:100%}
+.counts{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
+.now b{display:block;margin-bottom:4px}
+.now p{margin:4px 0;font-size:14px}
+
+/* needs you */
+.needs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.need{border:1.5px solid var(--ask);background:var(--ask-bg);border-radius:12px;padding:12px 14px}
+.need.rv{border-color:var(--review);background:var(--review-bg)}
+.need .k{font-size:12px;font-weight:700;letter-spacing:.04em}
+.need.rv .k{color:var(--review)} .need .k{color:var(--ask)}
+.need .t{font-weight:600;margin:2px 0 4px}
+.need .d{font-size:13.5px}
+
+/* pipeline */
+.pipe{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+@media (max-width:760px){.pipe{grid-template-columns:repeat(2,1fr)}}
+.stg{border-radius:10px;padding:10px;border:1.5px solid;min-width:0}
+.stg b{display:block;font-size:17px}
+.stg .t{font-size:13px;font-weight:600}
+.stg .s{font-size:12px;margin-top:4px}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.n{color:var(--muted);width:32px}
+.tbl td.c,.tbl td.dt{white-space:nowrap;font-size:13px;color:var(--muted)}
+.tbl .hint{display:block;font-size:12.5px;color:var(--muted)}
+.wrap{overflow-x:auto}
+@media (max-width:640px){.tbl td.c,.tbl th.c{display:none}}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:999px;border:1.5px solid;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.filters button{font:inherit;font-size:13px;padding:3px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* details */
+details{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--todo);border-radius:10px;margin:0 0 10px}
+details>summary{cursor:pointer;padding:11px 14px;list-style:none;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+details>summary::-webkit-details-marker{display:none}
+details>summary .h{font-weight:600}
+details>summary .m{font-size:13px;color:var(--muted);margin-left:auto}
+details .body{padding:0 16px 12px 16px;font-size:14px}
+details .body ul{margin:4px 0;padding-left:20px}
+details .body li{margin:3px 0}
+.vf{margin-top:8px;font-size:13px;padding:6px 10px;border-radius:8px;background:var(--done-bg)}
+.vf.none{background:var(--todo-bg);color:var(--muted)}
+
+.issues li{margin:4px 0}
+.log{font-size:14px;margin:0;padding-left:0;list-style:none}
+.log li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.log li b{display:inline-block;min-width:96px;color:var(--muted);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1>饮食热量记录 App：进度</h1>
+<p class="sub">分支 <code>main</code> · 最后更新 <b id="updated"></b> · 计划 <a href="PLAN.md">PLAN</a></p>
+
+<div class="top">
+  <div class="card">
+    <div class="big" id="pct"></div>
+    <div class="bar" id="bar"></div>
+    <div class="counts" id="counts"></div>
+  </div>
+  <div class="card now" id="now"></div>
+</div>
+
+<h2>要你做的</h2>
+<p class="lead">红色要你决定，蓝色要你提交或测试。</p>
+<div class="needs" id="needs"></div>
+
+<h2>主要步骤</h2>
+<p class="lead">一句话写出步骤顺序。</p>
+<div class="pipe" id="pipe"></div>
+
+<h2>全部事项</h2>
+<div class="filters" id="filters"></div>
+<div class="card wrap"><table class="tbl"><thead><tr><th>#</th><th>事项</th><th>状态</th><th class="c">提交</th><th>日期</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="legend" id="legend"></div>
+
+<h2>每一项的内容</h2>
+<p class="lead">点开看做了什么 / 要做什么，以及验证结果。</p>
+<div id="details"></div>
+
+<h2>已知的小问题</h2>
+<div class="card"><ul class="issues" id="issues"></ul></div>
+
+<h2>更新记录</h2>
+<div class="card"><ul class="log" id="log"></ul></div>
+</main>
+
+<script>
+/* ======== 数据：更新时只改这里 ======== */
+const UPDATED = "2026-12-18";
+
+const NOW_TEXT = [
+  "<p>已上线版本 7004e09c。内建食物：中国 2300 种、新加坡 HPB 2687 种，另有联网补查 USDA 和 Open Food Facts。</p>",
+  "<p>等你：iPhone 主屏幕验收、试搜常吃食物、提交代码（项目还没有任何提交）、决定是否加 typescript-eslint。</p>"
+].join("");
+
+/* n 序号；stage 填了就显示在「主要步骤」条上；hint 小字说明；need 要维护者做什么（ask / review 时填）；
+   waitOn 在等谁（wait 时填）；body 内容（HTML）；verify 验证结果（命令和结果） */
+const ITEMS = [
+  {n:0, title:"立项：需求讨论、查资料库", hint:"从哪里开始", status:"review", commit:"", date:"2026-12-17",
+   body:"<ul><li>确定：网页版、单人、不用付费AI</li><li>查了新加坡 HPB SG FoodID、中国食物成分表、台湾开放资料、USDA、Open Food Facts</li></ul>",
+   verify:"命令 → 结果",
+   need:"随第一次提交一起提交"},
+  {n:1, title:"架构 docs/ARCHITECTURE.md（已确认）", stage:"S1", status:"review", commit:"", date:"2026-12-17",
+   body:"<ul><li>要做什么。</li></ul>",
+   need:"提交时一起提交 docs/",
+   verify:"你回复 ok 确认；D01–D06 已记录"},
+  {n:2, title:"Mockup 第2轮：背景改清爽（Codex）", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 看新配色，提意见",
+   body:"<p>mockup/index.html，今天/添加食物/菜谱/趋势 四个界面</p>",
+   verify:"Codex 用 Edge 测 390/1200px：无溢出、0 JS 错误、对比度≥5.76:1；话梅30克加到晚餐，剩余 875→809 kcal"},
+  {n:3, title:"git init 与项目骨架（Cloudflare Worker + D1 + Hono + React）", status:"review", commit:"", date:"2026-12-17",
+   waitOn:"你确认架构",
+   body:"<ul><li>等什么。</li></ul>",
+   need:"看一下骨架，然后提交（建议提交信息见对话）",
+   verify:"npm run check → typecheck/prettier/依赖方向/重复检查全过，vitest 2 文件 6 测试通过，build 成功；npm run dev 后 /api/v1/health 返回 ok，浏览器显示「服务正常」"},
+  {n:4, title:"Mockup 第3轮：只留一个添加入口、加「我的」页、菜谱分量", hint:"你已同意 4 条建议和菜谱分量方案", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 看第3轮 mockup，提意见",
+   verify:"Codex 用 Edge 测 390/1200px：三条流程都通；吃半盘菜谱显示 213 kcal，剩余 875→662；0 JS 错误、0 外部请求、对比度≥6.19:1"},
+  {n:5, title:"Mockup 第4轮：5个餐别、添加时选餐别、5个tab+日历", hint:"你的反馈", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 看第4轮 mockup",
+   verify:"Codex 用 Edge 测 390/1200px：选餐别后加到对应餐、+ 精确居中、日历复制餐/复制天正确；0 JS 错误、0 外部请求、对比度≥5.76:1"},
+  {n:6, title:"Mockup 第5轮：身高体重、每日体重、体重曲线、BMI/BMR、5档目标热量", hint:"你的需求", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 看第5轮 mockup",
+   verify:"Codex 用 Edge 测 390/1200px：示例 BMI 23.8、BMR 1604、TDEE 2206、5档 1656/1604(下限)/2206/2706/2456，与 Claude 独立计算一致；改今天体重 70.2→71.6，7天平均 70.4→70.6；旧流程都通过；0 JS 错误"},
+  {n:7, title:"Mockup 第6+7轮：日历汇总、菜谱份量说明、共享UI库、自动计算、外食添加", hint:"你选了 A B C D F", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 看第6+7轮 mockup",
+   verify:"Codex 用 Edge 测 390/1200px：月均 1364（12天，跳过未记录）、周均 1411/1508/1059；标签筛选；辣椒炒肉 474 kcal；标签 60/100g×150g=90；鸡饭半份=607/2；旧流程全通过；0 JS 错误、0 外部请求、对比度≥5.76:1"},
+  {n:8, title:"Mockup 第8轮：日历格子图标、图例；达标规则改为 ±10%", hint:"你问「低于」下面的图标", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 日历页看（12月12日有两种图标和超标）",
+   verify:"Codex 用 Edge 测 390/1200px：图标在格子右上角、有图例；89.9/90/100/110/110.1% 边界正确；本月 达标3/超标1/未达标8，记录12天；旧流程通过；0 JS 错误"},
+  {n:9, title:"资料库调研 docs/data-sources.md", status:"review", commit:"", date:"2026-12-17",
+   need:"回答架构 §9 第5、6题（HPB 导入方式、繁简转换依赖）",
+   verify:"调研 agent 实测请求核对，每条附 URL"},
+  {n:10, title:"Mockup 第9轮：联网搜索状态、手动输入说明、拆分文件", status:"review", commit:"", date:"2026-12-17",
+   need:"在 Edge 添加食物页试 好丽友派 / 外婆腌菜",
+   verify:"Codex 用 Edge 测 390/1200px：好丽友派→联网 OFF 结果，燕麦片→USDA，外婆腌菜→全部没找到→手动输入带原因；拆分为 7 个 css + 9 个 js 后所有旧流程通过；node --check 全过；0 JS 错误"},
+  {n:11, title:"数据库表与迁移（食物、记录、菜谱、体重、身体资料）", status:"review", commit:"", date:"2026-12-17",
+   need:"用手机打开线上地址登录试用，然后提交",
+   verify:"npm run check 全过（42 测试）；本地浏览器：登录→午餐加米饭150克=174千卡→删除→撤销；线上：登录 204、无登录 401、错误来源 403"},
+  {n:12, title:"登录（单用户）", status:"review", commit:"", date:"2026-12-17",
+   need:"用手机打开线上地址登录试用，然后提交",
+   verify:"npm run check 全过（42 测试）；本地浏览器：登录→午餐加米饭150克=174千卡→删除→撤销；线上：登录 204、无登录 401、错误来源 403"},
+  {n:13, title:"今天页 + 添加食物（本地库搜索、餐别、份量）", status:"review", commit:"", date:"2026-12-17",
+   need:"用手机打开线上地址登录试用，然后提交",
+   verify:"npm run check 全过（42 测试）；本地浏览器：登录→午餐加米饭150克=174千卡→删除→撤销；线上：登录 204、无登录 401、错误来源 403"},
+  {n:14, title:"菜谱（整盘+几人份）", status:"review", commit:"", date:"2026-12-17",
+   need:"手机试用菜谱，然后提交",
+   verify:"npm run check 全过（57 测试）；本地：建辣椒炒肉 473 千卡/每份 236.6，编辑页预览与保存一致；Codex 在 Edge 验证记半盘、改菜谱旧记录不变；线上：无登录 401、空菜谱 400"},
+  {n:15, title:"数据导入总表：中国 2300 种（#19）、新加坡 HPB 2687 种（#22）、USDA 联网（#16）", status:"review", commit:"", date:"2026-12-18",
+   need:"看 #19、#22、#16 各自的验收，一起提交"},
+  {n:16, title:"联网补查（Open Food Facts、USDA API）", status:"review", commit:"", date:"2026-12-18",
+   need:"在线上添加页搜本地没有的英文食物，选中结果并保存一餐；确认后提交",
+   verify:"npm run check 全过（84 测试）；隔离本机 Edge 实测线上来源、保存午餐30克并刷新核对；USDA 榴莲147千卡/100克、重复保存返回同一项；Cloudflare f5b06176，线上首页/健康接口/新资源 200，未登录查询 401"},
+  {n:17, title:"身体数据与5档目标、体重曲线、日历", status:"review", commit:"", date:"2026-12-17",
+   need:"在「我的」填身体资料、选一档，试日历和趋势，然后提交",
+   verify:"npm run check 全过（71 测试）；示例 BMI 23.8/TDEE 2206/减重0.5=1656 正确；本地日历汇总、⚖️ 标记、趋势图正常；Codex 在 Edge 390/1280px 验证全流程；线上：无登录 401、错误体重 400、日历和趋势 200"},
+  {n:18, title:"部署到 Cloudflare（骨架版）", status:"review", commit:"", date:"2026-12-17",
+   need:"打开 https://food-log-app.michealyang1994.workers.dev 看一下，然后提交",
+   verify:"npm run deploy 成功；线上 /api/v1/health 返回 ok，首页显示「服务正常」，未知接口返回 JSON 404"},
+  {n:19, title:"中国食物成分表扩充到约2300种 + 搜索排序优化", status:"review", commit:"", date:"2026-12-18",
+   need:"搜你常吃的食物，看看有没有、数值是否合理；告诉我缺的，然后提交",
+   verify:"15个分类文件经脚本校验（列、范围、热量与三大营养素一致、名称不重复）；npm run check 全过（74 测试）；线上搜 梨/桃/芒果/榴莲/山竹/车厘子 都能找到，新鲜水果排在梨干等之前"},
+  {n:20, title:"iPhone 主屏幕图标「每日食记」", status:"review", commit:"", date:"2026-12-18",
+   need:"在 iPhone 主屏幕查看汤碗图标，确认后提交",
+   verify:"沿用今天页左上角的汤碗标志；84项测试通过，线上三个尺寸与本地逐字节一致，版本 bb651b08。"},
+  {n:21, title:"我的食物、每份热量、鼎泰丰菜单、底栏固定和能量换算", status:"review", commit:"", date:"2026-12-18",
+   need:"iPhone 主屏幕模式验收底栏和手动食物",
+   verify:"86 个测试通过，手机尺寸验证编辑复用及份量，线上核实 78 条菜单资料"},
+  {n:22, title:"新加坡 HPB 食物 2687 种入库（中文名、份量中文化）+「我的」页数据来源与许可", status:"review", commit:"", date:"2026-12-18",
+   need:"搜 海南鸡饭、叻沙、kopi、nasi lemak 看名称和份量；看「我的」页底部数据来源；没问题就提交",
+   verify:"npm run check：89 项测试通过、格式/类型/依赖/重复检查通过；线上库查到 sg_hpb 2687 条，海南鸡饭 147 千卡/100克、1盘 323 克；Codex 在 Edge 390/1280 宽度验收数据来源区块通过"}
+];
+
+const ISSUES = [
+  "已知的小问题（不挡路）。"
+];
+
+/* 新的放最前面 */
+const LOG = [
+  ["2026-12-18", "版本 7004e09c 已上线：新加坡 HPB 2687 种食物入库（中文名自译，英文名可搜，份量用中文）；5 条 HPB 自相矛盾的数据（如蜜瓜）未收录，3 条千焦误填已换算。「我的」页底部加了数据来源与许可。请搜几样常吃的新加坡食物看看。"],
+  ["2026-12-18", "版本 f9c680db 已上线。标签选中后深绿底加勾，体重显示在按钮中央。窄屏验证通过，87 项测试通过。"],
+  ["2026-12-18", "版本 a18a7b04 已上线。kJ 和 kcal 横排，记一笔按钮改为白字，手动食物支持删除，四条鼎泰丰手记已由英国官方菜单替换。87 个测试通过。"],
+  ["2026-12-18", "版本 5c1b6d1a 已上线。每份资料与实际食用量分开，旧日记保留，菜谱移除熟重输入。"],
+  ["2026-12-18", "已按你的截图把主屏幕图标改成每日食记左侧的汤碗，版本 bb651b08。"],
+  ["2026-12-18", "iPhone 主屏幕图标已上线（76ae2d1e），线上首页和图标已核对，待 iPhone 实机验收。"],
+  ["2026-12-18", "第4b批联网补查已上线（f5b06176）；USDA 改用 JSON POST，Open Food Facts 结果可记入日记。84个测试通过，待你在线上验收。"],
+  ["2026-12-18", "中国食材从61种扩充到约2300种（含水果约280种），数值未对照原书，标为待核对；修了搜索排序。"],
+  ["2026-12-17", "第3批已上线：身体资料、5档目标（每周一自动更新）、记录体重、日历（汇总/周小计/emoji 标记/标签备注）、趋势。"],
+  ["2026-12-17", "第2批（菜谱）已上线。下一步第3批：身体数据、5档目标、体重曲线、日历。"],
+  ["2026-12-17", "第2批（菜谱）开工：后端完成，56 个测试通过；Codex 在做菜谱页面。"],
+  ["2026-12-17", "第一批功能已上线：登录、今天页、添加食物、记录修改删除撤销、手动输入、目标设置。中国食材 61 种起步（数值待核对）。"],
+  ["2026-12-17", "第一批功能开工：后端（数据库、登录、搜索、记录、设置）完成，42 个测试通过；Codex 在做页面。中国食材先放 61 种起步数据（数值待核对）。"],
+  ["2026-12-17", "已部署骨架版到 Cloudflare（D1 在亚太区），线上检查正常。还没有登录和数据。"],
+  ["2026-12-17", "搭好项目骨架并装好依赖（已批准）；npm run check 全过，本地跑起来正常。ESLint 还缺 typescript-eslint，等你批准。"],
+  ["2026-12-17", "你确认了架构，HPB 用脚本导入（A）；已 git init，.agent-wiki 已排除在 git 外。等你批准安装依赖。"],
+  ["2026-12-17", "你决定：部署 Cloudflare；只设热量目标；第一版不做扫条码；中国食材手工整理约300种；只用简体+英文（不导入台湾资料）；日历图标改 emoji（不再做 mockup）。"],
+  ["2026-12-17", "Codex 完成第9轮：联网搜索状态、手动输入说明，mockup 拆成按页面的多个文件，以后可并行改。"],
+  ["2026-12-17", "完成第8轮（日历图标/图例）和资料库调研；开始第9轮。"],
+  ["2026-12-17", "日历状态规则改为目标 ±10% 算达标，文字改为 未达标/达标/超标/未记录；图标和图例交给 Codex 第8轮。"],
+  ["2026-12-17", "Codex 完成第6+7轮 mockup（日历汇总、份量说明、共享UI库、营养自动算、外食），已在 Edge 打开。"],
+  ["2026-12-17", "第6轮 Codex 启动即中断没做；与第7轮合并重做（共享UI库、营养全从库里算、外食按 HPB 一份记），Codex 已开始。"],
+  ["2026-12-17", "体重按钮改为「记录体重」；日历加 A/B/C/D/F，添加菜谱时显示一份是几人的量；交给 Codex 做第6轮。"],
+  ["2026-12-17", "Codex 完成第5轮 mockup（身体资料、体重曲线、5档目标），数字已核对，已在 Edge 打开。"],
+  ["2026-12-17", "按你的需求：加身体资料、每日体重、体重曲线、BMI/BMR/TDEE、5档目标热量（每周一自动更新）；交给 Codex 做第5轮。"],
+  ["2026-12-17", "Codex 完成第4轮 mockup，已在 Edge 打开。"],
+  ["2026-12-17", "按你的反馈：餐别改为早/午/晚/加餐/零食饮料，添加时可选餐别，底部5个tab（加日历），交给 Codex 做第4轮。"],
+  ["2026-12-17", "Codex 完成第3轮 mockup，已在 Edge 打开。"],
+  ["2026-12-17", "你同意了：只留一个添加入口、菜谱页只管保存、导航改为 今天/+/趋势/我的、菜谱按整盘记+几人份；交给 Codex 做第3轮。"],
+  ["2026-12-17", "按你的反馈，Codex 把背景改成近白+薄荷绿+淡黄，已在 Edge 打开。"],
+  ["2026-12-17", "Codex 完成 mockup 第1轮，已在 Edge 打开，等你提意见。"],
+  ["2026-12-17", "建立进度页；架构草案写好，Codex 在做 mockup。"],
+  ["2026-12-17", "建立本页。"]
+];
+/* ======== 数据结束 ======== */
+
+const ST = {
+  done:  {label:"完成·已提交", c:"done"},
+  review:{label:"做完·等提交", c:"review"},
+  doing: {label:"正在做",      c:"doing"},
+  todo:  {label:"没开始",      c:"todo"},
+  wait:  {label:"在等别人",    c:"wait"},
+  ask:   {label:"等你决定",    c:"ask"}
+};
+const ORDER = ["done","review","doing","ask","wait","todo"];
+const $ = id => document.getElementById(id);
+const pill = s => `<span class="pill" style="color:var(--${ST[s].c});border-color:var(--${ST[s].c});background:var(--${ST[s].c}-bg)">${ST[s].label}</span>`;
+
+$("updated").textContent = UPDATED;
+$("now").innerHTML = NOW_TEXT;
+
+const cnt = {}; ORDER.forEach(k => cnt[k] = 0); ITEMS.forEach(i => cnt[i.status]++);
+const total = ITEMS.length;
+$("pct").innerHTML = `${cnt.done} / ${total}<small>项已完成并提交（${Math.round(cnt.done*100/total)}%）</small>`;
+$("bar").innerHTML = ORDER.filter(k => cnt[k]).map(k => `<span title="${ST[k].label} ${cnt[k]}" style="width:${cnt[k]*100/total}%;background:var(--${ST[k].c})"></span>`).join("");
+$("counts").innerHTML = ORDER.map(k => `<span><span class="dot" style="background:var(--${ST[k].c})"></span>${ST[k].label} ${cnt[k]}</span>`).join("");
+$("legend").innerHTML = ORDER.map(k => pill(k)).join("");
+
+const needs = ITEMS.filter(i => i.status === "ask" || i.status === "review");
+$("needs").innerHTML = needs.length ? needs.map(i => `<div class="need ${i.status === "review" ? "rv" : ""}"><div class="k">#${i.n} · ${i.status === "review" ? "要你提交" : "要你决定"}</div><div class="t">${i.title}</div><div class="d">${i.need || ""}</div></div>`).join("")
+  : `<div class="card">现在没有要你做的。</div>`;
+
+$("pipe").innerHTML = ITEMS.filter(i => i.stage).map(i => {
+  const c = ST[i.status].c;
+  return `<div class="stg" style="border-color:var(--${c});background:var(--${c}-bg)"><b style="color:var(--${c})">${i.stage}</b><div class="t">${i.title.startsWith(i.stage) ? i.title.slice(i.stage.length).trim() : i.title}</div><div class="s" style="color:var(--${c})">${ST[i.status].label}${i.commit ? " · " + i.commit : ""}</div></div>`;
+}).join("");
+
+let filter = "all";
+function rows(){
+  $("rows").innerHTML = ITEMS.filter(i => filter === "all" || i.status === filter).map(i =>
+    `<tr><td class="n">${i.n}</td><td><a href="#it${i.n}" style="color:inherit;text-decoration:none">${i.title}</a>${i.hint ? `<span class="hint">${i.hint}</span>` : ""}${i.waitOn ? `<span class="hint">等：${i.waitOn}</span>` : ""}</td><td>${pill(i.status)}</td><td class="c">${i.commit ? `<code>${i.commit}</code>` : "—"}</td><td class="dt">${i.date || "—"}</td></tr>`).join("");
+  $("filters").querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.f === filter));
+}
+$("filters").innerHTML = `<button data-f="all">全部 ${total}</button>` + ORDER.filter(k => cnt[k]).map(k => `<button data-f="${k}">${ST[k].label} ${cnt[k]}</button>`).join("");
+$("filters").addEventListener("click", e => { const f = e.target.dataset.f; if (f) { filter = f; rows(); } });
+rows();
+
+$("details").innerHTML = ITEMS.map(i => {
+  const c = ST[i.status].c;
+  const open = ["doing","ask","review"].includes(i.status) ? " open" : "";
+  const vf = i.verify ? `<div class="vf">验证：${i.verify}</div>` : (i.status === "done" ? "" : `<div class="vf none">验证：还没有</div>`);
+  return `<details id="it${i.n}"${open} style="border-left-color:var(--${c})"><summary><span class="h">#${i.n} ${i.title}</span>${pill(i.status)}<span class="m">${i.commit ? i.commit + " · " : ""}${i.date || ""}</span></summary><div class="body">${i.body || ""}${i.need ? `<p><b>要你：</b>${i.need}</p>` : ""}${i.waitOn ? `<p><b>在等：</b>${i.waitOn}</p>` : ""}${vf}</div></details>`;
+}).join("");
+
+$("issues").innerHTML = ISSUES.map(x => `<li>${x}</li>`).join("");
+$("log").innerHTML = LOG.map(([d, t]) => `<li><b>${d}</b>${t}</li>`).join("");
+</script>
+</body>
+</html>

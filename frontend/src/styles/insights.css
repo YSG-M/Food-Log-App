@@ -1,0 +1,248 @@
+.batch-stack {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.batch-stats,
+.profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.batch-stats > div {
+  min-width: 0;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: var(--ui-soft);
+}
+
+.batch-stats dt,
+.batch-stats small {
+  color: var(--ui-muted);
+  font-size: 12px;
+}
+
+.batch-stats dd {
+  margin: 2px 0 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-fields select {
+  width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.tier-row {
+  width: 100%;
+  justify-content: space-between;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+.tier-row[aria-pressed='true'],
+[data-screen='trends'] .ui-chip[aria-pressed='true'],
+.diary-sheet .ui-chip[aria-pressed='true'] {
+  background: var(--ui-tint);
+  color: var(--ui-accent);
+}
+
+[data-screen='trends'] .ui-chip[aria-pressed='true'],
+.diary-sheet .ui-chip[aria-pressed='true'] {
+  border-color: var(--ui-focus);
+}
+
+[data-screen='trends'] .ui-chip,
+.diary-sheet .ui-chip {
+  min-height: 44px;
+}
+
+.diary-sheet .day-tag-options .ui-chip[aria-pressed='true'] {
+  background: var(--ui-action);
+  color: var(--ui-ink);
+}
+
+.day-tag-icon {
+  display: grid;
+  width: 1.25em;
+  place-items: center;
+}
+
+.day-details {
+  margin-top: 10px;
+}
+
+.day-action {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 10px;
+}
+.day-action .ui-button {
+  padding-inline: 4px;
+  font-size: 14px;
+}
+.day-action .weight-action {
+  justify-content: center;
+}
+.day-action .day-tags {
+  grid-column: 1/-1;
+}
+.day-tags:empty {
+  display: none;
+}
+.energy-converter {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--ui-line);
+  border-radius: 12px;
+  padding: 0 9px;
+  color: var(--ui-accent);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.energy-converter input {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 42px;
+  font: inherit;
+  font-size: 16px;
+  color: inherit;
+  background: transparent;
+  border: none;
+}
+
+.day-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+}
+
+.day-note {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.calendar-panel {
+  padding: 8px;
+}
+
+.calendar-summary {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.calendar-summary > div {
+  grid-column: span 2;
+}
+
+.calendar-summary > div:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.calendar-week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+}
+
+.calendar-weekdays {
+  padding: 5px 0 8px;
+  color: var(--ui-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.calendar-day {
+  display: flex;
+  min-width: 0;
+  min-height: 77px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 9px;
+  background: var(--ui-soft);
+  color: var(--ui-text);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.calendar-day:focus-visible,
+.calendar-day[aria-current='date'] {
+  outline: 2px solid var(--ui-focus);
+  outline-offset: -2px;
+}
+
+.calendar-day[data-day-status='on'] {
+  background: var(--mint);
+  color: var(--ui-accent);
+}
+
+.calendar-day[data-day-status='over'] {
+  background: var(--peach);
+  color: var(--ui-error);
+}
+
+.calendar-day[data-day-status='under'] {
+  background: var(--yellow);
+  color: var(--ui-warn);
+}
+
+.calendar-day-future {
+  justify-content: start;
+  padding-top: 6px;
+  color: var(--ui-muted);
+}
+
+.calendar-energy,
+.calendar-status,
+.calendar-markers {
+  font-size: 10px;
+  line-height: 1.25;
+}
+
+.calendar-markers {
+  display: flex;
+  align-items: center;
+  min-height: 13px;
+  font-size: 9px;
+}
+
+.week-summary {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 5px 4px 8px;
+}
+
+.calendar-legend {
+  margin: 2px 0 0;
+  padding: 8px 4px 2px;
+  border-top: 1px solid var(--ui-line);
+  list-style: none;
+}
+
+.trend-figure {
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+}
+
+.manual-food-library a.ui-button--primary {
+  color: var(--ui-ink);
+  text-decoration: none;
+}
+
+.manual-delete {
+  margin-top: 12px;
+}

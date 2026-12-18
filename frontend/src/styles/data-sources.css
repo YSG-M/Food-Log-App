@@ -1,0 +1,39 @@
+.data-sources {
+  margin-top: 24px;
+}
+
+.data-sources li {
+  padding: 12px 16px;
+  overflow-wrap: anywhere;
+}
+
+.data-sources [data-source-id='sg_hpb'] {
+  background: var(--ui-tint);
+}
+
+.data-sources h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.data-sources .fine {
+  margin: 4px 0 0;
+  line-height: 1.6;
+}
+
+.data-sources a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin-top: 2px;
+  color: var(--ui-accent);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.data-sources a svg {
+  flex: none;
+}

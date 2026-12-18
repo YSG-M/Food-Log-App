@@ -1,0 +1,15 @@
+.ingredient { min-height: 55px; }
+.ingredient label { flex: 1; }
+.recipe-title { background: var(--peach); padding: 15px; }
+.recipe-title input { margin-top: 8px; }
+
+[data-screen="recipe"] .panel { margin-bottom: 8px; }
+[data-screen="recipe"] .ingredient { min-height: 51px; }
+[data-screen="recipe"] .nutrition { margin: 6px 0 0; }
+[data-screen="recipe"] .nutrition > div { padding: 5px 0; }
+
+#ingredient-results { margin: 8px 0 0; }
+#ingredients .ingredient { padding: 6px 0; }
+#ingredients .ingredient label { min-width: 0; overflow-wrap: anywhere; }
+#ingredients .source { display: table; }
+#ingredients .ingredient input { width: 68px; }

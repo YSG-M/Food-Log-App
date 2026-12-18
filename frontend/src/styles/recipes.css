@@ -1,0 +1,120 @@
+.recipe-library {
+  margin-block: 15px;
+}
+
+.recipe-section-head,
+.recipe-page-heading,
+.recipe-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recipe-section-head {
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.recipe-section-head h2,
+.recipe-totals h2 {
+  margin: 0;
+}
+
+.recipe-page-heading {
+  margin-bottom: 12px;
+}
+
+.app-main .recipe-page-heading h1 {
+  margin: 0;
+}
+
+.recipe-library a,
+.recipe-actions a {
+  text-decoration: none;
+}
+
+.recipe-form {
+  display: grid;
+  gap: 13px;
+}
+
+.recipe-form .ui-field,
+.recipe-form .ui-input {
+  min-width: 0;
+}
+
+.recipe-ingredients > li {
+  padding: 10px 12px;
+}
+
+.recipe-ingredients > li + li {
+  border-top: 1px solid var(--ui-line);
+}
+
+.recipe-ingredient .recipe-section-head {
+  flex-wrap: nowrap;
+  margin-bottom: 0;
+}
+
+.recipe-portion-fields .ui-chip[aria-pressed='true'],
+.recipe-ingredient .ui-chip[aria-pressed='true'],
+.filter-bar .ui-chip[data-filter='recipes'][aria-pressed='true'] {
+  background: var(--hero);
+  box-shadow: inset 0 0 0 2px var(--ui-focus);
+  font-weight: 750;
+}
+
+.recipe-totals,
+.recipe-serving-info {
+  background: var(--mint);
+}
+
+.recipe-totals p {
+  margin: 5px 0 9px;
+}
+
+.recipe-totals table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.recipe-totals :is(th, td) {
+  padding-block: 4px;
+  border-bottom: 1px solid var(--ui-line);
+}
+
+.recipe-totals tr > :first-child {
+  text-align: start;
+}
+
+.recipe-totals tbody tr:first-child {
+  color: var(--ui-accent);
+  font-weight: 800;
+}
+
+.recipe-totals tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.recipe-batch.ui-field {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.recipe-serving-info {
+  margin: 0;
+  padding: 9px 11px;
+  border-radius: 12px;
+  color: var(--ui-accent);
+  font-size: 13px;
+}
+
+.recipe-serving-info span {
+  display: block;
+  margin-top: 3px;
+  font-weight: 750;
+}

@@ -1,0 +1,128 @@
+# 禽肉类及制品 (poultry and poultry products)
+鸡肉（整鸡）	鸡 鸡肉 整鸡 光鸡 whole chicken	ingredient	167	19.3	9.4	1.3	0	63
+鸡肉（去皮）	去皮鸡肉 chicken meat skinless	ingredient	111	21.5	2.5	0.5	0	70
+鸡胸肉（带皮）	带皮鸡胸 chicken breast with skin	ingredient	167	20.8	9.3	0.0	0	65
+鸡小胸	鸡里脊 鸡柳 鸡胸里肌 chicken tenderloin	ingredient	108	23.0	1.5	0.5	0	60
+鸡腿（去皮）	去皮鸡腿 鸡腿肉 chicken thigh skinless	ingredient	123	19.5	5.0	0.0	0	80
+鸡腿（琵琶腿）	琵琶腿 小鸡腿 鸡小腿 drumstick	ingredient	156	17.6	9.5	0.0	0	72	1只:100
+鸡腿（大腿）	鸡大腿 上腿 chicken thigh	ingredient	183	16.4	13.0	0.0	0	80	1只:150
+鸡翅（翅中）	鸡中翅 翅中 中翼 chicken mid wing	ingredient	194	17.4	11.8	4.6	0	50	1只:35
+鸡翅（翅根）	鸡翅根 翅根 小鸡腿 wing drumette	ingredient	157	19.0	9.0	0.0	0	70	1只:40
+鸡翅（翅尖）	鸡翅尖 翅尖 wing tip	ingredient	203	17.0	15.0	0.0	0	70	1只:15
+鸡爪	凤爪 鸡脚 chicken feet	ingredient	254	23.9	16.4	2.7	0	169	1只:35
+鸡胗	鸡肫 鸡胃 鸡肾 chicken gizzard	ingredient	118	19.2	2.8	4.0	0	75
+鸡肝	chicken liver	ingredient	121	16.6	4.8	2.8	0	92
+鸡心	chicken heart	ingredient	172	15.9	11.8	0.6	0	108
+鸡皮	chicken skin	ingredient	445	10.0	45.0	0.0	0	50
+鸡肠	chicken intestine	ingredient	142	12.0	10.0	1.0	0	100
+鸡血	鸡血豆腐 chicken blood	ingredient	49	7.8	0.2	4.1	0	208
+鸡架	鸡骨架 鸡骨 chicken carcass	ingredient	150	15.0	10.0	0.0	0	70
+鸡脖	鸡脖子 鸡颈 chicken neck	ingredient	203	17.0	15.0	0.0	0	80
+鸡屁股	鸡尖 鸡尾 chicken tail	ingredient	441	9.0	45.0	0.0	0	50
+鸡软骨	鸡脆骨 鸡掌中宝 掌中宝 chicken cartilage	ingredient	108	13.0	6.0	0.5	0	90
+鸡冠	cockscomb	ingredient	82	15.0	2.0	1.0	0	80
+乌鸡	乌骨鸡 竹丝鸡 黑鸡 silkie chicken	ingredient	111	22.3	2.3	0.3	0	64
+土鸡	走地鸡 柴鸡 草鸡 free range chicken	ingredient	127	20.8	4.5	0.9	0	60
+鸡肉（三黄鸡）	三黄鸡 黄油鸡 yellow chicken	ingredient	170	19.5	10.0	0.5	0	65
+鸡肉（老母鸡）	老母鸡 母鸡 hen	ingredient	213	19.0	15.0	0.5	0	60
+鸡肉（童子鸡）	童子鸡 仔鸡 小公鸡 spring chicken	ingredient	165	19.4	9.4	0.7	0	70
+鸡肉（肉鸡）	肉鸡 白羽鸡 快大鸡 broiler	ingredient	193	19.0	13.0	0.0	0	60
+白切鸡	白斩鸡 海南鸡 鸡饭鸡 hainanese chicken	dish	186	23.5	10.0	0.5	0	350
+烧鸡	德州扒鸡 道口烧鸡 符离集烧鸡 braised whole chicken	dish	218	20.2	14.4	2.0	0	600
+烤鸡	烤全鸡 roast chicken rotisserie	dish	243	22.4	16.7	0.7	0	500
+盐焗鸡	客家盐焗鸡 salt baked chicken	dish	202	23.0	12.0	0.5	0	900
+豉油鸡	酱油鸡 soy sauce chicken	dish	208	21.0	12.0	4.0	0	700
+手撕鸡	凉拌手撕鸡 shredded chicken	dish	190	22.0	10.0	3.0	0	600
+口水鸡	sichuan chicken	dish	223	19.0	15.0	3.0	0	800
+宫保鸡丁	宫爆鸡丁 kung pao chicken	dish	200	15.0	12.0	8.0	0	700
+辣子鸡	辣子鸡丁 歌乐山辣子鸡 spicy fried chicken	dish	333	22.0	25.0	5.0	0	900
+大盘鸡	新疆大盘鸡 big plate chicken	dish	152	12.0	8.0	8.0	0	600
+三杯鸡	three cup chicken	dish	235	19.0	15.0	6.0	0	800
+黄焖鸡	黄焖鸡米饭鸡 braised chicken	dish	166	14.0	10.0	5.0	0	700
+可乐鸡翅	cola chicken wings	dish	216	17.0	12.0	10.0	0	500	1只:35
+鸡翅（烤）	烤鸡翅 奥尔良烤翅 roasted chicken wing	dish	231	20.0	15.0	4.0	0	600	1只:35
+鸡腿（烤）	烤鸡腿 roasted chicken leg	dish	212	24.0	12.0	2.0	0	500	1只:150
+鸡胸肉（煎）	煎鸡胸 香煎鸡胸 pan fried chicken breast	dish	163	30.0	4.5	0.5	0	90
+鸡胸肉（水煮）	水煮鸡胸 白煮鸡胸 boiled chicken breast	dish	156	31.0	3.6	0.0	0	70
+鸡胸肉（即食）	即食鸡胸肉 鸡胸肉零食 ready to eat chicken breast	packaged	127	23.0	2.5	3.0	0	500	1袋:100
+炸鸡	炸鸡块 fried chicken	dish	279	20.3	17.3	10.5	0	755	1块:100
+炸鸡翅	炸鸡中翅 fried chicken wing	dish	270	19.0	18.0	8.0	0	700	1只:40
+炸鸡腿	炸鸡腿 fried drumstick	dish	265	19.0	17.0	9.0	0	650	1只:120
+鸡米花	爆米花鸡 popcorn chicken	dish	298	16.0	18.0	18.0	0	800
+鸡块（麦乐鸡）	麦乐鸡 鸡块 chicken nuggets	dish	286	15.0	18.0	16.0	0	600	1块:16
+鸡排	炸鸡排 大鸡排 盐酥鸡 fried chicken cutlet	dish	276	18.0	16.0	15.0	0	600	1块:200
+鸡柳（炸）	炸鸡柳 chicken strips	dish	267	18.0	15.0	15.0	0	700
+卤鸡爪	卤凤爪 卤鸡脚 braised chicken feet	dish	212	23.0	12.0	3.0	0	900	1只:35
+泡椒凤爪	泡凤爪 柠檬凤爪 pickled chicken feet	packaged	170	18.0	10.0	2.0	0	1200	1只:30
+豉汁凤爪	点心凤爪 dim sum chicken feet	dish	223	17.0	15.0	5.0	0	700	1只:30
+鸡胗（卤）	卤鸡胗 卤鸡肫 braised chicken gizzard	dish	140	24.0	4.0	2.0	0	800
+鸡肝（卤）	卤鸡肝 braised chicken liver	dish	146	20.0	6.0	3.0	0	700
+鸡心（烤）	烤鸡心 grilled chicken heart	dish	196	20.0	12.0	2.0	0	700	1串:20
+鸡肉丸	鸡肉丸子 chicken ball	packaged	168	14.0	8.0	10.0	0	700	1个:15
+鸡肉肠	鸡肉香肠 鸡肉火腿肠 chicken sausage	packaged	186	12.0	10.0	12.0	0	800	1根:50
+鸡肉松	chicken floss	packaged	372	26.0	12.0	40.0	0	1000	1勺:10
+鸡肉干	chicken jerky	packaged	332	40.0	8.0	25.0	0	1100
+鸡肉卷	墨西哥鸡肉卷 chicken wrap	dish	234	11.0	10.0	25.0	0	600	1个:200
+鸡汤	鸡肉汤 老母鸡汤 chicken soup	dish	30	2.5	2.0	0.5	0	250	1碗:250
+鸭肉（去皮）	去皮鸭肉 duck meat skinless	ingredient	127	18.3	6.0	0.0	0	74
+鸭胸	鸭胸肉 鸭脯 duck breast	ingredient	90	15.0	1.5	4.0	0	60
+鸭腿	鸭腿肉 duck leg	ingredient	158	17.0	10.0	0.0	0	80	1只:200
+鸭翅	鸭翅膀 duck wing	ingredient	146	16.5	6.1	6.3	0	50	1只:60
+鸭掌	鸭脚 鸭爪 duck feet	ingredient	150	26.9	1.9	6.2	0	62	1只:30
+鸭胗	鸭肫 鸭胃 duck gizzard	ingredient	92	17.9	1.3	2.1	0	69
+鸭肝	duck liver	ingredient	128	14.5	7.5	0.5	0	88
+鸭心	duck heart	ingredient	143	12.8	8.9	2.9	0	86
+鸭肠	duck intestine	ingredient	75	14.2	1.9	0.4	0	33
+鸭血	鸭血豆腐 duck blood	ingredient	58	13.6	0.4	0.0	0	173
+鸭舌	鸭舌头 duck tongue	ingredient	240	16.0	19.4	0.4	0	81
+鸭头	鸭脑壳 duck head	ingredient	146	14.0	10.0	0.0	0	80	1个:120
+鸭脖	鸭颈 鸭脖子 duck neck	ingredient	195	15.0	15.0	0.0	0	80
+鸭架	鸭骨架 duck carcass	ingredient	187	13.0	15.0	0.0	0	80
+鸭皮	duck skin	ingredient	564	6.0	60.0	0.0	0	50
+鸭肉（番鸭）	番鸭 洋鸭 muscovy duck	ingredient	123	19.0	5.0	0.5	0	70
+烤鸭	北京烤鸭 全聚德烤鸭 peking duck	dish	436	16.6	38.4	6.0	0	83
+烧鸭	广式烧鸭 roast duck sio ark	dish	332	17.0	28.0	3.0	0	600
+盐水鸭	南京盐水鸭 桂花鸭 salted duck	dish	313	16.6	26.1	2.8	0	1557
+卤鸭	潮州卤鸭 卤水鸭 braised duck	dish	254	20.0	18.0	3.0	0	900
+板鸭	南京板鸭 腊鸭 cured duck	packaged	375	16.5	33.9	1.0	0	2000
+酱鸭	杭州酱鸭 sauced duck	dish	266	18.9	18.4	6.3	0	981
+啤酒鸭	beer braised duck	dish	207	14.0	15.0	4.0	0	600
+樟茶鸭	樟茶鸭子 tea smoked duck	dish	354	18.0	30.0	3.0	0	900
+鸭脖（卤）	卤鸭脖 周黑鸭 绝味 braised duck neck	packaged	202	22.0	10.0	6.0	0	1200
+鸭翅（卤）	卤鸭翅 braised duck wing	packaged	212	20.0	12.0	6.0	0	1100	1只:60
+鸭掌（卤）	卤鸭掌 卤鸭爪 braised duck feet	packaged	173	26.0	5.0	6.0	0	1100	1只:30
+鸭胗（卤）	卤鸭胗 酱鸭胗 braised duck gizzard	packaged	169	26.0	5.0	5.0	0	1000
+鸭舌（卤）	卤鸭舌 braised duck tongue	packaged	286	17.0	22.0	5.0	0	1000
+鸭头（卤）	卤鸭头 braised duck head	packaged	196	17.0	12.0	5.0	0	1100
+鸭血（卤）	鸭血粉丝鸭血 cooked duck blood	dish	61	12.0	1.0	1.0	0	500
+鸭肉汤	老鸭汤 酸萝卜老鸭汤 duck soup	dish	43	3.0	3.0	1.0	0	300	1碗:250
+鹅肉	鹅 goose meat	ingredient	251	17.9	19.9	0.0	0	59
+鹅肝	鹅肝脏 goose liver	ingredient	129	15.2	3.4	9.3	0	70
+鹅肝（肥肝）	鹅肥肝 法式鹅肝 foie gras	ingredient	447	8.0	44.0	4.7	0	50
+鹅掌	鹅脚 goose feet	ingredient	153	22.0	5.0	5.0	0	100
+鹅胗	鹅肫 goose gizzard	ingredient	100	19.6	1.9	1.1	0	70
+鹅肠	goose intestine	ingredient	88	12.0	4.0	1.0	0	80
+烧鹅	广式烧鹅 深井烧鹅 roast goose sio ngo	dish	289	19.7	21.5	4.2	0	240
+卤鹅	潮汕卤鹅 卤水鹅 teochew braised goose	dish	254	20.0	18.0	3.0	0	900
+鹅掌（卤）	卤鹅掌 braised goose feet	dish	166	24.0	6.0	4.0	0	900
+鸽子	鸽肉 乳鸽 pigeon squab	ingredient	201	16.5	14.2	1.7	0	63
+乳鸽（烧）	红烧乳鸽 脆皮乳鸽 roast pigeon	dish	254	20.0	18.0	3.0	0	600	1只:250
+鹌鹑	鹌鹑肉 quail	ingredient	110	20.2	3.1	0.2	0	48	1只:100
+鹌鹑（卤）	卤鹌鹑 braised quail	dish	176	23.0	8.0	3.0	0	700	1只:80
+火鸡肉	火鸡 turkey	ingredient	102	22.4	1.0	0.8	0	60
+火鸡胸	火鸡胸肉 turkey breast	ingredient	106	23.0	1.5	0.0	0	60
+火鸡腿	turkey leg	ingredient	139	19.0	7.0	0.0	0	80
+火鸡肉（烤）	烤火鸡 roast turkey	dish	157	28.0	5.0	0.0	0	100
+火鸡肉片	火鸡火腿 sliced turkey deli	packaged	102	18.0	2.0	3.0	0	1000	1片:15
+珍珠鸡	guinea fowl	ingredient	107	21.0	2.5	0.0	0	70
+鸵鸟肉	ostrich meat	ingredient	106	22.0	2.0	0.0	0	70
+野鸡	雉鸡 山鸡 pheasant	ingredient	128	24.0	3.6	0.0	0	50
+鹧鸪	partridge	ingredient	136	25.0	4.0	0.0	0	50
+鸡肉（咖喱）	咖喱鸡 curry chicken	dish	176	12.0	12.0	5.0	0	500
+沙爹鸡	沙嗲鸡肉串 chicken satay	dish	228	22.0	12.0	8.0	0	700	1串:20
+鸡肉（照烧）	照烧鸡 照烧鸡腿 teriyaki chicken	dish	202	20.0	10.0	8.0	0	700
+鸡肉（叫花鸡）	叫花鸡 beggars chicken	dish	223	20.0	15.0	2.0	0	700
+椰子鸡	椰子鸡汤 coconut chicken soup	dish	76	8.0	4.0	2.0	0	200
+柠檬鸡	柠檬鸡片 lemon chicken	dish	228	15.0	12.0	15.0	0	400
+香菇滑鸡	蒸滑鸡 steamed chicken with mushroom	dish	170	17.0	10.0	3.0	0	500
+鸡丝（凉拌）	凉拌鸡丝 鸡丝拉皮 cold shredded chicken	dish	160	18.0	8.0	4.0	0	600

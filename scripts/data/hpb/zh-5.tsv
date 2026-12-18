@@ -1,0 +1,536 @@
+F11020002	马来椰浆辣味鸡	ayam masak lemak 椰奶鸡 椰浆鸡
+F11020003	马来红酱鸡	ayam masak merah 番茄辣酱鸡 红酱鸡
+F11020004	马来椰奶香料鸡	ayam opor 椰奶鸡
+F11020005	娘惹豆酱土豆焖鸡	ayam pongteh 娘惹鸡 土豆炖鸡
+F11020006	马来罗望子芫荽鸡	ayam sioh 亚参鸡 罗望子鸡
+F11020007	马来甜酱油青柠鸡	ayam tempra 甜酱油鸡
+F11020008	烤鸡翅	BBQ鸡翅 鸡翅 烧鸡翅
+F11020009	烤春鸡	烤童子鸡 spring chicken 春鸡
+F11020010	无骨炸鸡翅（原味）	无骨鸡翅 炸鸡翅 鸡翅
+F11020011	卤鸡爪	鸡爪 凤爪 鸡脚 酱鸡脚
+F11020012	酱油鸡	豉油鸡 卤鸡 soya sauce chicken
+F11020013	牛油鸡	butter chicken 黄油鸡 印度咖喱鸡
+F11020014	鸡扒（配酱汁）	chicken chop 鸡排 鸡扒 西餐
+F11020015	鸡肉可乐饼	croquette 鸡肉炸饼 可乐饼
+F11020016	咖喱鸡	chicken curry 咖哩鸡 kari ayam
+F11020017	印式科尔马鸡	chicken korma kurma 奶油咖喱鸡
+F11020018	玛莎拉鸡	chicken masala 印度香料鸡
+F11020019	仁当鸡	rendang 冷当鸡 chicken
+F11020020	鸡肉沙爹	satay 沙爹 烤鸡串 sate
+F11020021	鸡肉沙爹（配花生酱）	satay 沙爹 花生酱 sate
+F11020022	鸡蓉玉米羹	粟米羹 玉米汤 鸡肉玉米汤
+F11020023	铁板烧鸡	teppanyaki 铁板鸡 铁板烧
+F11020024	印度烤鸡块	chicken tikka 提卡鸡
+F11020025	瓦煲鸡	砂煲鸡 claypot chicken 砂锅鸡
+F11020027	帝王药材鸡	药材鸡 人参鸡 炖鸡 枸杞
+F11020028	炸鸡（1块）	炸鸡 fried chicken 鸡块
+F11020029	炸鸡（2块）	炸鸡 fried chicken 鸡块
+F11020030	炸鸡（3块）	炸鸡 fried chicken 鸡块
+F11020031	炸鸡排	鸡排 chicken cutlet 无骨鸡排
+F11020033	炸鸡翅	鸡翅 fried chicken wing
+F11020034	姜丝炒鸡	姜葱鸡 姜鸡 ginger chicken
+F11020035	马来香料烤鸡	黄姜烤鸡 去皮烤鸡 香料鸡
+F11020036	药材鸡汤	鸡汤 红枣鸡汤 herbal soup
+F11020037	韩式炸鸡（无酱）	韩国炸鸡 korean fried chicken 炸鸡
+F11020038	韩式参鸡汤	参鸡汤 samgyetang 人参鸡汤
+F11020039	韩式辣炒鸡	dakgalbi 春川辣炒鸡 辣炒鸡排
+F11020040	宫保鸡丁	kung pao 宫保鸡 po
+F11020041	柠檬鸡	lemon chicken 柠檬鸡排
+F11020042	麻辣鸡丁	mala 麻辣鸡 辣子鸡 腰果鸡
+F11020043	纸包鸡	paper chicken 纸包炸鸡
+F11020044	虾酱鸡	虾酱炸鸡 har cheong gai 虾酱鸡翅
+F11020045	烤鸡	烧鸡 roast chicken 烤全鸡
+F11020046	叁巴鸡	sambal chicken 参巴鸡 峇拉煎
+F11020047	麻油鸡	sesame oil chicken 姜酒鸡 麻油
+F11020048	炒鸡块（经济饭）	经济饭 杂菜饭 炒鸡
+F11020049	酿鸡翅	鸡翅 酿鸡翼 stuffed chicken wing
+F11020050	咕噜鸡	酸甜鸡 sweet and sour 菠萝鸡
+F11020051	台湾盐酥鸡	盐酥鸡 台式炸鸡 咸酥鸡
+F11020052	唐杜里烤鸡	tandoori 坦都里鸡 印度烤鸡
+F11020053	泰式青咖喱鸡	green curry 绿咖喱 青咖喱
+F11020054	日式烤鸡串	yakitori 串烧 鸡肉串
+F11020055	日式烤鸡肉丸串	tsukune 鸡肉丸 yakitori 串烧
+F11020056	日式烤鸡皮串	鸡皮 yakitori 串烧
+F11020058	炸鸡排（椰浆饭）	nasi lemak 椰浆饭 鸡排
+F11020070	马来烤鸡（仅鸡肉）	ayam panggang 烤鸡饭
+F11030001	鸭胸肉（生，去皮）	鸭胸 鸭肉 duck breast
+F11030002	整鸭（生，带皮）	鸭肉 鸭 duck
+F11030003	整鸭（生，去皮）	鸭肉 鸭 duck
+F11030004	烤鸭肉（带皮）	烤鸭 鸭肉 roasted duck
+F11030005	烤鸭肉（去皮）	烤鸭 鸭肉 roasted duck
+F11040001	卤鸭	卤水鸭 潮州卤鸭 braised duck
+F11040002	卤鸭掌	鸭脚 鸭掌 鸭爪
+F11040003	油封鸭	duck confit 鸭腿
+F11040004	咸菜鸭汤	咸菜鸭 kiam chye ark 鸭汤
+F11040005	药材鸭汤	鸭汤 herbal duck
+F11040006	娘惹罗望子鸭	itik sioh 亚参鸭 娘惹鸭
+F11040007	北京烤鸭（仅鸭肉）	peking duck 烤鸭 片皮鸭
+F11040008	北京烤鸭（配薄饼）	peking duck 烤鸭 片皮鸭 鸭卷
+F11040009	烧鸭	roast duck 烤鸭 烧腊
+F11040010	腊鸭	蒸腊鸭 腊味 waxed duck
+F11050001	鹅肝（生）	鹅肝 foie gras goose liver
+F11050002	鹅肉（生，去骨去皮）	鹅肉 鹅 goose
+F11050003	烧鹅（带皮）	烤鹅 roast goose 烧腊
+F11050004	烤火鸡胸（带皮）	火鸡胸 火鸡 turkey
+F11050005	烤火鸡胸（去皮）	火鸡胸 火鸡 turkey
+F11050006	烤火鸡（带皮）	火鸡 烤火鸡 turkey
+F11050007	烤火鸡（去皮）	火鸡 烤火鸡 turkey
+F11050008	火鸡胸（生，带皮）	火鸡胸 火鸡 turkey
+F11050009	火鸡胸（生，去皮）	火鸡胸 火鸡 turkey
+F11070001	鸡肉松	肉松 鸡丝 chicken floss
+F11070002	鸡肉火腿（生）	chicken ham 火腿 鸡火腿
+F11070003	鸡块	麦乐鸡 chicken nugget 炸鸡块
+F11070004	鸡肉饼	鸡肉汉堡排 chicken patty 鸡排
+F11070005	紫菜鸡	海苔鸡 seaweed chicken 紫菜炸鸡
+F11070006	火鸡香肠（带肠衣）	香肠 turkey sausage 火鸡肠
+F11080001	中式杏仁饼	杏仁酥 almond cookie 年饼
+F11080002	Apollo威化卷	apollo 威化 威化棒
+F11080003	涂层饼干棒（任意口味）	饼干棒 巧克力棒 biscuit stick
+F11080004	蘸酱饼干棒（任意口味）	饼干棒 蘸酱 biscuit stick
+F11080005	饼干棒（无涂层，任意口味）	饼干棒 biscuit stick 原味饼干棒
+F11080006	牛油华夫饼干	butter waffle 华夫饼干 窝夫饼
+F11080007	蝴蝶饼干	butterfly cookie 炸饼干 蝴蝶酥
+F11080008	腰果曲奇	腰果饼干 腰果酥 cashew cookie 年饼
+F11080009	巧克力饼干	朱古力饼干 chocolate biscuit
+F11080010	巧克力派	choco pie 好丽友 朱古力派
+F11080011	Collon奶油卷（任意口味）	collon 格力高 奶油卷心酥
+F11080012	牛油曲奇	butter cookie 曲奇 饼干
+F11080013	巧克力豆曲奇	chocolate chip 朱古力豆曲奇 曲奇
+F11080014	巧克力曲奇	朱古力曲奇 chocolate cookie 曲奇
+F11080015	水果曲奇	fruit cookie 曲奇
+F11080016	姜饼	gingerbread 姜饼人
+F11080017	迷你曲奇	mini cookie 曲奇
+F11080018	坚果曲奇	nut cookie 曲奇
+F11080019	彩糖曲奇	sprinkles 彩针曲奇 曲奇
+F11080020	克力架	cream cracker 咸饼干 苏打饼
+F11080021	消化饼（巧克力）	digestive 消化饼干 全麦饼
+F11080022	消化饼（水果或坚果）	digestive 消化饼干 全麦饼
+F11080023	消化饼（原味）	digestive 消化饼干 全麦饼
+F11080024	猫耳朵	ear biscuit 猫耳酥 炸饼干
+F11080025	蛋卷	egg roll 鸡蛋卷 年饼
+F11080026	宝石饼干	fancy gems 冰花饼干 糖花饼干
+F11080027	小鱼饼干（任意口味）	goldfish 鱼形饼干 芝士饼干
+F11080028	小鱼饼干（全麦）	goldfish 鱼形饼干 全麦
+F11080029	Hello Panda熊猫饼干	hello panda 熊猫饼 夹心饼
+F11080030	蜂窝饼	kueh rose kuih ros 玫瑰饼 年饼
+F11080031	Loacker威化条（任意口味）	loacker 莱家 威化饼
+F11080032	Loacker威化方块（任意口味）	loacker 莱家 威化饼
+F11080033	情书饼	love letter kueh kapit 年饼 折叠蛋卷
+F11080034	马卡龙	macaron 法式小圆饼
+F11080035	玛丽饼干	marie 马利饼
+F11080036	玛丽饼干（迷你）	marie 马利饼 迷你
+F11080037	明治原味饼干	meiji 明治 咸饼干
+F11080038	明治燕麦饼干	meiji 明治 燕麦 oat
+F11080039	迷你夹心饼干	夹心饼 cream biscuit
+F11080040	迷你奥利奥（任意口味）	oreo 奥利奥 迷你
+F11080041	燕麦水果曲奇	oatmeal cookie 燕麦饼干 曲奇
+F11080042	奥利奥（任意口味）	oreo 夹心饼干 奥利奥饼干
+F11080043	奥利奥薄脆（任意口味）	oreo thins 奥利奥
+F11080044	Pepero巧克力棒（任意口味）	pepero 韩国 饼干棒
+F11080045	原味饼干	plain cracker 梳打饼 咸饼干
+F11080046	梅子饼干	plum biscuit 梅饼
+F11080047	百奇（任意口味）	pocky 格力高 巧克力棒
+F11080048	百力滋（任意口味）	pretz 饼干棒 格力高
+F11080049	印尼花生脆饼	rice cracker 米饼 花生饼
+F11080050	Ritz饼干（任意口味）	ritz 乐之 咸饼干
+F11080051	Ritz咸饼干（原味）	ritz 乐之 咸饼干
+F11080052	芝士夹心饼干	夹心饼 cheese sandwich 芝士
+F11080053	巧克力夹心饼干	夹心饼 朱古力 chocolate
+F11080054	奶黄夹心饼干	夹心饼 custard 香草
+F11080055	果酱夹心饼干	夹心饼 jam 果酱
+F11080056	柠檬夹心饼干	夹心饼 lemon 柠檬
+F11080057	其他夹心饼干	夹心饼 sandwich biscuit
+F11080058	花生夹心饼干	夹心饼 peanut 花生酱
+F11080059	咸味饼干	savoury biscuit 咸饼干
+F11080060	苏格兰指形酥饼	scotch finger 酥饼
+F11080061	芝麻曲奇	芝麻饼干 sesame cookie
+F11080062	黄油酥饼	shortbread 苏格兰奶油酥饼 酥饼
+F11080063	苏打饼干	soda cracker 梳打饼 咸饼干
+F11080064	砂糖饼干	sugar cracker 糖饼干
+F11080065	葡萄干饼干	sultana 提子饼干
+F11080071	小熊饼干	teddy 熊仔饼
+F11080074	Tim Tam巧克力饼干（任意口味）	tim tam timtam 巧克力饼干
+F11080075	蔬菜饼干	vegetable cracker 蔬菜薄饼
+F11080076	威化条（任意口味）	wafer 威化饼 威化
+F11080077	威化方块（任意口味）	wafer 威化饼 威化
+F11080078	威化卷（任意口味）	wafer roll 威化 夹心卷
+F11080079	华夫饼干（任意口味）	waffle biscuit 窝夫饼 华夫
+F11080080	小麦饼干	wheat cracker 饼干
+F11080081	白巧克力条	white chocolate 白朱古力 白巧克力
+F11080082	全麦饼干	wholemeal cracker 全麦 粗粮饼干
+F11080083	Yan Yan蘸酱饼干棒（任意口味）	yan yanyan 明治 饼干棒
+F11090001	椰丝西米糕	abok sago 西米糕 娘惹糕
+F11090002	红龟粿（花生）	ang ku kueh 红龟糕 花生
+F11090003	红龟粿（甜豆沙）	ang ku kueh 红龟糕 绿豆沙
+F11090004	蝴蝶炸糕	butterfly fritter 芝麻 炸面
+F11090005	水粿	chwee kueh 碗粿 菜脯粿
+F11090006	椰奶绿豆粉糕	corn hoon kueh 粉糕 椰奶糕
+F11090007	咖喱角（牛肉）	curry puff 咖喱卜 咖喱泡芙 牛肉
+F11090008	咖喱角（鸡肉）	curry puff 咖喱卜 咖喱泡芙 鸡肉
+F11090009	咖喱角（羊肉）	curry puff 咖喱卜 咖喱泡芙 羊肉
+F11090010	咖喱角（土豆）	curry puff 咖喱卜 咖喱泡芙 马铃薯
+F11090011	咖喱角（沙丁鱼）	curry puff 咖喱卜 咖喱泡芙 沙丁鱼
+F11090012	调味炸香蕉	goreng pisang 香蕉油炸糕 风味香蕉
+F11090013	炸萝卜糕（点心）	carrot cake 菜头粿 萝卜糕 点心
+F11090014	炸芋角	woo kok 芋角 芋头角 点心
+F11090015	木薯椰丝糕	getuk ubi 木薯糕
+F11090016	炸香蕉	goreng pisang 香蕉 香蕉油炸糕
+F11090017	烤绿豆糕	green bean cake 绿豆糕
+F11090018	炸绿豆饼	green bean fritter 绿豆
+F11090019	印度哈尔瓦糕	halwa 哈尔瓦 印度甜点
+F11090020	咸煎饼	ham chim peng 炸饼 油炸
+F11090021	豆沙咸煎饼	ham chim peng 红豆 咸煎饼
+F11090022	炸菠萝蜜	jackfruit fritter 菠萝蜜 nangka
+F11090023	韭菜粿	ku chai kueh 韭菜糕 韭菜包
+F11090024	小鸡蛋糕	kueh bahulu 鸡蛋糕
+F11090025	马来烤木薯糕	kueh bingka ubi 木薯糕
+F11090026	椰丝卷	kueh dadar 班兰椰丝卷 kuih ketayap
+F11090027	马来椰糖糕	kueh dodol 糯米糖糕
+F11090028	炸绿豆椰丝糕	kueh kasturi 绿豆
+F11090029	椰丝糕	kueh ko swee kosui 椰糖糕
+F11090030	椰丝糯米三角糕	kueh lopes 糯米糕
+F11090031	马来椰丝酥饼	kueh makmur 年饼
+F11090032	小金杯	kueh pie tee 娘惹小金杯
+F11090033	沙拉糕	kueh salat seri muka 斑斓糯米糕
+F11090034	娘惹双层糕	kueh talam 斑斓糕 椰浆糕
+F11090035	面煎粿（椰丝）	min jiang kueh 曼煎糕 面煎糕 椰子
+F11090036	面煎粿（花生）	min jiang kueh 曼煎糕 面煎糕 花生
+F11090037	面煎粿（红豆）	min jiang kueh 曼煎糕 面煎糕 红豆
+F11090038	麻糍	muah chee 花生麻糍 麻芝
+F11090039	印度米饼圈	muruku murukku 姆鲁古 年饼
+F11090040	迈索尔酥糖	mysore pak 印度甜点
+F11090041	椰丝球	ondeh onde 椰糖球 班兰球
+F11090042	印度洋葱炸饼	onion bhaji 洋葱
+F11090043	白糖糕	pak tong koh 白糖粿
+F11090044	饭粿	png kueh 红桃粿 桃粿 糯米粿
+F11090045	印度土豆炸饼	potato bhaji 马铃薯
+F11090046	椰糖糯米糕	pulut inti 娘惹糕 糯米
+F11090047	咖椰糯米糕	pulut srikaya seri kaya 娘惹糕
+F11090048	南瓜糕	pumpkin kueh 金瓜糕
+F11090049	椰糖米糕	putu piring 普杜比令 椰丝
+F11090050	彩虹千层糕	kueh lapis 九层糕 千层糕
+F11090051	红豆糕	red bean cake 红豆 蒸糕
+F11090052	虾米糯米卷	rempah udang 烤糯米卷 糯米
+F11090053	炸花生薄饼	rempeyek peyek 花生脆片
+F11090054	沙琪玛	sa kei ma 萨其马 马仔
+F11090055	炸芝麻卷	sesame roll 芝麻糖 芝麻
+F11090056	煎堆	芝麻球 jian dui sesame ball
+F11090057	笋粿	soon kueh 沙葛粿 水晶粿
+F11090058	发粿	huat kueh 发糕 米糕
+F11090059	印度粗面粉糕	suji halwa 印度甜点
+F11090060	炸番薯	sweet potato fritter 地瓜 番薯
+F11090061	烤木薯蛋糕	tapioca cake 木薯糕 木薯
+F11090062	炸木薯	tapioca fritter 木薯 ubi
+F11090063	蕉叶椰丝米糕	tepung bungkus 椰丝 kueh
+F11090064	嘟嘟糕	tutu kueh 嘟嘟粿 putu
+F11090065	印度瓦岱炸圈	vadai vada 炸饼 印度
+F11090066	印度瓦岱炸圈（黑豆）	vadai kacang hitam 黑豆 印度
+F11090067	芋头糕	yam cake 芋粿 orh kueh
+F11090068	炸芋头	yam fritter 芋头 芋头炸
+F11090069	油条	you tiao 油炸鬼 油炸桧
+F11090070	酿鱼浆油条	you tiao 油条 鱼浆 墨鱼浆
+F11090077	嘟嘟糕（椰丝）	tutu kueh 嘟嘟粿 椰子
+F11090078	嘟嘟糕（花生）	tutu kueh 嘟嘟粿 花生
+F11100001	印度炸糖饼	athirasam adhirasam 印度甜点
+F11100002	西班牙油条	churros churro 吉拿棒
+F11100003	榴莲班戟	durian pancake 榴莲 班戟
+F11100004	夹心甜甜圈	donut 冬甩 甜甜圈
+F11100005	风味甜甜圈	donut 冬甩 甜甜圈
+F11100006	糖霜甜甜圈	glazed donut 冬甩
+F11100007	无麸质玛芬（任意口味）	gluten free muffin 玛芬 松饼
+F11100008	印度炸奶球	gulab jamun 古拉布 印度甜点
+F11100009	鸡蛋仔	egg waffle 港式鸡蛋仔 eggette
+F11100010	冰淇淋华夫饼	waffle ice cream 窝夫雪糕 华夫饼
+F11100011	印度炸糖圈	jalebi 印度甜点
+F11100012	印度甜球	laddu ladoo 印度甜点
+F11100013	London瑞士卷（任意口味）	london roll 瑞士卷 蛋糕卷
+F11100014	麻糬	mochi 大福 日式麻糬
+F11100015	玛芬	muffin 松饼 马芬
+F11100016	坚果玛芬	muffin 玛芬 坚果
+F11100017	美式煎饼（原味）	pancake 松饼 热香饼 班戟
+F11100018	美式煎饼（蜂蜜）	pancake 松饼 热香饼 蜂蜜
+F11100019	美式煎饼（蜂蜜牛油）	pancake 松饼 热香饼 蜂蜜 牛油
+F11100020	美式煎饼（枫糖浆）	pancake 松饼 热香饼 枫糖
+F11100021	美式煎饼（枫糖浆牛油）	pancake 松饼 热香饼 枫糖 牛油
+F11100022	印度糖浆奶球	rasgulla rasgula 拉斯古拉 印度甜点
+F11100023	咸味可丽饼	crepe 法式薄饼 可丽饼
+F11100024	砂糖甜甜圈	sugar donut 冬甩
+F11100025	鲷鱼烧（芝士）	taiyaki 鲷鱼烧 芝士
+F11100026	鲷鱼烧（红豆）	taiyaki 鲷鱼烧 红豆
+F11100027	Twiggies蛋糕卷（任意口味）	twiggies 蛋糕卷 瑞士卷
+F11100028	华夫饼（蓝莓）	waffle 窝夫 蓝莓
+F11100029	华夫饼（芝士）	waffle 窝夫 芝士
+F11100030	华夫饼（巧克力）	waffle 窝夫 朱古力
+F11100031	华夫饼（咖椰）	waffle 窝夫 kaya 咖椰
+F11100032	华夫饼（花生酱）	waffle 窝夫 花生酱
+F11100033	华夫饼（原味）	waffle 窝夫 华夫饼
+F11100034	巧克力玛芬	chocolate muffin 玛芬 朱古力
+F11100035	水果玛芬	muffin 玛芬 蓝莓 葡萄干
+F11110001	杏仁可颂	almond croissant 牛角包 可颂
+F11110002	苹果金宝	apple crumble 苹果酥粒 苹果
+F11110003	苹果派	apple pie 苹果
+F11110004	苹果卷	apple strudel 苹果
+F11110005	芝士挞	cheese tart 芝士塔 乳酪挞
+F11110006	巧克力可颂	chocolate croissant 牛角包 朱古力
+F11110007	巧克力闪电泡芙	eclair 闪电泡芙 朱古力
+F11110008	巧克力挞	chocolate tart 朱古力挞
+F11110009	泡芙	cream puff 奶油泡芙
+F11110010	可颂	croissant 牛角包 羊角包
+F11110011	丹麦酥	danish 丹麦面包 丹麦酥皮
+F11110012	榴莲泡芙	durian puff 榴莲
+F11110013	蛋挞	egg tart 港式蛋挞 蛋塔
+F11110014	水果挞	fruit tart 水果塔
+F11110015	果酱挞	jam tart 果酱塔
+F11110016	老婆饼	wife biscuit 冬瓜饼 lao po bing
+F11110017	柠檬挞	lemon tart 柠檬塔
+F11110018	迷你泡芙	mini cream puff 泡芙
+F11110019	花生角	peanut puff 炸角 年饼
+F11110020	椪饼	pong piah 碰饼 糖饼
+F11110021	葡式蛋挞	portuguese egg tart 葡挞 蛋挞
+F11110022	咸蛋黄可颂	salted egg croissant 咸蛋 牛角包
+F11110023	咸蛋黄莲蓉酥	莲蓉 咸蛋黄 酥饼
+F11110024	司康	scone scones 英式松饼
+F11110025	牧羊人派	shepherd's pie 肉末土豆泥
+F11110026	豆沙饼（红豆）	tau sar piah 红豆 豆沙
+F11110027	豆沙饼（咸豆沙）	tau sar piah 咸豆沙 豆沙
+F11110028	豆沙饼（甜绿豆沙）	tau sar piah 绿豆沙 豆沙
+F11110029	金枪鱼酥	tuna puff 吞拿鱼 吞拿鱼酥
+F11110030	司康（甜）	scone scones 英式松饼 司康
+F11110031	司康（咸）	scone scones 英式松饼 司康
+F12050001	香蕉片	banana chips 香蕉脆片
+F12050002	印尼树籽薄饼	emping melinjo 脆饼
+F12050003	水果软糖卷	fruit roll up 果丹皮
+F12050004	爆米花	popcorn 爆谷
+F12050005	薯片	potato chips 马铃薯片
+F12050006	辣木薯片	tapioca chips 木薯片 sambal
+F13010001	印度巴菲糖	barfi burfi 印度甜点
+F13010002	巧克力巴菲糖	chocolate burfi 印度甜点
+F13010003	黑巧克力	dark chocolate 黑朱古力
+F13010004	棉花糖	marshmallow 棉花软糖
+F13010005	牛奶巧克力	milk chocolate 牛奶朱古力
+F13010006	花生糖	peanut candy 花生酥 芝麻花生糖
+F13010007	印度酥丝糖	soan papdi sohn 印度甜点
+F13020001	阿斯巴甜	aspartame 代糖 甜味剂
+F13020002	糖精	saccharin 代糖 甜味剂
+F13030001	蜂蜜	honey 蜜糖
+F13030002	枫糖浆	maple syrup 枫糖
+F13030003	白砂糖	sugar 白糖 砂糖
+F13030004	龙舌兰糖浆	agave syrup
+F13030005	红糖	brown sugar 黄糖 赤砂糖
+F13030006	糖粉	icing sugar 糖霜
+F13030008	原糖	raw sugar 粗糖 黄砂糖
+F13030009	冰糖	rock sugar 冰片糖
+F13030010	糖浆	sugar syrup 糖水
+F14010001	羽衣甘蓝（煮）	kale 羽衣甘蓝
+F14010002	绿生菜（生）	lettuce 生菜 沙拉菜
+F14010003	羽衣甘蓝（生）	kale 羽衣甘蓝
+F14010004	红生菜（生）	lettuce 生菜 红叶生菜
+F14010005	青葱	spring onion 葱 葱花
+F14010006	芝麻菜（生）	arugula rocket 火箭菜
+F14010007	蒌叶（生）	betel leaf sirih 槟榔叶
+F14010008	包菜（煮）	cabbage 椰菜 高丽菜 卷心菜
+F14010009	茼蒿（煮）	tang ho 春菊 茼蒿
+F14010010	芥菜（煮）	kai choy 大芥菜 芥菜
+F14010011	大白菜（煮）	wongbok 黄芽白 天津白
+F14010012	小白菜（煮）	bok choy 白菜 小白菜
+F14010013	紫甘蓝（生）	red cabbage 紫椰菜 红椰菜
+F14010014	木耳菜（生）	ceylon spinach 潺菜 落葵
+F14010015	韭菜（生）	chives 韭菜 中国韭菜
+F14010016	芥兰（生）	kai lan kailan 芥蓝
+F14010017	菜心（生）	chye sim choy sum 菜心
+F14010018	苋菜（生）	chinese spinach 汉菜 bayam
+F14010019	包菜（生）	cabbage 椰菜 高丽菜 卷心菜
+F14010020	香菜（生）	coriander 芫荽 芫茜 香菜
+F14010021	菊苣（生）	endive 苦苣
+F14010022	菠菜（生）	spinach 英国菠菜 菠菜
+F14010023	茼蒿（生）	tang ho 春菊 茼蒿
+F14010024	芥菜叶（生）	kai choy 大芥菜 芥菜
+F14010025	空心菜（生）	kangkong 蕹菜 通菜
+F14010026	韭葱（生）	leek 蒜苗 青蒜
+F14010027	辣木叶（生）	moringa drumstick 鼓槌树叶
+F14010028	大白菜（生）	wongbok 黄芽白 天津白
+F14010029	豆苗（生）	dou miao 豌豆苗 pea shoots
+F14010030	木薯叶（生）	tapioca shoots 木薯苗 pucuk ubi
+F14010031	西洋菜（生）	watercress 豆瓣菜
+F14010032	小白菜（生）	bok choy 白菜 小白菜
+F14010033	枸杞叶（生）	枸杞菜 wolfberry leaf
+F14020001	焖杂菇	杂菇 红烧杂菇 金针菇
+F14020002	香煎白蘑菇	button mushroom 蘑菇 洋菇
+F14020003	奶油蘑菇汤	mushroom soup 蘑菇汤
+F14020004	炸蘑菇	fried mushroom 蘑菇
+F14020005	蘑菇天妇罗	tempura 天妇罗 蘑菇
+F14030001	白蘑菇（煮）	button mushroom 洋菇 蘑菇
+F14030002	罐头蘑菇	canned mushroom 洋菇 蘑菇
+F14030003	金针菇（生）	enoki 金针菇
+F14030004	猴头菇（生）	monkey head 猴头菇
+F14030005	平菇（生）	oyster mushroom 蚝菇 秀珍菇
+F14030006	香菇（生）	shiitake 冬菇 香菇
+F14030007	黑木耳（泡发）	black fungus 木耳 黑木耳
+F14030008	草菇（生）	straw mushroom 草菇
+F14040001	甜菜根（煮）	beetroot 红菜头
+F14040002	西兰花（煮）	broccoli 西蓝花 绿花椰
+F14040003	胡萝卜（煮）	carrot 红萝卜 甘笋
+F14040004	花椰菜（煮）	cauliflower 菜花 花菜
+F14040005	黄瓜	cucumber 青瓜
+F14040007	甜菜根（生）	beetroot 红菜头
+F14040008	胡萝卜（生）	carrot 红萝卜 甘笋
+F14040009	蒜头（生）	garlic 大蒜 蒜
+F14040010	洋葱（生）	onion 洋葱头
+F14040011	芦荟（生）	aloe vera 芦荟
+F14040012	棱角丝瓜（生）	angled loofah 丝瓜 胜瓜
+F14040013	芦笋（生）	asparagus 芦笋
+F14040014	玉米笋（生）	baby corn 珍珠笋
+F14040015	竹笋（生）	bamboo shoot 笋
+F14040016	香蕉花（生）	banana flower 蕉花
+F14040017	豆芽（生）	beansprouts taugeh 豆芽菜
+F14040018	青椒（生）	green bell pepper capsicum 青灯笼椒
+F14040019	红甜椒（生）	red bell pepper capsicum 红灯笼椒
+F14040020	黄甜椒（生）	yellow bell pepper capsicum 黄灯笼椒
+F14040021	苦瓜（生）	bitter gourd 凉瓜 苦瓜
+F14040022	竹笋（煮）	bamboo shoot 笋
+F14040024	苦瓜（煮）	bitter gourd 凉瓜 苦瓜
+F14040025	葫芦瓜（煮）	bottle gourd 蒲瓜 葫芦瓜
+F14040026	佛手瓜（煮，去皮）	chayote 合掌瓜 佛手瓜
+F14040027	白萝卜（煮）	radish 菜头 白萝卜
+F14040028	茄子（煮）	eggplant brinjal 茄子
+F14040029	羊角豆（煮）	okra 秋葵 羊角豆
+F14040030	莲藕（煮）	lotus root 莲根 莲藕
+F14040031	绿豆芽（煮）	beansprouts taugeh 豆芽
+F14040032	菠菜（煮）	spinach 菠菜
+F14040033	冬瓜（煮）	wintermelon 冬瓜
+F14040034	西葫芦（煮）	zucchini 夏南瓜 西葫芦
+F14040035	葫芦瓜（生）	bottle gourd 蒲瓜 葫芦瓜
+F14040036	西兰花（生）	broccoli 西蓝花 绿花椰
+F14040037	球芽甘蓝（生）	brussels sprouts 抱子甘蓝
+F14040038	花椰菜（生）	cauliflower 菜花 花菜
+F14040039	西芹（生）	celery 芹菜 西芹
+F14040040	佛手瓜（生，去皮）	chayote 合掌瓜 佛手瓜
+F14040041	指天椒（生）	chilli padi 小辣椒 辣椒
+F14040042	青辣椒（生）	green chilli 辣椒 青辣椒
+F14040043	红辣椒（生）	red chilli 辣椒 红辣椒
+F14040044	白萝卜（生）	radish 菜头 白萝卜
+F14040045	马蹄（生）	water chestnut 荸荠 马蹄
+F14040046	茄子（生）	eggplant brinjal 茄子
+F14040047	南姜（生）	galangal lengkuas 良姜
+F14040048	姜（生）	ginger 生姜 老姜
+F14040049	节瓜（生）	hairy cucumber 毛瓜 节瓜
+F14040050	羊角豆（生）	okra 秋葵 羊角豆
+F14040051	莲藕（生）	lotus root 莲根 莲藕
+F14040052	辣木豆荚（生）	drumstick moringa 鼓槌豆
+F14040053	南瓜（生）	pumpkin 金瓜 南瓜
+F14040054	海藓（生）	sea moss irish 爱尔兰海藓
+F14040055	海藻（生）	seaweed 海草 海藻
+F14040056	红葱头（生）	shallot 葱头 小红葱
+F14040057	圆丝瓜（生）	smooth loofah 水瓜 丝瓜
+F14040058	蛇瓜（生）	snake gourd 蛇瓜
+F14040059	黄豆芽（生）	soybean sprouts 豆芽 黄豆芽
+F14040060	炖番茄	stewed tomato 番茄 西红柿
+F14040061	青番茄（生）	green tomato 番茄 西红柿
+F14040062	黄番茄（生）	yellow tomato 番茄 西红柿
+F14040063	芜菁（生，去皮）	turnip 白芜菁 大头菜
+F14040064	冬瓜（生）	wintermelon 冬瓜
+F14040065	西葫芦（生）	zucchini 夏南瓜 西葫芦
+F14050001	琼脂粉	agar 燕菜粉 大菜
+F14050002	紫菜（干）	dried seaweed 海苔 紫菜
+F14050003	干香菇	dried shiitake 冬菇 香菇
+F14050004	雪耳（干）	white fungus 白木耳 银耳
+F14050005	橄榄	olives
+F14050006	番茄干	sun-dried tomato 晒干番茄
+F14050007	菜脯	caipoh chai poh 萝卜干
+F14060001	土豆花菜玛莎拉	aloo gobi 印度土豆咖喱 masala
+F14060002	马来炸薯饼	begedil bergedel 土豆饼
+F14060003	芝士薯条	cheese fries 薯条 芝士
+F14060004	牛油玉米杯	corn cup 玉米粒 牛油玉米
+F14060005	奶油南瓜汤	pumpkin soup 南瓜浓汤 南瓜汤
+F14060006	奶油蔬菜汤	vegetable soup 蔬菜浓汤
+F14060007	薯条	french fries 炸薯条
+F14060008	烤玉米	grilled corn 玉米 烧玉米
+F14060009	薯饼	hashbrown 炸薯饼 早餐薯饼
+F14060010	土豆泥	mashed potato 薯泥 马铃薯泥
+F14060011	薯角	potato wedges 炸薯角
+F14060012	南瓜天妇罗	tempura 天妇罗 南瓜
+F14060013	瑞士薯饼	rosti 薯丝饼
+F14060014	瑞士薯饼配香肠	rosti 薯丝饼 香肠
+F14060015	炒土豆片	土豆片 马铃薯 炒土豆
+F14060016	番薯条	sweet potato fries 地瓜条 炸番薯条
+F14060017	番薯天妇罗	tempura 天妇罗 地瓜
+F14060018	松露薯条	truffle fries 薯条 松露
+F14070001	水煮玉米（整根）	corn 玉米棒 粟米
+F14070002	南瓜（煮）	pumpkin 金瓜 南瓜
+F14070003	玉米杯（原味）	corn cup 玉米粒 粟米
+F14070004	玉米粒（煮）	corn kernel 玉米 粟米
+F14070005	橙心番薯（生，去皮）	sweet potato 地瓜 红薯 番薯
+F14070006	土豆（煮，去皮）	potato 马铃薯 土豆
+F14070007	橙心番薯（煮，去皮）	sweet potato 地瓜 红薯 番薯
+F14070008	大薯（煮）	yam 参薯 薯蓣
+F14070009	面包果（生）	breadfruit 面包果
+F14070010	玉米（生，带芯）	corn 玉米棒 粟米
+F14070011	土豆（生）	potato 马铃薯 土豆
+F14070012	土豆（生，去皮）	potato 马铃薯 土豆
+F14070013	红皮土豆（生）	red potato 马铃薯 土豆
+F14070014	紫薯（生，去皮）	purple sweet potato 紫番薯 紫地瓜
+F14070015	木薯（生，去皮）	tapioca cassava ubi 木薯
+F14070016	芋头（生）	taro 芋艿 芋头
+F14070017	大薯（生，去皮）	yam 参薯 薯蓣
+F14070018	木薯（煮）	cassava tapioca ubi 木薯
+F14080001	娘惹亚杂	achar acar 腌菜 娘惹腌菜
+F14080002	印式煎茄子	baigan bhaja 茄子 煎茄子
+F14080003	甜椒天妇罗	tempura 天妇罗 灯笼椒
+F14080004	焖杂菜	杂菜 什锦蔬菜 焖蔬菜
+F14080005	印式酸甜茄子	brinjal pachadi 茄子
+F14080006	凯撒沙拉	caesar salad 沙拉 色拉
+F14080008	番茄酸辣酱	chutney 印度酱 番茄酱
+F14080009	凉拌卷心菜	coleslaw 卷心菜沙拉 包菜沙拉
+F14080010	咖喱杂菜	curry vegetables 咖喱蔬菜 sayur
+F14080011	咖喱茄子	eggplant curry brinjal 茄子
+F14080012	茄子天妇罗	tempura 天妇罗 茄子
+F14080013	加多加多	gado 印尼沙拉 花生酱沙拉
+F14080014	花菜玛莎拉	gobi masala 花椰菜
+F14080015	烤鸡沙拉	grilled chicken salad 鸡肉沙拉 沙拉
+F14080016	中东蚕豆糊	kacang pool 蚕豆 煎蛋
+F14080017	韩国泡菜	kimchi 辣白菜 泡菜
+F14080018	韩式泡菜汤	kimchi jjigae 泡菜锅 泡菜汤
+F14080019	罗汉斋	luo han cai 罗汉菜 素菜
+F14080020	杂菜炒冬粉	tunghoon tanghoon 冬粉 粉丝
+F14080021	娘惹杂菜	chap chye 娘惹炒杂菜 杂菜
+F14080022	炒洋葱	焦糖洋葱 洋葱 sauteed onion
+F14080023	咸菜豆腐汤	咸菜汤 豆腐汤 tofu soup
+F14080024	叁巴花菜	sambal cauliflower 花椰菜
+F14080025	叁巴茄子	sambal brinjal 茄子
+F14080026	叁巴空心菜	sambal kangkong 马来风光 空心菜
+F14080027	叁巴羊角豆	sambal okra 秋葵
+F14080028	叁巴番薯叶	sambal 番薯叶 地瓜叶
+F14080029	椰浆杂菜	sayur lodeh 椰汁杂菜
+F14080030	水晶包	shui jing bao 水晶饺 点心
+F14080031	芦笋炒带子	芦笋 带子 扇贝
+F14080032	豆酱炒长豆	长豆 豆角 long beans
+F14080033	炒豆芽	豆芽 taugeh 清炒豆芽
+F14080034	炒苦瓜（经济饭）	经济饭 杂菜饭 苦瓜
+F14080035	苦瓜炒蛋	苦瓜 凉瓜炒蛋
+F14080036	苦瓜炒肉	苦瓜炒猪肉 苦瓜 凉瓜
+F14080037	炒小白菜	小白菜 bok choy 白菜
+F14080038	炒茄子	茄子 brinjal
+F14080039	炒西兰花	西兰花 broccoli 西蓝花
+F14080040	西兰花炒虾仁或带子	西兰花 虾仁 带子
+F14080041	炒包菜	包菜 椰菜 高丽菜
+F14080042	包菜炒冬粉	包菜 冬粉 tanghoon 粉丝
+F14080043	炒西芹	西芹 芹菜 celery
+F14080044	西芹炒牛肉	西芹 牛肉 芹菜
+F14080045	炒菜心	菜心 chye sim choy sum
+F14080046	炒豆苗	豆苗 dou miao
+F14080047	韭菜炒虾	韭菜 虾 虾仁
+F14080048	炒芥兰	芥兰 kailan 芥蓝
+F14080049	芥兰炒牛肉	芥兰 牛肉 kailan
+F14080050	炒羊角豆	羊角豆 秋葵 okra
+F14080051	长豆炒肉	长豆 豆角 long beans
+F14080052	什锦炒蔬菜	炒杂菜 杂菜 mixed vegetables
+F14080053	炒奶白	nai bai 奶白菜 奶白
+F14080054	咸菜炒牛肉	咸菜 牛肉
+F14080055	豉汁海参炒香菇	海参 香菇 sea cucumber
+F14080056	荷兰豆炒虾	荷兰豆 snow peas 虾
+F14080057	炒菠菜	菠菜 spinach
+F14080058	三蛋菠菜	三皇蛋 皮蛋 咸蛋 菠菜
+F14080060	印式蔬菜科尔马	vegetable kurma korma
+F14080061	蔬菜天妇罗	tempura 天妇罗 蔬菜
+F14080062	越南春卷（鲜）	越南米纸卷 生春卷 spring roll
+F14080063	越南炸春卷	越南春卷 炸春卷 spring roll

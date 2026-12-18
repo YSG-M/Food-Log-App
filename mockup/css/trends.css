@@ -1,0 +1,21 @@
+.weight-heading { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.weight-heading .chips { margin: 0; }
+#weight-plot { display: block; width: 100%; height: 155px; margin-block: 8px 4px; }
+.weight-axis, .weight-key { display: flex; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.weight-key { justify-content: flex-start; gap: 6px 12px; margin-block: 6px; }
+.weight-key span::before { display: inline-block; content: ""; margin-right: 5px; vertical-align: middle; }
+.weight-key span:first-child::before { width: 7px; height: 7px; background: #8b4f30; border-radius: 50%; }
+.weight-key span:last-child::before { width: 14px; border-top: 2px solid var(--green); }
+
+.chart { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: 5px; margin-top: 15px; }
+.chart::before { content: ""; position: absolute; top: var(--goal-line); width: 100%; border-top: 1px dashed #688678; }
+.chart-day { display: grid; grid-template-rows: 108px 22px 20px; justify-items: center; font-size: 11px; }
+.bar { align-self: end; width: min(65%, 28px); height: var(--height); max-height: 100%; background: #adc6ac; border-radius: 5px 5px 0 0; }
+.chart-day:last-child .bar { background: var(--green); }
+.chart-day strong { align-self: end; }
+.split { display: flex; overflow: hidden; border-radius: 8px; height: 12px; margin: 10px 0; }
+.split span:nth-child(1) { background: #87a987; }
+.split span:nth-child(2) { background: #dfbc6b; }
+.split span:nth-child(3) { background: #d69180; }
+
+.chart-day strong { font-size: 10px; }
